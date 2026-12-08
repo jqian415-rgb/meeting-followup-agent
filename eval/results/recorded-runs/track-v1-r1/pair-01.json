@@ -1,0 +1,70 @@
+{
+ "items": [
+  {
+   "id": "A1",
+   "status": "in_progress",
+   "evidence": {
+    "time": "17:05:29",
+    "quote": "still working on bumping the mailing list thread on Skyline SBOM to restart discussion"
+   },
+   "reason": "Still working on the bump."
+  },
+  {
+   "id": "A2",
+   "status": "slipped",
+   "evidence": {
+    "time": "17:06:44",
+    "quote": "he'll be checking later today"
+   },
+   "reason": "Check was deferred to later that day."
+  },
+  {
+   "id": "A4",
+   "status": "done",
+   "evidence": {
+    "time": "17:07:46",
+    "quote": "bauzas and i have been added here as TC/VMT liaisons"
+   },
+   "reason": "Wiki already lists the liaisons."
+  },
+  {
+   "id": "A5",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed."
+  },
+  {
+   "id": "A6",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed."
+  },
+  {
+   "id": "A7",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed."
+  },
+  {
+   "id": "A8",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "No proposal mentioned."
+  },
+  {
+   "id": "A9",
+   "status": "slipped",
+   "evidence": {
+    "time": "17:25:10",
+    "quote": "no progress to note here"
+   },
+   "reason": "No progress on SIG docs/onboarding push."
+  },
+  {
+   "id": "A10",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed."
+  }
+ ]
+}

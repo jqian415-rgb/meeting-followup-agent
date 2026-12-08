@@ -1,0 +1,40 @@
+{
+  "pair": "05",
+  "meeting_n": "fedora-council-2026-11-18",
+  "meeting_n1": "fedora-council-2026-12-02",
+  "extracted_from": "/mnt/project-files/followup-tracker/runs/v4x-r3/fedora-council-2026-11-18.json",
+  "items": [
+    {
+      "id": "E1",
+      "task": "Work on the edits to the Flock 2027 CfP draft on the wiki and finalize it after feedback is collected",
+      "owner": "Akashdeep Dhar (t0xic0der)",
+      "deadline_text": "finalize it only on 30th (i.e. Monday)",
+      "source_quote": "I will continually work on the draft but finalize it only on 30th (i.e. Monday).",
+      "source_time": "15:27:35"
+    },
+    {
+      "id": "E2",
+      "task": "Reply on the Flock CfP themes ticket with feedback and theme suggestions",
+      "owner": "bookwar",
+      "deadline_text": "before the EOD tomorrow",
+      "source_quote": "I will reply on the ticket before the EOD tomorrow",
+      "source_time": "15:24:29"
+    },
+    {
+      "id": "E3",
+      "task": "Update the Flock 2027 CfP wiki page to the text in the ticket",
+      "owner": "Aoife Moloney",
+      "deadline_text": null,
+      "source_quote": "it should be the wiki, so I will update it to the text in the ticket",
+      "source_time": "15:20:41"
+    },
+    {
+      "id": "E4",
+      "task": "Start the public Discourse discussion on increasing elected Council seats from 2 to 3",
+      "owner": "Aoife Moloney",
+      "deadline_text": null,
+      "source_quote": "Council are fine to start the public discussion on increasing elected seats from 2 -> 3 now on discourse",
+      "source_time": "15:54:28"
+    }
+  ]
+}

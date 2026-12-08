@@ -1,0 +1,73 @@
+{
+ "items": [
+  {
+   "id": "A1",
+   "status": "in_progress",
+   "evidence": {
+    "time": "20:11",
+    "quote": "I was able to gather some initial feedback from most of the flavors, both publicly and privately."
+   },
+   "reason": "Initial feedback gathered; tooling on backburner."
+  },
+  {
+   "id": "A2",
+   "status": "slipped",
+   "evidence": {
+    "time": "20:06",
+    "quote": "carry over alsp"
+   },
+   "reason": "Carried over."
+  },
+  {
+   "id": "A3",
+   "status": "done",
+   "evidence": {
+    "time": "20:04",
+    "quote": "I did follow up to the ubuntu-release@ mailing list."
+   },
+   "reason": "Follow-up sent; reply awaited."
+  },
+  {
+   "id": "A4",
+   "status": "in_progress",
+   "evidence": {
+    "time": "20:06",
+    "quote": "I send a format-patch patch to the Canonical RT this week, but still ongoing"
+   },
+   "reason": "Patch sent, discussion ongoing."
+  },
+  {
+   "id": "A5",
+   "status": "done",
+   "evidence": {
+    "time": "20:07",
+    "quote": "relayed to CC, no response/action yet from CC"
+   },
+   "reason": "Relayed to the CC."
+  },
+  {
+   "id": "A6",
+   "status": "done",
+   "evidence": {
+    "time": "20:09",
+    "quote": "relayed, though I think they already assumed this from discussions on leadership meetings, etc."
+   },
+   "reason": "Reported to the CC."
+  },
+  {
+   "id": "A7",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed."
+  },
+  {
+   "id": "A8",
+   "status": "slipped",
+   "evidence": {
+    "time": "20:10",
+    "quote": "that's being carried over."
+   },
+   "reason": "Carried over."
+  }
+ ]
+}

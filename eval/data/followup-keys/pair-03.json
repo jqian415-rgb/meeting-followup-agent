@@ -1,0 +1,61 @@
+{
+  "pair": "03",
+  "meeting_n": "ubuntu-mir-2025-03-11",
+  "meeting_n1": "ubuntu-mir-2025-03-18",
+  "labeler": "drafted by Claude 2026-12-07 before any model output was seen; AI-drafted, independently audited by a separate Claude session 2026-12-07 (audit/audit-v1.json), 3 fixes applied",
+  "guide_version": "1.0",
+  "items": [
+    {
+      "id": "A1",
+      "task": "Promote libpisp (MIR not yet picked up by anyone)",
+      "owner": "cpaelzer",
+      "deadline_text": "tomorrow",
+      "source_quote": "I'll promote that tomorrow - ok pushkarnk ?",
+      "gold": {
+        "status": "not_mentioned",
+        "acceptable": [],
+        "evidence": null,
+        "note": ""
+      }
+    },
+    {
+      "id": "A2",
+      "task": "Promote tinysparql to main",
+      "owner": "cpaelzer",
+      "deadline_text": null,
+      "source_quote": "I'll remove once I fixed it by promoting",
+      "gold": {
+        "status": "not_mentioned",
+        "acceptable": [],
+        "evidence": null,
+        "note": ""
+      }
+    },
+    {
+      "id": "A3",
+      "task": "Remove the nautilus and tracker-miners bug tasks from the tinysparql MIR bug after promoting",
+      "owner": "cpaelzer",
+      "deadline_text": "once I fixed it by promoting",
+      "source_quote": "I'll remove once I fixed it by promoting",
+      "gold": {
+        "status": "not_mentioned",
+        "acceptable": [],
+        "evidence": null,
+        "note": ""
+      }
+    },
+    {
+      "id": "A4",
+      "task": "Follow up with the release team to ignore the tracker autopkgtest failures blocking tinysparql migration",
+      "owner": "jbicha",
+      "deadline_text": null,
+      "source_quote": "I'll follow up with the release team to ignore the tracker autopkgtest failures",
+      "gold": {
+        "status": "not_mentioned",
+        "acceptable": [],
+        "evidence": null,
+        "note": ""
+      }
+    }
+  ]
+}

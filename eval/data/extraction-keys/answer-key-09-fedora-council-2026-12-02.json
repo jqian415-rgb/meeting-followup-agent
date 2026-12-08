@@ -1,0 +1,255 @@
+{
+  "meeting": {
+    "id": "fedora-council-2026-12-02",
+    "title": "Fedora Council bi-weekly meeting",
+    "date": "2026-12-02",
+    "source_url": "https://meetbot.fedoraproject.org/meeting_matrix_fedoraproject-org/2026-12-02/fedora-council-bi-weekly-meeting.2026-12-02-15.00.log.html",
+    "labeler": "drafted by Claude (labeling session); independently audited by a separate Claude session 2026-12-05 (see audit/), no changes",
+    "guide_version": "1.0"
+  },
+  "decisions": [
+    {
+      "id": "D1",
+      "summary": "Council will increase the community-elected seats from two to three, via a formal proposal through the Policy Change Policy process (candidacy criteria handled separately)",
+      "made_by": "amoloney (chair) proposed; bookwar, jspaleta, decathorpe agreed",
+      "result": "agreed",
+      "source": {
+        "time": "15:17:01",
+        "quote": "The council will increase the community elected seats from two to three"
+      }
+    },
+    {
+      "id": "D2",
+      "summary": "Council greenlights logging its public Matrix room, provided no summaries are generated; a formal vote follows once jspaleta submits an implementation plan",
+      "made_by": "amoloney (chair); jspaleta abstaining as proposer",
+      "result": "agreed (greenlit in principle; formal vote pending)",
+      "source": {
+        "time": "15:25:50",
+        "quote": "Council have greenlit the public matrix room they use to be logged, provided there are no summaries generated"
+      }
+    },
+    {
+      "id": "D3",
+      "summary": "Fedora Innovation Lifecycle: council expects an updated proposal by Dec 16, 2026; it is then either submitted to the Policy Change Policy process or revised and picked up again in early January 2027",
+      "made_by": "amoloney (chair), jspaleta agreed",
+      "result": "agreed",
+      "source": {
+        "time": "15:47:00",
+        "quote": "expect an updated version of the proposal by Dec 16, 2026"
+      }
+    },
+    {
+      "id": "D4",
+      "summary": "Council adopts and will document a 'Sense of Council' non-binding vote as a way of working, without a formal vote or added process",
+      "made_by": "amoloney (chair); jspaleta proposed; bookwar, nimbinatus, decathorpe supported",
+      "result": "agreed",
+      "source": {
+        "time": "16:04:08",
+        "quote": "The Council agrees to document a 'sense of council' style vote."
+      }
+    }
+  ],
+  "action_items": [
+    {
+      "id": "A1",
+      "task": "Process the Docs initiative extension request (ticket 584) as approved, unless a -1 vote is presented first",
+      "owner": "amoloney",
+      "deadline": "2026-12-03",
+      "deadline_text": "Thursday, Dec 3rd 2026",
+      "flags": [],
+      "source": {
+        "time": "15:10:28",
+        "quote": "@amoloney will process the ticket on Thursday, Dec 3rd 2026"
+      }
+    },
+    {
+      "id": "A2",
+      "task": "Add a +1 vote on the Docs initiative extension ticket (584)",
+      "owner": "jspaleta",
+      "deadline": null,
+      "deadline_text": "after this meeting",
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "15:09:56",
+        "quote": "ill add the +1 after this meeting"
+      }
+    },
+    {
+      "id": "A3",
+      "task": "File the proposal to increase community-elected council seats from 2 to 3 through the Policy Change Policy process",
+      "owner": "amoloney",
+      "deadline": null,
+      "deadline_text": "would be cool to get that wrapped up before christmas (aspirational)",
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "15:17:13",
+        "quote": "@amoloney to file proposal in this process"
+      }
+    },
+    {
+      "id": "A4",
+      "task": "Update ticket 585 with an implementation plan for logging the council Matrix room",
+      "owner": "jspaleta",
+      "deadline": null,
+      "deadline_text": "post meeting",
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "15:24:25",
+        "quote": "I'll add a new comment with updated plan post meeting"
+      }
+    },
+    {
+      "id": "A5",
+      "task": "Write the doc on the process by which someone submits a request (submission-to-sandbox) for the Innovation Lifecycle",
+      "owner": "amoloney",
+      "deadline": null,
+      "deadline_text": null,
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "15:28:36",
+        "quote": "I owe a doc on the process by which someone submits a request"
+      }
+    },
+    {
+      "id": "A6",
+      "task": "Move the Innovation Lifecycle draft from the wiki into a fork/branch of the council docs repo on Forge and update it to match the workshopping feedback, with an updated version ready for the Dec 16 council meeting",
+      "owner": "jspaleta",
+      "deadline": "2026-12-16",
+      "deadline_text": "by Council meeting on 16th Dec",
+      "flags": [],
+      "source": {
+        "time": "15:32:40",
+        "quote": "ill move the content to forge and make sure it matches well with the workshopping feedback"
+      }
+    },
+    {
+      "id": "A7",
+      "task": "Consolidate the three Innovation Lifecycle working-session write-ups into one up-to-date summary and add it as a comment on ticket 564",
+      "owner": "amoloney",
+      "deadline": null,
+      "deadline_text": null,
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "15:36:57",
+        "quote": "Ill add it as a comment to the ticket"
+      }
+    },
+    {
+      "id": "A8",
+      "task": "Open a PR to the council docs with the Sense of Council wording",
+      "owner": "jspaleta",
+      "deadline": null,
+      "deadline_text": null,
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "16:04:34",
+        "quote": "Jef Spaleta to open a PR with Sense of Council wording in council docs"
+      }
+    }
+  ],
+  "borderline": [
+    {
+      "task": "Docs initiative extension request (ticket 584) approved via lazy consensus (+3, 0, 0)",
+      "id_hint": "decision",
+      "owner": "amoloney",
+      "time": "15:10:28",
+      "reason": "Recorded as !info; the vote happened in the ticket, and approval is conditional on no -1 arriving before Dec 3. Could be read as a passed vote or as an announcement."
+    },
+    {
+      "task": "Council members are largely unavailable 18 Dec 2026 - 1 Jan 2027 inclusive (communication blackout)",
+      "id_hint": "decision",
+      "owner": "amoloney",
+      "time": "15:48:11",
+      "reason": "Chair calls it a 'Bonus agreement' but logs it as !info; it is an availability notice rather than a settled question."
+    },
+    {
+      "task": "Move the Innovation Lifecycle draft off the wiki to Forge / a PR against the council docs",
+      "id_hint": "decision",
+      "owner": "jspaleta",
+      "time": "15:31:54",
+      "reason": "amoloney and bookwar agree with jspaleta's question informally; it reads as settling where the draft lives but is not recorded as !agreed and is covered by action A6."
+    },
+    {
+      "task": "Open a new discussion about candidacy criteria for the elected seats, before the F46 election",
+      "owner": "amoloney",
+      "time": "15:15:22",
+      "reason": "Step 2 of the chair's proposed plan, but the !agreed and !action cover only the seat increase; owner implied, not stated."
+    },
+    {
+      "task": "Vote on ticket 584",
+      "owner": "Council members (who have not voted)",
+      "time": "15:06:55",
+      "reason": "!info reminder to the group; a reminder, not a new task, but it names a concrete thing to do."
+    },
+    {
+      "task": "Add a ticket comment that the channel topic must say the room is logged and where the logs are",
+      "owner": "bookwar",
+      "time": "15:21:34",
+      "reason": "'I can put this in the ticket comment' is an offer; jspaleta then takes over the plan update, so it is unclear bookwar will do it."
+    },
+    {
+      "task": "Review amoloney's submission-process doc",
+      "owner": "Miro",
+      "time": "15:28:36",
+      "reason": "amoloney says she needs Miro to review it; Miro is not present and makes no commitment."
+    },
+    {
+      "task": "Keep an eye on / engage in Innovation Lifecycle ticket 564 before the Dec 16 meeting",
+      "owner": "Council members",
+      "time": "15:40:37",
+      "reason": "Group ask, partly conditional ('if you have opinions'); a reasonable call either way."
+    },
+    {
+      "task": "Submit the Innovation Lifecycle into the Policy Change Policy process if it is ready at the Dec 16 meeting",
+      "owner": "amoloney",
+      "time": "15:41:02",
+      "reason": "Conditional on the Dec 16 review ('if it is, Ill process it')."
+    },
+    {
+      "task": "Add a comment to ticket 586 with the proposed Sense of Council wording for council members to ack",
+      "owner": "jspaleta",
+      "time": "16:03:39",
+      "reason": "In the !proposal but dropped from the final !agreed and !action, which mention only the PR."
+    }
+  ],
+  "excluded": [
+    {
+      "task": "FESCo election nominations close today; add your name to the nominations page",
+      "owner": null,
+      "time": "15:06:11",
+      "reason": "!info announcement for the community, not a council decision or task."
+    },
+    {
+      "task": "Candidacy criteria for elected seats are needed",
+      "id_hint": "decision",
+      "owner": null,
+      "time": "15:14:44",
+      "reason": "Opinions only (jspaleta, nimbinatus); the agreed plan explicitly defers evaluating whether criteria are needed."
+    },
+    {
+      "task": "monkeybean12 helps during the council break from Dec 18",
+      "owner": "monkeybean12",
+      "time": "15:49:53",
+      "reason": "Offer declined by the chair at 15:50:30."
+    },
+    {
+      "task": "Java group lead attends council meetings to report on releases",
+      "owner": "monkeybean12",
+      "time": "16:03:47",
+      "reason": "Off-topic question, redirected to #devel; nothing agreed."
+    }
+  ],
+  "notes": "Meeting date Wed 2026-12-02; Thursday Dec 3 2026 and Friday Dec 18 2026 check out. Hard calls: (1) The Docs initiative extension (ticket 584) approval is borderline: !info, ticket-based lazy consensus, conditional on no -1; but amoloney's processing on Dec 3 (A1) and jspaleta's +1 (A2, untagged) are concrete commitments. (2) A3 has no firm deadline: 'before christmas' was a wish about wrapping the whole thing up, not about filing, so deadline is null. (3) A5 (amoloney's submission-process doc) arguably shares the Dec 16 target in D3 ('largely on Jef and I to pull it together') but no date is attached to that task, so null. (4) A6 merges 'move to forge/branch council docs' and 'updated version by Dec 16' because they are one deliverable; jspaleta commits at 15:44:23 ('I will commit to it'). (5) The 'Bonus agreement' on the holiday blackout is logged as !info and is borderline, not a decision. (6) D4 records the adopted way of working; the ticket-comment step from the 16:03:39 !proposal was dropped from the !agreed and is borderline. (7) jspaleta's 'Sense of Council vote!' calls (15:14:47, 15:33:55) are informal polls, not decisions. Line 61/62 is a duplicate bookwar message (typo fix), counted once."
+}

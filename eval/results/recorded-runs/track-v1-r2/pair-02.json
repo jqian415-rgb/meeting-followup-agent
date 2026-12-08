@@ -1,0 +1,13 @@
+{"items": [
+{"id": "A1", "status": "done", "evidence": {"time": "17:14:30", "quote": "we took a note to check on the electorate, crunching numbers and share feedback on openstack-discuss:"}, "reason": "An openstack-discuss thread was started and is now being followed up."},
+{"id": "A2", "status": "not_mentioned", "evidence": null, "reason": "The charset/collation project list is not discussed."},
+{"id": "A3", "status": "in_progress", "evidence": {"time": "17:24:54", "quote": "regarding venus, we can discuss the status thoroughly next week once we have the project-stats o/p.."}, "reason": "The leaderless-team threads are being worked, with next steps still pending."},
+{"id": "A4", "status": "not_mentioned", "evidence": null, "reason": "AlmaLinux testing volunteer is not discussed."},
+{"id": "A5", "status": "not_mentioned", "evidence": null, "reason": "Confirmed PTG teams list is not discussed."},
+{"id": "A6", "status": "not_mentioned", "evidence": null, "reason": "PTG sign-up email is not discussed."},
+{"id": "A7", "status": "not_mentioned", "evidence": null, "reason": "The cross-project recommendation is not discussed."},
+{"id": "A8", "status": "not_mentioned", "evidence": null, "reason": "The TC PTG etherpad is not discussed."},
+{"id": "A9", "status": "done", "evidence": {"time": "17:34:02", "quote": "i think the next AI can be marked complete too:"}, "reason": "The ply vendoring into yaql was marked complete and the change merged."},
+{"id": "A10", "status": "not_mentioned", "evidence": null, "reason": "No mention of a reply on the ply vendoring thread."},
+{"id": "A11", "status": "not_mentioned", "evidence": null, "reason": "The TC plus project maintainers PTG session is not discussed."}
+]}

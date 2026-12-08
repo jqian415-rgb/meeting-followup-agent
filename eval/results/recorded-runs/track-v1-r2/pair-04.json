@@ -1,0 +1,10 @@
+{"items": [
+{"id": "A1", "status": "in_progress", "evidence": {"time": "20:11", "quote": "I was able to gather some initial feedback from most of the flavors, both publicly and privately."}, "reason": "Feedback gathered and tooling underway but not finished; carried over."},
+{"id": "A2", "status": "slipped", "evidence": {"time": "20:06", "quote": "carry over alsp"}, "reason": "seb128 asked for the item to be carried over."},
+{"id": "A3", "status": "done", "evidence": {"time": "20:04", "quote": "I did follow up to the ubuntu-release@ mailing list."}, "reason": "The follow-up was sent and a reply is awaited."},
+{"id": "A4", "status": "in_progress", "evidence": {"time": "20:06", "quote": "I send a format-patch patch to the Canonical RT this week, but still ongoing"}, "reason": "A patch was sent but the work is still ongoing and carried over."},
+{"id": "A5", "status": "done", "evidence": {"time": "20:07", "quote": "relayed to CC, no response/action yet from CC"}, "reason": "teward relayed the question to the CC."},
+{"id": "A6", "status": "done", "evidence": {"time": "20:09", "quote": "relayed, though I think they already assumed this from discussions on leadership meetings, etc."}, "reason": "teward reported the TB position to the CC."},
+{"id": "A7", "status": "not_mentioned", "evidence": null, "reason": "The Debian import freeze proposal is not discussed."},
+{"id": "A8", "status": "slipped", "evidence": {"time": "20:10", "quote": "that's being carried over."}, "reason": "The wiki move proposal was carried over."}
+]}

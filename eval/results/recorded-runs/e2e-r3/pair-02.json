@@ -1,0 +1,61 @@
+{
+ "items": [
+  {
+   "id": "E1",
+   "status": "done",
+   "evidence": {
+    "time": "17:15:27",
+    "quote": "we can follow up on this thread, and make any recommendations and follow up.."
+   },
+   "reason": "Thread on electorate exists on openstack-discuss."
+  },
+  {
+   "id": "E2",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not mentioned in the transcript."
+  },
+  {
+   "id": "E3",
+   "status": "in_progress",
+   "evidence": {
+    "time": "17:24:54",
+    "quote": "regarding venus, we can discuss the status thoroughly next week once we have the project-stats o/p.."
+   },
+   "reason": "Leaderless threads reviewed, next steps still pending."
+  },
+  {
+   "id": "E4",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not mentioned in the transcript."
+  },
+  {
+   "id": "E5",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not mentioned in the transcript."
+  },
+  {
+   "id": "E6",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not mentioned in the transcript."
+  },
+  {
+   "id": "E7",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not mentioned in the transcript."
+  },
+  {
+   "id": "E8",
+   "status": "done",
+   "evidence": {
+    "time": "17:34:02",
+    "quote": "i think the next AI can be marked complete too:"
+   },
+   "reason": "Ply/yaql ML response marked complete."
+  }
+ ]
+}

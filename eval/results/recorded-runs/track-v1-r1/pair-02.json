@@ -1,0 +1,79 @@
+{
+ "items": [
+  {
+   "id": "A1",
+   "status": "slipped",
+   "evidence": {
+    "time": "17:15:27",
+    "quote": "i'll bump this topic to next week"
+   },
+   "reason": "Election feedback follow-up deferred to next week."
+  },
+  {
+   "id": "A2",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed."
+  },
+  {
+   "id": "A3",
+   "status": "slipped",
+   "evidence": {
+    "time": "17:24:54",
+    "quote": "regarding venus, we can discuss the status thoroughly next week once we have the project-stats o/p.."
+   },
+   "reason": "Next steps for Venus deferred."
+  },
+  {
+   "id": "A4",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed."
+  },
+  {
+   "id": "A5",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed."
+  },
+  {
+   "id": "A6",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed."
+  },
+  {
+   "id": "A7",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed."
+  },
+  {
+   "id": "A8",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed."
+  },
+  {
+   "id": "A9",
+   "status": "done",
+   "evidence": {
+    "time": "17:34:02",
+    "quote": "i think the next AI can be marked complete too:"
+   },
+   "reason": "Vendoring into yaql was completed and merged."
+  },
+  {
+   "id": "A10",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "No statement of a reply."
+  },
+  {
+   "id": "A11",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed."
+  }
+ ]
+}

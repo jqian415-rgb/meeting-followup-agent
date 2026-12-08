@@ -1,0 +1,8 @@
+{"decisions": [
+  {"summary": "Keep the current 400-layer limit unchanged for now while GitLab works on raising its registry limit; revisit if the rollout will take long", "made_by": "angelcr proposed, dustymabe agreed, jbtrystram SGTM", "result": "agreed", "source": {"time": "15:54:08", "quote": "Maybe its good to not change anything for now given that Gitlab seems active on this."}},
+  {"summary": "Postpone the 2026-12-29 FCOS release by one week to 2027-01-05, then return to a release every 2 weeks", "made_by": "marmijo proposed, dustymabe agreed, ydesouza supported", "result": "agreed", "source": {"time": "16:00:20", "quote": "Sounds good to me"}},
+  {"summary": "Cancel the community meeting over the holidays: last meeting 2026-12-23, no meeting 2026-12-30, return 2027-01-06", "made_by": "ydesouza proposed, angelcr and marmijo agreed", "result": "agreed", "source": {"time": "16:19:08", "quote": "Sounds good!"}}],
+ "action_items": [
+  {"task": "Generate the list of F46 changes so they can be reviewed in the weekly meetings", "owner": "marmijo", "deadline": null, "deadline_text": null, "source": {"time": "15:39:42", "quote": "I will generate the list of F46 changes so we can start reviewing them in the weekly meetings."}},
+  {"task": "Add the new information about the GitLab limit discussion to the tracker issue", "owner": "ydesouza", "deadline": "2026-12-02", "deadline_text": "after the meeting", "source": {"time": "15:56:29", "quote": "I will add this new information in the issue after the meeting."}},
+  {"task": "Review the Ignition docs PR (butane to ignition merge docs)", "owner": "ydesouza", "deadline": null, "deadline_text": "ASAP", "source": {"time": "16:07:41", "quote": "Thanks spresti, I will review this one ASAP."}}]}

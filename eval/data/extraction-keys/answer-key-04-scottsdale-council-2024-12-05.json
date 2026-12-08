@@ -1,0 +1,84 @@
+{
+  "meeting": {
+    "id": "scottsdale-council-2024-12-05",
+    "title": "City of Scottsdale City Council regular meeting",
+    "date": "2024-12-05",
+    "source_url": "https://ww2.scottsdaleaz.gov/Assets/ScottsdaleAZ/Council/archive-agendas-minutes/2024-transcripts/12-05-24-Closed-Caption-Transcript.pdf",
+    "license": "Public record; closed-caption transcript not checked for accuracy; no copyright notice",
+    "labeler": "drafted by Claude; independently audited by a separate Claude session 2026-12-05, no changes",
+    "guide_version": "1.0"
+  },
+  "decisions": [
+    {
+      "id": "D1",
+      "summary": "Approve the November 12, 2024 regular meeting minutes",
+      "made_by": "Councilwoman Janik moved, Councilmember Durham seconded",
+      "result": "7-0",
+      "source": {
+        "time": "00:39:34",
+        "quote": "We are unanimous 7-0."
+      }
+    },
+    {
+      "id": "D2",
+      "summary": "Approve Consent Agenda items 1 through 6",
+      "made_by": "Councilwoman Whitehead moved, Councilwoman Janik seconded",
+      "result": "unanimous (vote count not stated)",
+      "source": {
+        "time": "00:40:11",
+        "quote": "I move to approve Consent Agenda Items 1 through 6."
+      }
+    },
+    {
+      "id": "D3",
+      "summary": "Item 7: adopt Resolution 13287 approving lease 2024-190-COS with Scottsdale Unified School District 48 for a temporary fire station at 11130 East Cholla Street, and transfer up to $2.5 million from General Fund capital contingency to the Fire Station 606 renovation",
+      "made_by": "Councilwoman Caputi moved; Mayor Ortega and Councilwoman Janik seconded",
+      "result": "7-0",
+      "source": {
+        "time": "00:51:58",
+        "quote": "I will motion to approve the temporary Fire Station Lease Agreement"
+      }
+    }
+  ],
+  "action_items": [
+    {
+      "id": "A1",
+      "task": "Sign the lease and other documents and take the actions needed to carry out Resolution 13287",
+      "owner": "City Manager or designee",
+      "deadline": null,
+      "deadline_text": null,
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "00:51:58",
+        "quote": "the City Manager or designee to execute any other documents and take such other actions as necessary"
+      }
+    }
+  ],
+  "borderline": [
+    {
+      "task": "Complete the tenant improvements so the Fire Department can move into the temporary station",
+      "owner": "City Engineer Alison Tymkiw / city staff",
+      "deadline_text": "three to six months (about March to June 2025)",
+      "time": "00:49:37",
+      "reason": "An estimate given in answer to a question, not an assigned task"
+    }
+  ],
+  "excluded": [
+    {
+      "task": "Farewell tributes, roll call, pledge, public comment, adjournment",
+      "reason": "Ceremony and routine procedure"
+    },
+    {
+      "task": "Durham's question whether the budget numbers add up",
+      "time": "00:49:37-00:51:03",
+      "reason": "Answered during the meeting ($750,000 for tenant improvements, $4.9 million total construction)"
+    },
+    {
+      "task": "Janik: 'I hope that the next Council keeps [the budget balanced]'",
+      "reason": "A wish, not a task"
+    }
+  ],
+  "notes": "Easy case. Over half the meeting is farewell speeches full of past accomplishments; an agent should not list these as decisions. Caption errors: 'Councilman Littlefield' is Councilwoman Littlefield."
+}

@@ -1,0 +1,151 @@
+{
+  "meeting": {
+    "id": "fedora-coreos-2026-12-02",
+    "title": "Fedora CoreOS weekly meeting",
+    "date": "2026-12-02",
+    "source_url": "https://meetbot.fedoraproject.org/meeting-1_matrix_fedoraproject-org/2026-12-02/fedora-coreos-meeting.2026-12-02-15.29.log.html",
+    "labeler": "drafted by Claude (labeling session); independently audited by a separate Claude session 2026-12-05 (see audit/)",
+    "guide_version": "1.0"
+  },
+  "decisions": [
+    {
+      "id": "D1",
+      "summary": "Do not change the FCOS 400-layer limit for now (no revert to 200) while GitLab works on raising its manifest-reference limit; revisit if GitLab's rollout will take long",
+      "made_by": "angelcr proposed, dustymabe agreed, jbtrystram SGTM",
+      "result": "agreed",
+      "source": {
+        "time": "15:54:08",
+        "quote": "Maybe its good to not change anything for now given that Gitlab seems active on this"
+      }
+    },
+    {
+      "id": "D2",
+      "summary": "Adjust the FCOS release schedule for the end-of-year break: skip the 2026-12-29 release, release on 2027-01-05 instead, then return to every 2 weeks",
+      "made_by": "marmijo proposed (tracker issue 2253), ydesouza and dustymabe agreed",
+      "result": "agreed",
+      "source": {
+        "time": "16:00:16",
+        "quote": "we'll postpone that for 1 week and release on 2027-01-05 instead"
+      }
+    },
+    {
+      "id": "D3",
+      "summary": "Cancel the weekly community meeting over the holidays: last meeting of the year 2026-12-23, no meeting 2026-12-30, resume 2027-01-06",
+      "made_by": "ydesouza proposed; angelcr suggested and agreed to the corrected dates",
+      "result": "agreed",
+      "source": {
+        "time": "16:18:48",
+        "quote": "2026-12-30- Holiday"
+      }
+    }
+  ],
+  "action_items": [
+    {
+      "id": "A1",
+      "task": "Generate the list of Fedora 46 changes so the team can start reviewing them in the weekly meetings",
+      "owner": "marmijo",
+      "deadline": null,
+      "deadline_text": null,
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "15:39:42",
+        "quote": "I will generate the list of F46 changes"
+      }
+    },
+    {
+      "id": "A2",
+      "task": "Add the new GitLab registry-limit information to the FCOS tracker issue 2263",
+      "owner": "ydesouza",
+      "deadline": null,
+      "deadline_text": "after the meeting",
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "15:56:29",
+        "quote": "I will add this new information in the issue after the meeting"
+      }
+    },
+    {
+      "id": "A3",
+      "task": "Review spresti's Ignition docs PR (coreos/ignition#2376) with the new de-duplicated docs pages",
+      "owner": "ydesouza",
+      "deadline": null,
+      "deadline_text": "ASAP",
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "16:07:41",
+        "quote": "I will review this one ASAP"
+      }
+    }
+  ],
+  "borderline": [
+    {
+      "task": "Post the meeting-start announcement in the Bootc channel",
+      "owner": "ydesouza",
+      "time": "15:34:22",
+      "reason": "Said 'right now', so likely done during the meeting, but the log does not confirm it"
+    },
+    {
+      "task": "Revisit reverting to a 200-layer limit if GitLab's rollout of the 400 limit will take a long time",
+      "owner": null,
+      "time": "15:54:33",
+      "reason": "Conditional follow-up with no owner; part of D1's 'pivot if long' clause"
+    },
+    {
+      "task": "Act as release lead for the last FCOS release of the year on 2026-12-15",
+      "owner": "ydesouza",
+      "time": "15:59:51",
+      "reason": "Statement of the existing release rotation under the proposal, not a new commitment made in the meeting"
+    },
+    {
+      "task": "Apply the adjusted end-of-year release schedule (update rotation/issue 2253)",
+      "owner": "marmijo",
+      "time": "15:58:31",
+      "reason": "Implied by D2 ('we'll be adjusting'), but no concrete task or owner commitment is stated"
+    },
+    {
+      "task": "De-duplicate the docs as part of the Butane-to-Ignition merge",
+      "owner": "spresti",
+      "time": "16:05:10",
+      "reason": "One person's plan, already underway via a PR shared for input; the group did not settle it, and further work is not stated as a task"
+    },
+    {
+      "task": "Update fcos-meeting-action to announce the meeting in the 'Bootable Image Unification' and 'CoreOS' channels",
+      "owner": "marmijo",
+      "time": "15:34:27",
+      "reason": "Audit: PR opened and approved in the meeting but not shown as merged"
+    }
+  ],
+  "excluded": [
+    {
+      "task": "Ask GitLab in the issue what the lead time is for raising the limit to 400",
+      "owner": "dustymabe",
+      "time": "15:54:33",
+      "reason": "Done during the meeting: comment posted at 15:55:19"
+    },
+    {
+      "task": "Submit Fedora 46 change requests by the deadlines",
+      "owner": null,
+      "time": "15:39:15",
+      "reason": "General conditional reminder ('if we are working on any'), not a task"
+    },
+    {
+      "task": "Complete the go fix output for Ignition",
+      "owner": "cadejacobson",
+      "time": "16:04:02",
+      "reason": "Work already done, reported as a win"
+    },
+    {
+      "task": "Analyze shared layers between successive FCOS releases",
+      "owner": "dustymabe",
+      "time": "15:51:53",
+      "reason": "Vague wish ('would be interested in the results'), no owner or commitment"
+    }
+  ],
+  "notes": "Meeting date is Wednesday 2026-12-02. D2: marmijo first typed the new release date as 2026-01-05 (15:59:49) and corrected it to 2027-01-05 at 16:00:16; the corrected date is used. D3: ydesouza first proposed wrong dates (12-19, 12-26, 01-03, which fall on weekends); hricky and angelcr pointed this out and the corrected Wednesday dates (2026-12-23 last meeting, 2026-12-30 cancelled, 2027-01-06 back) were agreed; only the corrected version is a decision. D1 is a decision to keep the status quo; dustymabe's question to GitLab was done in-meeting so it is excluded. A1 has no stated deadline even though it is meant for review in upcoming weekly meetings, so deadline is null. A2 'after the meeting' gives no date, so null with the words kept. The roll call, cookies and zodbot messages are ignored."
+}

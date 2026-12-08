@@ -1,0 +1,76 @@
+{
+ "items": [
+  {
+   "id": "A1",
+   "status": "in_progress",
+   "evidence": {
+    "time": "17:05:29",
+    "quote": "still working on bumping the mailing list thread on Skyline SBOM to restart discussion"
+   },
+   "reason": "Still working on the bump, not yet finished."
+  },
+  {
+   "id": "A2",
+   "status": "slipped",
+   "evidence": {
+    "time": "17:06:44",
+    "quote": "he'll be checking later today"
+   },
+   "reason": "Check not yet done and carried to later that day."
+  },
+  {
+   "id": "A4",
+   "status": "done",
+   "evidence": {
+    "time": "17:07:46",
+    "quote": "bauzas and i have been added here as TC/VMT liaisons"
+   },
+   "reason": "Wiki updated with VMT liaisons after the resolution merged."
+  },
+  {
+   "id": "A5",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed."
+  },
+  {
+   "id": "A6",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed."
+  },
+  {
+   "id": "A7",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed."
+  },
+  {
+   "id": "A8",
+   "status": "slipped",
+   "evidence": {
+    "time": "17:25:28",
+    "quote": "we probably need some bright ideas, and can continue brainstorming that together"
+   },
+   "reason": "No proposal written yet; still brainstorming."
+  },
+  {
+   "id": "A9",
+   "status": "slipped",
+   "evidence": {
+    "time": "17:25:10",
+    "quote": "no progress to note here"
+   },
+   "reason": "No progress reported on SIG documentation and onboarding."
+  },
+  {
+   "id": "A10",
+   "status": "done",
+   "evidence": {
+    "time": "17:01:47",
+    "quote": "^ Zoom link here as well"
+   },
+   "reason": "Video call details were shared for this meeting."
+  }
+ ]
+}

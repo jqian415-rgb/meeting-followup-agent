@@ -1,0 +1,67 @@
+{
+ "items": [
+  {
+   "id": "E1",
+   "status": "in_progress",
+   "evidence": {
+    "time": "17:05:29",
+    "quote": "still working on bumping the mailing list thread on Skyline SBOM to restart discussion"
+   },
+   "reason": "Work ongoing, not finished."
+  },
+  {
+   "id": "E2",
+   "status": "slipped",
+   "evidence": {
+    "time": "17:06:44",
+    "quote": "he'll be checking later today"
+   },
+   "reason": "Not yet checked, still planned."
+  },
+  {
+   "id": "E3",
+   "status": "done",
+   "evidence": {
+    "time": "17:07:46",
+    "quote": "bauzas and i have been added here as TC/VMT liaisons"
+   },
+   "reason": "Wiki updated after resolution merged."
+  },
+  {
+   "id": "E4",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not mentioned in the transcript."
+  },
+  {
+   "id": "E5",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not mentioned in the transcript."
+  },
+  {
+   "id": "E6",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not mentioned in the transcript."
+  },
+  {
+   "id": "E7",
+   "status": "slipped",
+   "evidence": {
+    "time": "17:25:10",
+    "quote": "no progress to note here"
+   },
+   "reason": "No progress on SIG documentation/onboarding; brainstorming continues."
+  },
+  {
+   "id": "E8",
+   "status": "done",
+   "evidence": {
+    "time": "17:01:09",
+    "quote": "Today's meeting is being held primarily via video call."
+   },
+   "reason": "Video meeting details were shared at the start."
+  }
+ ]
+}

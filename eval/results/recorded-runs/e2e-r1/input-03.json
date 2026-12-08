@@ -1,0 +1,64 @@
+{
+  "pair": "03",
+  "meeting_n": "ubuntu-mir-2025-03-11",
+  "meeting_n1": "ubuntu-mir-2025-03-18",
+  "extracted_from": "/mnt/project-files/meeting-pipeline/runs/v4-r1/ubuntu-mir-2025-03-11.json",
+  "items": [
+    {
+      "id": "E1",
+      "task": "Promote tinysparql to main",
+      "owner": "cpaelzer",
+      "deadline_text": null,
+      "source_quote": "I'll remove once I fixed it by promoting",
+      "source_time": "15:45"
+    },
+    {
+      "id": "E2",
+      "task": "Remove the nautilus and tracker-miners bug tasks from the tinysparql MIR bug after promoting",
+      "owner": "cpaelzer",
+      "deadline_text": null,
+      "source_quote": "I'll remove once I fixed it by promoting",
+      "source_time": "15:45"
+    },
+    {
+      "id": "E3",
+      "task": "Follow up with the release team to ignore the tracker autopkgtest failures that would block tinysparql from migrating",
+      "owner": "jbicha",
+      "deadline_text": null,
+      "source_quote": "I'll follow up with the release team to ignore the tracker autopkgtest failures which would block tinysparql from migrating",
+      "source_time": "15:46"
+    },
+    {
+      "id": "E4",
+      "task": "Promote libpisp",
+      "owner": "cpaelzer",
+      "deadline_text": "tomorrow",
+      "source_quote": "I'll promote that tomorrow - ok pushkarnk ?",
+      "source_time": "15:38"
+    },
+    {
+      "id": "E5",
+      "task": "Handle fonts-inter (xdg-desktop-portal dependency)",
+      "owner": "jbicha",
+      "deadline_text": null,
+      "source_quote": "jbicha: I'll keep it with you until you have the time for it",
+      "source_time": "15:41"
+    },
+    {
+      "id": "E6",
+      "task": "Review the nghttp3 MIR",
+      "owner": "didrocks",
+      "deadline_text": null,
+      "source_quote": "didrocks: could I lean to you for that",
+      "source_time": "15:47"
+    },
+    {
+      "id": "E7",
+      "task": "Read the Meetingology Matrix edition announcement and form an opinion on moving the meeting to Matrix",
+      "owner": "cpaelzer",
+      "deadline_text": null,
+      "source_quote": "I'll give it a read and build my opinion",
+      "source_time": "15:57"
+    }
+  ]
+}

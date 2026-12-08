@@ -1,0 +1,61 @@
+{
+ "items": [
+  {
+   "id": "E1",
+   "status": "slipped",
+   "evidence": {
+    "time": "17:05:29",
+    "quote": "still working on bumping the mailing list thread on Skyline SBOM to restart discussion"
+   },
+   "reason": "Bump not yet done, still pending."
+  },
+  {
+   "id": "E2",
+   "status": "slipped",
+   "evidence": {
+    "time": "17:06:44",
+    "quote": "he'll be checking later today"
+   },
+   "reason": "Check was deferred to later that day."
+  },
+  {
+   "id": "E3",
+   "status": "done",
+   "evidence": {
+    "time": "17:07:46",
+    "quote": "bauzas and i have been added here as TC/VMT liaisons"
+   },
+   "reason": "Wiki updated after the resolution merged."
+  },
+  {
+   "id": "E4",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed in the transcript."
+  },
+  {
+   "id": "E5",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed in the transcript."
+  },
+  {
+   "id": "E6",
+   "status": "slipped",
+   "evidence": {
+    "time": "17:25:10",
+    "quote": "no progress to note here"
+   },
+   "reason": "No progress; brainstorming to continue."
+  },
+  {
+   "id": "E7",
+   "status": "done",
+   "evidence": {
+    "time": "17:01:47",
+    "quote": "^ Zoom link here as well"
+   },
+   "reason": "Video meeting details were shared."
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+Source: https://meetbot.fedoraproject.org/meeting-1_matrix_fedoraproject-org/2026-11-25/fedora-coreos-meeting.2026-11-25-15.30.log.html
+Fedora CoreOS weekly meeting, Matrix, Wednesday 2026-11-25, times in UTC.
+
+[15:30:25] <angelcr> !startmeeting fedora_coreos_meeting
+[15:30:27] <meetbot> Meeting started at 2026-11-25 15:30:25 UTC
+[15:30:28] <meetbot> The Meeting name is 'fedora_coreos_meeting'
+[15:30:35] <angelcr> !topic roll call
+[15:30:54] <hricky> !hi
+[15:30:55] <zodbot> Hristo Marinov: Hristo Marinov (hricky) - he / him / his
+[15:33:54] <rapneset> !hi
+[15:33:57] <zodbot> rapneset: Rolv Apneseth (rapneset)
+[15:34:32] <angelcr> Seems it will be quiet today, a lot of holidays around this time :D
+[15:34:42] <rapneset> Might be a quick one then
+[15:34:52] <hricky> Yeah, it looks like there aren't many attendees today. 🙂
+[15:35:01] <angelcr> !topic Action items from last meeting
+[15:35:11] <angelcr> !info there are no action items from the last meeting
+[15:35:35] <angelcr> !topic Review Fedora 46 Release Schedule
+[15:35:47] <angelcr> !link https://fedorapeople.org/groups/schedule/f-46/f-46-key-tasks.html
+[15:36:13] <jbtrystram> !hi
+[15:36:15] <zodbot> jbtrystram: Jean-Baptiste Trystram (jbtrystram) - he / him / his
+[15:36:37] <angelcr> It seems like there is nothing in the schedule until next month, where we will have a Change Checkpoint
+[15:37:25] <angelcr> !topic No meeting topics found.
+[15:37:40] <jbtrystram> do we have topics in the bootc tracker ?
+[15:37:53] <angelcr> Good question, do you have the URL for that ?
+[15:37:54] <jbtrystram> Since this meeting now hosts the bootc community meeting as well
+[15:38:05] <jbtrystram> https://forge.fedoraproject.org/atomic/tracker/issues
+[15:38:10] <angelcr> I can add it to the meeting action checklist, so that we can start going over it every week
+[15:38:21] <jbtrystram> !todo add the bootc tracker link to the meeting action checklist
+[15:39:21] <angelcr> There are  a couple with the meeting label:
+[15:39:21] <angelcr> 
+[15:39:21] <angelcr> https://forge.fedoraproject.org/atomic/tracker/issues?q=&type=all&sort=relevance&labels=6457&state=open&milestone=0&project=0&assignee=0&poster=0
+[15:39:37] <angelcr> There are  a couple with the meeting label:
+[15:40:05] <angelcr> !topic bootc tracker meetings
+[15:40:09] <hricky> I'll try to do this.
+[15:40:09] <jbtrystram> do we have bootc folks here ? 
+[15:40:14] <angelcr> !link https://forge.fedoraproject.org/atomic/tracker/issues?q=&type=all&sort=relevance&labels=6457&state=open&milestone=0&project=0&assignee=0&poster=0
+[15:40:25] <jbtrystram> i know we are suppoosed to be bootc folks, but... :) 
+[15:40:44] <zodbot> rapneset gave a cookie to hricky. They now have 32 cookies, 6 of which were obtained in the Fedora 45 release cycle
+[15:40:49] <zodbot> jbtrystram gave a cookie to hricky. They now have 33 cookies, 7 of which were obtained in the Fedora 45 release cycle
+[15:40:53] <zodbot> acervera gave a cookie to hricky. They now have 34 cookies, 8 of which were obtained in the Fedora 45 release cycle
+[15:42:27] <hricky> We *are* all bootc folks. 🙂
+[15:44:05] <angelcr> I think that we can move to the open floor, I am not sure if there is much to discuss from the bootc tracker right now, given a lot of people were unable to attend todays meeting
+[15:44:19] <angelcr> unless anyone has something they would like to bring up from the bootc issues? 
+[15:45:04] <jbtrystram> Another thing to add to the tracker
+[15:45:22] <jbtrystram> we should also share the message that the meeting is starting into https://matrix.to/#/#bootc:fedoraproject.org
+[15:45:34] <angelcr> Good point!
+[15:46:28] <angelcr> !action update fcos-meeting-action to announce that meeting is starting in 'Bootable Image Unification' as well as 'CoreOS' channels
+[15:48:37] <angelcr> I think that we can move onto the open floor now
+[15:48:48] <angelcr> !topic Open Floor
+[15:52:20] <angelcr> Also to do with bootc, https://forge.fedoraproject.org/atomic, that still says that bootc meetings are on Tuesdays at 15:00
+[15:52:36] <angelcr> Is this the sole meeting for both teams now ? If so we should probably update it
+[15:53:38] <hricky> I'll try to also do this.
+[15:54:01] <angelcr> Thanks!
+[15:55:34] <angelcr> I've not used forge - what needs to be done to become a member of the org ? So that I can also help with contributions / issue labels for meetings ...
+[15:55:52] <angelcr> I've not used fedora forge - what needs to be done to become a member of the org ? So that I can also help with contributions / issue labels for meetings ...
+[15:56:23] <jbtrystram> Ask in #bootc:fedoraproject.org 
+[15:56:34] <angelcr> Will do!
+[15:58:04] <hricky> You'll need to ask one of the sponsors to add you to the team.
+[15:59:43] <angelcr> If no one else has anything to discuss in the open floor, we can end earlier than scheduled today, I will give it a few more minutes just in case 
+[16:03:34] <angelcr> Thanks everyone for attending!
+[16:03:35] <angelcr> !endmeeting

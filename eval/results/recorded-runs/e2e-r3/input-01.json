@@ -1,0 +1,72 @@
+{
+  "pair": "01",
+  "meeting_n": "openstack-tc-2025-04-29",
+  "meeting_n1": "openstack-tc-2025-05-06",
+  "extracted_from": "/mnt/project-files/meeting-pipeline/runs/v4-r3/openstack-tc-2025-04-29.json",
+  "items": [
+    {
+      "id": "E1",
+      "task": "Bump the Skyline SBOM issue on the original mailing list post",
+      "owner": "gouthamr",
+      "deadline_text": "this week",
+      "source_quote": "we stated that we'd prefer discussing the SBOM issue on the original ML post.. i'll bump it up this week",
+      "source_time": "17:07:06"
+    },
+    {
+      "id": "E2",
+      "task": "Check the heat, ironic and manila grenade jobs and see whether anything is needed",
+      "owner": "gmaan",
+      "deadline_text": "today",
+      "source_quote": "I will check heat/ironic/manila one today if anything needed",
+      "source_time": "17:09:58"
+    },
+    {
+      "id": "E3",
+      "task": "Update the liaisons wiki to list bauzas as TC liaison for the VMT once the resolution merges",
+      "owner": "gouthamr",
+      "deadline_text": "once the resolution merges",
+      "source_quote": "i'll update the wiki once the resolution merges",
+      "source_time": "17:20:09"
+    },
+    {
+      "id": "E4",
+      "task": "Move the PTG action items to the tracker and follow up with the owners",
+      "owner": "gouthamr",
+      "deadline_text": null,
+      "source_quote": "will move them and bug folks appropriately..",
+      "source_time": "17:21:16"
+    },
+    {
+      "id": "E5",
+      "task": "Press the need to reduce i18n source strings with the i18n SIG",
+      "owner": "gouthamr",
+      "deadline_text": null,
+      "source_quote": "true, i can press on this need..",
+      "source_time": "17:27:41"
+    },
+    {
+      "id": "E6",
+      "task": "Pass the Scientific SIG Slack invite along to the people asking about the SIG",
+      "owner": "fungi",
+      "deadline_text": null,
+      "source_quote": "i'll pass that along",
+      "source_time": "17:45:15"
+    },
+    {
+      "id": "E7",
+      "task": "Write up and combine thoughts on tracking SIG activity and onboarding new SIG members into a proposal",
+      "owner": "noonedeadpunk",
+      "deadline_text": null,
+      "source_quote": "I can do a writing part and combine thoughts together",
+      "source_time": "17:55:45"
+    },
+    {
+      "id": "E8",
+      "task": "Share details of next week's Video+IRC TC meeting",
+      "owner": "gouthamr",
+      "deadline_text": null,
+      "source_quote": "i'll share details as usual",
+      "source_time": "18:02:18"
+    }
+  ]
+}

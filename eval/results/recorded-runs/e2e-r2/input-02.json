@@ -1,0 +1,104 @@
+{
+  "pair": "02",
+  "meeting_n": "openstack-tc-2025-09-16",
+  "meeting_n1": "openstack-tc-2025-09-23",
+  "extracted_from": "/mnt/project-files/meeting-pipeline/runs/v4-r2/openstack-tc-2025-09-16.json",
+  "items": [
+    {
+      "id": "E1",
+      "task": "Compile the discussion on election issues and start a mail thread on openstack-discuss",
+      "owner": "gouthamr",
+      "deadline_text": null,
+      "source_quote": "i'll take an AI to compile that information and start a mail thread on openstack-discuss",
+      "source_time": "17:08:06"
+    },
+    {
+      "id": "E2",
+      "task": "Finish the project list of charset definitions in migrations",
+      "owner": "noonedeadpunk",
+      "deadline_text": "by EOD",
+      "source_quote": "I'll totally finish with the project list by EOD",
+      "source_time": "17:20:38"
+    },
+    {
+      "id": "E3",
+      "task": "Bump the leaderless team threads on the mailing list and suggest next steps (venus retirement proposal, check whether Vitrage and OpenStack Charms prefer DPL or a SIG)",
+      "owner": "gouthamr",
+      "deadline_text": null,
+      "source_quote": "i could bump the threads again and suggest the next steps",
+      "source_time": "17:33:39"
+    },
+    {
+      "id": "E4",
+      "task": "Mention the need for a volunteer to lead AlmaLinux testing (pop up team) on the mailing list again",
+      "owner": "gouthamr",
+      "deadline_text": null,
+      "source_quote": "i'll mention this to the ML again",
+      "source_time": "17:49:20"
+    },
+    {
+      "id": "E5",
+      "task": "Send out the list of confirmed PTG teams",
+      "owner": "diablo_rojo",
+      "deadline_text": "this week",
+      "source_quote": "I was going to send the list of confirmed teams out this week",
+      "source_time": "17:51:48"
+    },
+    {
+      "id": "E6",
+      "task": "Send out the PTG slot sign-up email",
+      "owner": "diablo_rojo",
+      "deadline_text": "early next week",
+      "source_quote": "I will likely get the sign up out early next week.",
+      "source_time": "17:51:48"
+    },
+    {
+      "id": "E7",
+      "task": "Include the TC recommendation to prioritize cross-project discussions on Oct 27-28 in the PTG sign-up kickoff email",
+      "owner": "diablo_rojo",
+      "deadline_text": null,
+      "source_quote": "I can definitely make that recommendation.",
+      "source_time": "17:53:35"
+    },
+    {
+      "id": "E8",
+      "task": "Add a TC+project maintainers discussion to the PTG schedule",
+      "owner": "gouthamr",
+      "deadline_text": null,
+      "source_quote": "i'll throw in the TC+project maintainers discussion too",
+      "source_time": "17:56:00"
+    },
+    {
+      "id": "E9",
+      "task": "Share the etherpad for planning TC PTG discussion topics",
+      "owner": "gouthamr",
+      "deadline_text": null,
+      "source_quote": "i'll share the etherpad here so we can plan topics for the TC discussions",
+      "source_time": "17:57:10"
+    },
+    {
+      "id": "E10",
+      "task": "Try to schedule the TC+project maintainers session before the call to schedule all project PTG slots",
+      "owner": "gouthamr",
+      "deadline_text": null,
+      "source_quote": "oh, will try that mnasiadka",
+      "source_time": "17:58:51"
+    },
+    {
+      "id": "E11",
+      "task": "Import the ply code into yaql as a private module",
+      "owner": "tkajinam",
+      "deadline_text": null,
+      "source_quote": "my plan was to import the ply code into yaql as its private module",
+      "source_time": "18:07:55"
+    },
+    {
+      "id": "E12",
+      "task": "Respond on the mailing list thread about the status of ply",
+      "owner": "gouthamr",
+      "deadline_text": null,
+      "source_quote": "i can respond on the ML thread",
+      "source_time": "18:09:27"
+    }
+  ]
+}

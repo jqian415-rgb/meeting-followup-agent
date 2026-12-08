@@ -1,0 +1,346 @@
+{
+  "dev": [
+    {
+      "action_recall": "90%",
+      "action_precision": "95%",
+      "owner_accuracy": "100%",
+      "deadline_accuracy": "100%",
+      "decision_recall": "75%",
+      "decision_precision": "100%",
+      "counts": {
+        "action": {
+          "key": 21,
+          "agent": 20,
+          "tp": 19,
+          "fp": 1,
+          "neutral": 0,
+          "owner_ok": 19,
+          "deadline_ok": 19
+        },
+        "decision": {
+          "key": 8,
+          "agent": 6,
+          "tp": 6,
+          "fp": 0,
+          "neutral": 0,
+          "owner_ok": 0,
+          "deadline_ok": 0
+        }
+      }
+    },
+    {
+      "action_recall": "90%",
+      "action_precision": "95%",
+      "owner_accuracy": "100%",
+      "deadline_accuracy": "95%",
+      "decision_recall": "75%",
+      "decision_precision": "100%",
+      "counts": {
+        "action": {
+          "key": 21,
+          "agent": 20,
+          "tp": 19,
+          "fp": 1,
+          "neutral": 0,
+          "owner_ok": 19,
+          "deadline_ok": 18
+        },
+        "decision": {
+          "key": 8,
+          "agent": 6,
+          "tp": 6,
+          "fp": 0,
+          "neutral": 0,
+          "owner_ok": 0,
+          "deadline_ok": 0
+        }
+      }
+    },
+    {
+      "action_recall": "95%",
+      "action_precision": "95%",
+      "owner_accuracy": "100%",
+      "deadline_accuracy": "95%",
+      "decision_recall": "75%",
+      "decision_precision": "100%",
+      "counts": {
+        "action": {
+          "key": 21,
+          "agent": 21,
+          "tp": 20,
+          "fp": 1,
+          "neutral": 0,
+          "owner_ok": 20,
+          "deadline_ok": 19
+        },
+        "decision": {
+          "key": 8,
+          "agent": 6,
+          "tp": 6,
+          "fp": 0,
+          "neutral": 0,
+          "owner_ok": 0,
+          "deadline_ok": 0
+        }
+      }
+    }
+  ],
+  "heldout": [
+    {
+      "action_recall": "100%",
+      "action_precision": "100%",
+      "owner_accuracy": "95%",
+      "deadline_accuracy": "91%",
+      "decision_recall": "81%",
+      "decision_precision": "100%",
+      "counts": {
+        "action": {
+          "key": 44,
+          "agent": 55,
+          "tp": 44,
+          "fp": 0,
+          "neutral": 11,
+          "owner_ok": 42,
+          "deadline_ok": 40
+        },
+        "decision": {
+          "key": 36,
+          "agent": 32,
+          "tp": 29,
+          "fp": 0,
+          "neutral": 3,
+          "owner_ok": 0,
+          "deadline_ok": 0
+        }
+      }
+    },
+    {
+      "action_recall": "100%",
+      "action_precision": "100%",
+      "owner_accuracy": "95%",
+      "deadline_accuracy": "89%",
+      "decision_recall": "81%",
+      "decision_precision": "100%",
+      "counts": {
+        "action": {
+          "key": 44,
+          "agent": 52,
+          "tp": 44,
+          "fp": 0,
+          "neutral": 8,
+          "owner_ok": 42,
+          "deadline_ok": 39
+        },
+        "decision": {
+          "key": 36,
+          "agent": 33,
+          "tp": 29,
+          "fp": 0,
+          "neutral": 4,
+          "owner_ok": 0,
+          "deadline_ok": 0
+        }
+      }
+    },
+    {
+      "action_recall": "93%",
+      "action_precision": "100%",
+      "owner_accuracy": "95%",
+      "deadline_accuracy": "93%",
+      "decision_recall": "81%",
+      "decision_precision": "100%",
+      "counts": {
+        "action": {
+          "key": 44,
+          "agent": 50,
+          "tp": 41,
+          "fp": 0,
+          "neutral": 9,
+          "owner_ok": 39,
+          "deadline_ok": 38
+        },
+        "decision": {
+          "key": 36,
+          "agent": 33,
+          "tp": 29,
+          "fp": 0,
+          "neutral": 4,
+          "owner_ok": 0,
+          "deadline_ok": 0
+        }
+      }
+    }
+  ],
+  "heldout_noboston": [
+    {
+      "action_recall": "100%",
+      "action_precision": "100%",
+      "owner_accuracy": "94%",
+      "deadline_accuracy": "88%",
+      "decision_recall": "67%",
+      "decision_precision": "100%",
+      "counts": {
+        "action": {
+          "key": 34,
+          "agent": 43,
+          "tp": 34,
+          "fp": 0,
+          "neutral": 9,
+          "owner_ok": 32,
+          "deadline_ok": 30
+        },
+        "decision": {
+          "key": 21,
+          "agent": 17,
+          "tp": 14,
+          "fp": 0,
+          "neutral": 3,
+          "owner_ok": 0,
+          "deadline_ok": 0
+        }
+      }
+    },
+    {
+      "action_recall": "100%",
+      "action_precision": "100%",
+      "owner_accuracy": "94%",
+      "deadline_accuracy": "85%",
+      "decision_recall": "67%",
+      "decision_precision": "100%",
+      "counts": {
+        "action": {
+          "key": 34,
+          "agent": 41,
+          "tp": 34,
+          "fp": 0,
+          "neutral": 7,
+          "owner_ok": 32,
+          "deadline_ok": 29
+        },
+        "decision": {
+          "key": 21,
+          "agent": 18,
+          "tp": 14,
+          "fp": 0,
+          "neutral": 4,
+          "owner_ok": 0,
+          "deadline_ok": 0
+        }
+      }
+    },
+    {
+      "action_recall": "91%",
+      "action_precision": "100%",
+      "owner_accuracy": "94%",
+      "deadline_accuracy": "90%",
+      "decision_recall": "67%",
+      "decision_precision": "100%",
+      "counts": {
+        "action": {
+          "key": 34,
+          "agent": 39,
+          "tp": 31,
+          "fp": 0,
+          "neutral": 8,
+          "owner_ok": 29,
+          "deadline_ok": 28
+        },
+        "decision": {
+          "key": 21,
+          "agent": 18,
+          "tp": 14,
+          "fp": 0,
+          "neutral": 4,
+          "owner_ok": 0,
+          "deadline_ok": 0
+        }
+      }
+    }
+  ],
+  "all10": [
+    {
+      "action_recall": "97%",
+      "action_precision": "98%",
+      "owner_accuracy": "97%",
+      "deadline_accuracy": "94%",
+      "decision_recall": "80%",
+      "decision_precision": "100%",
+      "counts": {
+        "action": {
+          "key": 65,
+          "agent": 75,
+          "tp": 63,
+          "fp": 1,
+          "neutral": 11,
+          "owner_ok": 61,
+          "deadline_ok": 59
+        },
+        "decision": {
+          "key": 44,
+          "agent": 38,
+          "tp": 35,
+          "fp": 0,
+          "neutral": 3,
+          "owner_ok": 0,
+          "deadline_ok": 0
+        }
+      }
+    },
+    {
+      "action_recall": "97%",
+      "action_precision": "98%",
+      "owner_accuracy": "97%",
+      "deadline_accuracy": "90%",
+      "decision_recall": "80%",
+      "decision_precision": "100%",
+      "counts": {
+        "action": {
+          "key": 65,
+          "agent": 72,
+          "tp": 63,
+          "fp": 1,
+          "neutral": 8,
+          "owner_ok": 61,
+          "deadline_ok": 57
+        },
+        "decision": {
+          "key": 44,
+          "agent": 39,
+          "tp": 35,
+          "fp": 0,
+          "neutral": 4,
+          "owner_ok": 0,
+          "deadline_ok": 0
+        }
+      }
+    },
+    {
+      "action_recall": "94%",
+      "action_precision": "98%",
+      "owner_accuracy": "97%",
+      "deadline_accuracy": "93%",
+      "decision_recall": "80%",
+      "decision_precision": "100%",
+      "counts": {
+        "action": {
+          "key": 65,
+          "agent": 71,
+          "tp": 61,
+          "fp": 1,
+          "neutral": 9,
+          "owner_ok": 59,
+          "deadline_ok": 57
+        },
+        "decision": {
+          "key": 44,
+          "agent": 39,
+          "tp": 35,
+          "fp": 0,
+          "neutral": 4,
+          "owner_ok": 0,
+          "deadline_ok": 0
+        }
+      }
+    }
+  ]
+}

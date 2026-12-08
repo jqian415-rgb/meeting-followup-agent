@@ -1,0 +1,12 @@
+{"decisions": [
+  {"summary": "Vendor ply into yaql as a private module (BSD-3 licensing is acceptable under TC licensing requirements; no change needed in heat or mistral)", "made_by": "gtema favored vendoring, gouthamr and fungi confirmed licensing, tkajinam's plan accepted", "result": "agreed", "source": {"time": "18:08:14", "quote": "that sounds like a good plan to"}}],
+ "action_items": [
+  {"task": "Compile the election-issue discussion and start a mail thread on openstack-discuss", "owner": "gouthamr", "deadline": null, "deadline_text": null, "source": {"time": "17:08:06", "quote": "i'll take an AI to compile that information and start a mail thread on openstack-discuss"}},
+  {"task": "Finish the project list showing which projects define charset in migrations", "owner": "noonedeadpunk", "deadline": "2025-09-16", "deadline_text": "by EOD", "source": {"time": "17:20:38", "quote": "I'll totally finish with the project list by EOD"}},
+  {"task": "Bump the leaderless-team mailing list threads and suggest next steps (venus retirement proposal, check Vitrage and Charms for DPL or SIG handoff)", "owner": "gouthamr", "deadline": null, "deadline_text": null, "source": {"time": "17:33:39", "quote": "i could bump the threads again and suggest the next steps:"}},
+  {"task": "Mention the AlmaLinux testing pop-up team volunteer need on the mailing list again", "owner": "gouthamr", "deadline": null, "deadline_text": null, "source": {"time": "17:49:20", "quote": "i'll mention this to the ML again"}},
+  {"task": "Send out the list of confirmed PTG teams", "owner": "diablo_rojo", "deadline": "2025-09-19", "deadline_text": "this week", "source": {"time": "17:51:48", "quote": "I was going to send the list of confirmed teams out this week"}},
+  {"task": "Send out the PTG sign-up, including the recommendation that teams prioritize cross-project discussions on Oct 27-28", "owner": "diablo_rojo", "deadline": null, "deadline_text": "early next week", "source": {"time": "17:51:48", "quote": "I will likely get the sign up out early next week."}},
+  {"task": "Share the etherpad for planning TC PTG discussion topics", "owner": "gouthamr", "deadline": null, "deadline_text": null, "source": {"time": "17:57:10", "quote": "i'll share the etherpad here so we can plan topics for the TC discussions"}},
+  {"task": "Respond on the mailing list thread about vendoring ply into yaql", "owner": "gouthamr", "deadline": null, "deadline_text": null, "source": {"time": "18:09:27", "quote": "i can respond on the ML thread"}}
+ ]}

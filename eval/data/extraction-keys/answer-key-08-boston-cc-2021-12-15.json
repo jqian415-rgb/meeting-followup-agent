@@ -1,0 +1,422 @@
+{
+  "meeting": {
+    "id": "boston-cc-2021-12-15",
+    "title": "Boston City Council (10 agenda items, MeetingBank)",
+    "date": "2021-12-15",
+    "source_url": "MeetingBank (huuuyeah/meetingbank), uid BostonCC_12152021_*",
+    "labeler": "drafted by Claude (labeling session); independently audited by a separate Claude session 2026-12-05 (see audit/)",
+    "guide_version": "1.0"
+  },
+  "decisions": [
+    {
+      "id": "D1",
+      "summary": "Docket 0600: accept the Government Operations committee report and pass, in a new draft, the ordinance creating a task force to address literacy rates in the City of Boston (lead sponsor Councilor Mejia)",
+      "made_by": "Councilor Edwards (chair, Government Operations) sought acceptance and passage",
+      "result": "passed by roll call; final tally not captured in captions (no nays heard)",
+      "source": {
+        "time": "item 1",
+        "quote": "passage of Docket 0600 in a new draft"
+      }
+    },
+    {
+      "id": "D2",
+      "summary": "Docket 0638: accept the committee report and pass, in a new draft, the ordinance creating the Boston Commemoration Commission (lead sponsor Councilor Bok)",
+      "made_by": "Councilor Edwards (chair, Government Operations) sought acceptance and passage",
+      "result": "passed by roll call; final tally not captured in captions (no nays heard)",
+      "source": {
+        "time": "item 2",
+        "quote": "The committee report has been accepted in docket 20638 has passed in a new draft"
+      }
+    },
+    {
+      "id": "D3",
+      "summary": "Docket 1167: accept the committee report and pass the order authorizing the City to accept and expend a $13,520,000 FY21 Urban Areas Security Initiative grant, administered by the Mayor's Office of Emergency Management",
+      "made_by": "Councilor Campbell (chair, Public Safety and Criminal Justice) sought acceptance and passage; Councilor Arroyo spoke in favor with reservations",
+      "result": "passed (voice vote, 'the ayes have it'; no count)",
+      "source": {
+        "time": "item 4",
+        "quote": "The docket 1167 has passed."
+      }
+    },
+    {
+      "id": "D4",
+      "summary": "Docket 1168: accept the committee report and pass the order authorizing the City to accept and expend an FY22 Title III-C grant (about $2.77 million; caption garbled) administered by the Age Strong Commission",
+      "made_by": "Councilor Breadon (chair, Strong Women, Families and Communities) sought acceptance and passage",
+      "result": "passed (voice vote, 'the ayes have it')",
+      "source": {
+        "time": "item 5",
+        "quote": "Docket 1168 has passed."
+      }
+    },
+    {
+      "id": "D5",
+      "summary": "Docket 1169: pass the order authorizing the City to accept and expend an Older Americans Act Title III grant administered by the Age Strong Commission",
+      "made_by": "Councilor Breadon (chair, Strong Women, Families and Communities) sought acceptance and passage",
+      "result": "passed (voice vote, 'the ayes have it')",
+      "source": {
+        "time": "item 5",
+        "quote": "Docket 1169 has also been passed."
+      }
+    },
+    {
+      "id": "D6",
+      "summary": "Docket 1170: pass the order authorizing the City to accept and expend an Older Americans Act Title III grant for caregiver services for older adults, administered by the Age Strong Commission",
+      "made_by": "Councilor Breadon (chair, Strong Women, Families and Communities) sought acceptance and passage",
+      "result": "passed (voice vote, 'the ayes have it')",
+      "source": {
+        "time": "item 5",
+        "quote": "Docket 1170 has been passed"
+      }
+    },
+    {
+      "id": "D7",
+      "summary": "Docket 1171: pass the order authorizing the City to accept and expend a $417,870 FY22 Title III grant for administration of Title III programs, administered by the Age Strong Commission",
+      "made_by": "Councilor Breadon (chair, Strong Women, Families and Communities) sought acceptance and passage",
+      "result": "passed (voice vote, 'the ayes have it')",
+      "source": {
+        "time": "item 5",
+        "quote": "docket 1171 has also been passed"
+      }
+    },
+    {
+      "id": "D8",
+      "summary": "Docket 1207: accept the committee report and pass the order authorizing the City to accept and expend a Department of Mental Health grant to fund a full-time recovery coach / forensic peer specialist working with Boston Police Department officers",
+      "made_by": "Councilor Campbell (chair, Public Safety and Criminal Justice) sought acceptance and passage",
+      "result": "passed (voice vote, 'the ayes have it')",
+      "source": {
+        "time": "item 6",
+        "quote": "Docket 12 zero seven has been passed"
+      }
+    },
+    {
+      "id": "D9",
+      "summary": "Docket 1209: pass the order authorizing the City to accept and expend a $72,600 FY22 Jail Arrest Diversion grant from the Department of Mental Health, administered by the Boston Police Department, for overtime to backfill officers in crisis intervention and mental health training",
+      "made_by": "Councilor Campbell (chair, Public Safety and Criminal Justice) sought acceptance and passage",
+      "result": "passed (voice vote, 'the ayes have it')",
+      "source": {
+        "time": "item 6",
+        "quote": "docket 1 to 0 nine has also passed"
+      }
+    },
+    {
+      "id": "D10",
+      "summary": "Docket 1219: accept the committee report and pass, in a new draft, the home rule petition for a special law regarding the disability pension for Matthew Morris",
+      "made_by": "Councilor Edwards (chair, Government Operations) sought acceptance and passage; lead sponsor Councilor Essaibi George",
+      "result": "unanimous (roll call)",
+      "source": {
+        "time": "item 7",
+        "quote": "Docket number 1219 has received a unanimous vote."
+      }
+    },
+    {
+      "id": "D11",
+      "summary": "Docket 1220: pass, in a new draft, the home rule petition for a special law regarding the disability pension for Richard Santillo",
+      "made_by": "Councilor Edwards (chair, Government Operations) sought acceptance and passage; lead sponsor Councilor Essaibi George",
+      "result": "unanimous (roll call)",
+      "source": {
+        "time": "item 7",
+        "quote": "Docket number 1220 has passed unanimously."
+      }
+    },
+    {
+      "id": "D12",
+      "summary": "Docket 1221: pass, in a new draft, the home rule petition for a special law regarding the disability pension for Scott O'Brien",
+      "made_by": "Councilor Edwards (chair, Government Operations) sought acceptance and passage; lead sponsor Councilor Essaibi George",
+      "result": "unanimous (roll call)",
+      "source": {
+        "time": "item 7",
+        "quote": "Docket 1221 has passed and a new draft."
+      }
+    },
+    {
+      "id": "D13",
+      "summary": "Docket 1239: accept the committee report and pass the order authorizing a sheltered market program under M.G.L. c. 30B s. 18 for up to six contracts for disadvantaged, minority and women-owned vendors, to be awarded by June 30, 2022",
+      "made_by": "Councilor Edwards (chair, Government Operations) sought acceptance and passage; filed by the Mayor",
+      "result": "unanimous (roll call)",
+      "source": {
+        "time": "item 8",
+        "quote": "Dockett 1239 has passed"
+      }
+    },
+    {
+      "id": "D14",
+      "summary": "Docket 1240: accept the committee report and pass the order authorizing the City to accept and expend a $399,000 East Boston Foundation grant from Massport, administered by the Age Strong Commission, for operating the East Boston Senior Center",
+      "made_by": "Councilor Breadon (chair, Strong Women, Families and Communities) sought acceptance and passage",
+      "result": "passed (voice vote, 'the ayes have it')",
+      "source": {
+        "time": "item 9",
+        "quote": "The ayes have it at 1240 has been passed"
+      }
+    },
+    {
+      "id": "D15",
+      "summary": "Docket 1274: suspend the rules and pass the order accepting, for the Mayor's Office of Emergency Management, the donation of a shower trailer valued at $38,781 from the Boston Public Health Commission",
+      "made_by": "Councilor Arroyo (chair, Public Health) moved suspension of the rules and passage",
+      "result": "passed (voice vote, 'the ayes have it')",
+      "source": {
+        "time": "item 10",
+        "quote": "Docket 1274 has been passed."
+      }
+    }
+  ],
+  "action_items": [
+    {
+      "id": "A1",
+      "task": "Accept, expend and administer the $13,520,000 FY21 Urban Areas Security Initiative grant (docket 1167) for regional planning, exercises, training and operations",
+      "owner": "Mayor's Office of Emergency Management",
+      "deadline": null,
+      "deadline_text": null,
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "item 4",
+        "quote": "to be administered by the Mayor's Office of Emergency Management"
+      }
+    },
+    {
+      "id": "A2",
+      "task": "Accept, expend and administer the FY22 Title III-C grant (docket 1168)",
+      "owner": "Age Strong Commission",
+      "deadline": null,
+      "deadline_text": null,
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "item 4",
+        "quote": "in the form of a grant for the f y 22 Title three C Award"
+      }
+    },
+    {
+      "id": "A3",
+      "task": "Accept, expend and administer the Title III grant in docket 1169",
+      "owner": "Age Strong Commission",
+      "deadline": null,
+      "deadline_text": null,
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "item 5",
+        "quote": "administered by our each strong commission"
+      }
+    },
+    {
+      "id": "A4",
+      "task": "Accept, expend and administer the Title III grant for caregiver services for older adults (docket 1170)",
+      "owner": "Age Strong Commission",
+      "deadline": null,
+      "deadline_text": null,
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "item 5",
+        "quote": "The grant will fund caregiver services for older adults in the city of Boston."
+      }
+    },
+    {
+      "id": "A5",
+      "task": "Accept, expend and administer the $417,870 FY22 Title III grant for administration of Title III programs (docket 1171)",
+      "owner": "Age Strong Commission",
+      "deadline": null,
+      "deadline_text": null,
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "item 5",
+        "quote": "The grant will fund costs for the administration of Title three programs."
+      }
+    },
+    {
+      "id": "A6",
+      "task": "Use the Department of Mental Health grant (docket 1207) to hire a full-time recovery coach / forensic peer specialist to work with BPD officers",
+      "owner": "Boston Police Department",
+      "deadline": null,
+      "deadline_text": null,
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "item 6",
+        "quote": "It is to hire a full time recovery coach and forensic cure specialist to work with our BPD officers"
+      }
+    },
+    {
+      "id": "A7",
+      "task": "Administer the $72,600 FY22 Jail Arrest Diversion grant (docket 1209) to fund overtime backfill for officers in crisis intervention and mental health training",
+      "owner": "Boston Police Department",
+      "deadline": null,
+      "deadline_text": null,
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "item 6",
+        "quote": "to be administered by the Boston Police Department"
+      }
+    },
+    {
+      "id": "A8",
+      "task": "Run the sheltered market program (docket 1239) and award its contracts (no more than six) to disadvantaged, minority and women-owned vendors",
+      "owner": "City of Boston (Mayor's administration)",
+      "deadline": "2022-06-30",
+      "deadline_text": "must be awarded by June 30th, 2022",
+      "flags": [],
+      "source": {
+        "time": "item 8",
+        "quote": "which must be awarded by June 30th, 2022"
+      }
+    },
+    {
+      "id": "A9",
+      "task": "Accept, expend and administer the $399,000 Massport East Boston Foundation grant (docket 1240) for operation and management of the East Boston Senior Center",
+      "owner": "Age Strong Commission",
+      "deadline": null,
+      "deadline_text": null,
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "item 9",
+        "quote": "to be administered by the H. Drawing Commission"
+      }
+    },
+    {
+      "id": "A10",
+      "task": "Accept the donated shower trailer (docket 1274) from the Boston Public Health Commission and use it for decontamination after disasters and emergency responses",
+      "owner": "Mayor's Office of Emergency Management",
+      "deadline": null,
+      "deadline_text": null,
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "item 10",
+        "quote": "The Office of Emergency Management plans to utilize a trailer for decontamination"
+      }
+    }
+  ],
+  "borderline": [
+    {
+      "task": "Docket 1275 (report of a public officer) placed on file",
+      "owner": "Council President (chair's ruling)",
+      "deadline_text": null,
+      "time": "item 1",
+      "reason": "Chair's disposition of a report with no vote; formally closes the matter but is routine handling of a communication"
+    },
+    {
+      "task": "Docket 0863 (order for hearing on pest control and illegal dumping) placed on file after Councilor Flynn's working-session report",
+      "owner": "Council President (chair's ruling)",
+      "deadline_text": null,
+      "time": "item 3",
+      "reason": "Chair's disposition closing the hearing order without a vote; could be read as a decision or as routine procedure"
+    },
+    {
+      "task": "Literacy Task Force to study illiteracy rates, develop a plan to help adults and children, and recommend programs (duties set by the ordinance in docket 0600)",
+      "owner": "Literacy Task Force (to be constituted)",
+      "deadline_text": null,
+      "time": "item 1",
+      "reason": "Standing mandate of a body the ordinance creates, not yet formed; no concrete task or deadline"
+    },
+    {
+      "task": "Boston Commemoration Commission to develop a plan to celebrate upcoming historical anniversaries (2026 semiquincentennial, 2030 city 400th)",
+      "owner": "Boston Commemoration Commission (to be constituted)",
+      "deadline_text": null,
+      "time": "item 2",
+      "reason": "Standing mandate of a body the ordinance in docket 0638 creates; no concrete task or deadline"
+    },
+    {
+      "task": "BRIC / administration to report on surveillance-oversight compliance for the UASI-funded technology, and the Council to review it",
+      "owner": "Boston Regional Intelligence Center (BRIC) / City Council",
+      "deadline_text": "August of 2022",
+      "time": "item 4",
+      "reason": "Relayed second-hand from the agency's written answers (Arroyo) and tied to an existing ordinance-required report, not a commitment made at this meeting"
+    },
+    {
+      "task": "Ensure the UASI grant, especially procurement of new technology, complies with the new surveillance oversight ordinance",
+      "owner": "Mayor's Office of Emergency Management / new Mayor and Council",
+      "deadline_text": null,
+      "time": "item 4",
+      "reason": "Statement of an existing legal obligation (Chief Benford's assurance, relayed by Campbell) rather than an assigned task"
+    },
+    {
+      "task": "BPD may revise the docket 1207 grant to hire a few more people",
+      "owner": "Boston Police Department (Deputy Director Savage)",
+      "deadline_text": null,
+      "time": "item 6",
+      "reason": "Tentative ('may look to revise'), relayed testimony"
+    },
+    {
+      "task": "Age Strong to issue requests for proposals to community partners for most of the Title III funding",
+      "owner": "Age Strong Commission (Commissioner Shea)",
+      "deadline_text": null,
+      "time": "item 5",
+      "reason": "Description of how the grant will be spent, overlapping the grant-administration items A2-A5"
+    },
+    {
+      "task": "City to open the new East Boston Senior Center at Orient Heights",
+      "owner": "City of Boston",
+      "deadline_text": null,
+      "time": "item 9",
+      "reason": "Pre-existing city commitment mentioned by Councilor Edwards, not made at this meeting"
+    },
+    {
+      "task": "Transmit the three disability-pension home rule petitions (dockets 1219-1221) to the Mayor / Legislature",
+      "owner": null,
+      "deadline_text": null,
+      "time": "item 7",
+      "reason": "Implied next step of passing a home rule petition; never stated and no owner named"
+    },
+    {
+      "task": "Flynn: keep working with ISD and Public Works on multilingual outreach and neighborhood walkthroughs on pest control",
+      "owner": "Councilor Flynn",
+      "time": "item 3",
+      "reason": "Audit: concrete ongoing activity but stated as 'we need to continue'"
+    }
+  ],
+  "excluded": [
+    {
+      "task": "Roll calls, the chair grouping dockets for reading, reading of personnel order docket 1276, welcoming councilors-elect Tania Fernandes Anderson and Ruthzee Louijeune and former Councilor John Tobin, thanks to staff",
+      "reason": "Routine procedure and ceremony"
+    },
+    {
+      "task": "Pest control ideas: rat birth-control products, new trash cans (pre-pandemic South End pilot), more ISD inspectors",
+      "time": "item 3",
+      "reason": "Options discussed at a working session, not adopted or assigned"
+    },
+    {
+      "task": "Flynn: advocate for more pest-control resources in next year's budget",
+      "time": "item 3",
+      "reason": "Vague wishes ('we need to', 'it's critical that we all advocate'), no concrete task"
+    },
+    {
+      "task": "Campbell implores the new council and mayor to follow BRIC and push for transparency, accountability and partnership",
+      "time": "item 4",
+      "reason": "Exhortation, not an assigned task"
+    },
+    {
+      "task": "Arroyo: think about making disability-pension standards uniform regardless of how the injury happened",
+      "time": "item 7",
+      "reason": "A wish ('I would like us to have some thought about in the future'), not a task"
+    },
+    {
+      "task": "Ordinance and petition provisions already drafted: $100-per-meeting stipend capped at $50,000 for task force members; pension income cap raised to $100,000; remarriage clause removed",
+      "time": "items 1, 7",
+      "reason": "Content of the measures and work already done in committee"
+    },
+    {
+      "task": "Age Strong expects an additional $180,000 from Massport every other year; funds distributed through 2027",
+      "time": "item 9",
+      "reason": "Background information on the grant, not a task"
+    },
+    {
+      "task": "Mejia's call to 'really invest' in literacy; Bok's hopes for local history modules, library exhibits and trails",
+      "time": "items 1, 2",
+      "reason": "Aspirations, not tasks"
+    }
+  ],
+  "notes": "Segmentation: MeetingBank item headers do not line up with their text. Each segment starts or ends with pieces of other dockets. Item 1 opens with 'Dr. 1275 will be placed on file' (end of item 10). Item 2 ends with the reading of docket 1219 (voted in item 7). Item 4 (header 1167) also has the reading of 1168. Item 5 (header 1171) has the votes on 1168-1171. Item 6 (header 1209) has 1207 and 1209. Item 7 (header 1221) has 1219-1221. Source.time uses the segment where the quote appears. Every docket gets its own vote, so each is its own decision (15 in all). Roll-call tallies for 0600 and 0638 are garbled in the captions, so they are marked passed with the tally not captured. Voice votes say only 'the ayes have it', so they are not called unanimous. Hard call 1: the grant accept-and-expend orders name the department that administers each grant. They are treated like the guide's 'authorizes the City Manager to sign' example, so each makes an action item for that department (A1-A7, A9, A10). Docket 1169 has no text of its own in the transcript, so its owner comes from Breadon's statement that all four Title III grants are administered by Age Strong. Hard call 2: 'placed on file' for 1275 and 0863 is a chair's ruling with no vote, so both are borderline. Hard call 3: the duties of the task force and commission created by ordinance go to borderline, because those bodies do not exist yet. Hard call 4: the sheltered market order (1239) has a firm award deadline of 2022-06-30. Its owner is the city administration, because the Mayor filed it. Caption name fixes: 'me here' = Councilor Mejia; 'Bach/Baka/Barchi/BLOCK/Bockius' = Councilor (Kenzie) Bok; 'Braden/Brady/Braydon/Brennan/Brain' = Councilor (Liz) Breadon; 'Savage/Savvy/Sabi/Sobhy George' = Councilor Essaibi George; 'clarity/Council of Clarity' = Councilor Flaherty; 'Roy/Royal/Raul Castro/council role' = Councilor Arroyo; 'Jane/Janie' = Councilor Janey; 'each strong / Age Drawing / H. Drawing / eight strong' = Age Strong Commission; 'FBI 21/22' = FY21/FY22; 'AIOPS' = EOPSS; 'Charmaine Benford' = OEM Chief Shumeane Benford; 'Catholic Campbell' = Councilor Campbell. The councilors-elect welcomed in item 1 are Tania Fernandes Anderson and Ruthzee Louijeune ('Tanya Anderson and Ruth C, who Jean'). Flynn says the pest-control working session was held 'December 15', which is the meeting date itself, probably a misstatement. It does not affect any label."
+}

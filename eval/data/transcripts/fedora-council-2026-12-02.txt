@@ -1,0 +1,152 @@
+[15:00:15] <amoloney> !startmeeting Fedora Council Bi-Weekly Meeting
+[15:00:17] <meetbot> Meeting started at 2026-12-02 15:00:15 UTC
+[15:00:17] <meetbot> The Meeting name is 'Fedora Council Bi-Weekly Meeting'
+[15:00:23] <amoloney> !topic Roll Call
+[15:00:26] <amoloney> !hi
+[15:00:26] <t0xic0der> 👋
+[15:00:30] <t0xic0der> !hi
+[15:00:34] <zodbot> Akashdeep Dhar / আকাশদীপ ধর - OOO: Akashdeep Dhar (t0xic0der) - he / him / his
+[15:00:52] <jspaleta> !hi
+[15:01:00] <jonatoni> !hi
+[15:01:01] <pboy> !hi
+[15:01:11] <blu3sky> !hi
+[15:02:16] <nimbinatus> !hi
+[15:02:35] <shaunm> !hi
+[15:03:23] <jflory7> !hi
+[15:03:39] <decathorpe> !hello
+[15:03:53] <amoloney> We have a pretty full agenda today so Im going to kick on at 5 mins past the hour, with or without zodbots cooperation
+[15:04:07] <nimbinatus> So if I just pretend to be zodbot...
+[15:04:18] <jspaleta> beep boop
+[15:05:03] <amoloney> !topic Reminders and Announcements
+[15:05:38] <jflory7> Wait, is another meeting already going? 🤨
+[15:05:44] <jflory7> Oh, no
+[15:05:45] <jflory7> Sorry
+[15:05:50] <pbokoc> !hi
+[15:06:11] <amoloney> !info FESCo election nominations close today, at the stroke of midnight _somewhere_ , so last call to add your name to the nominations page
+[15:06:15] <amoloney> !link https://fedoraproject.org/wiki/Development/SteeringCommittee/Nominations#FESCo_Elections_F45
+[15:06:30] <decathorpe> happy to see so many nominations!
+[15:06:55] <amoloney> !info Council votes are required on ticket https://forge.fedoraproject.org/council/tickets/issues/584 - please do it (for those who have not)
+[15:07:22] <amoloney> Anyone have anything else to add?
+[15:08:20] <bookwar> hi!
+[15:08:30] <bookwar> !hi
+[15:08:43] <jspaleta> i have nothing. It looks like we have the required 3 +1s in ticket to use lazy consensus.
+[15:09:24] <amoloney> It'd be nice to have a few more, but I will go ahead and process that request tomorrow as approved unless any -1's are presented between now and then
+[15:09:56] <jspaleta> ill add the +1 after this meeting
+[15:10:28] <amoloney> !info The Docs initiative extension request has a proposal that is approved via lazy consensus (+3, 0, 0 after 2 weeks). @amoloney will process the ticket on Thursday, Dec 3rd 2026 if no -1 votes are presented
+[15:10:35] <amoloney> !topic Agenda stuff
+[15:10:51] <amoloney> !topic Increase Community Elected Council Seat number from 2 to 3
+[15:11:02] <amoloney> !link https://forge.fedoraproject.org/council/tickets/issues/587
+[15:11:54] <amoloney> Tl;Dr this is being met with yes's on the discussion thread. Id like to propose a policy change now. It wont include criteria for candidacy, but thats a larger conversation anyway I feel
+[15:12:05] <amoloney> does that sound ok to you all?
+[15:12:38] <bookwar> Can we maybe do a quickcheck if everyone thinks that the criteria is needed?
+[15:13:12] <amoloney> We can, but I dont think we need to now. We absolutely should though between now and F46 election
+[15:13:19] <bookwar> I suggested it, but if the majority of folks think that's over-engineering we might be better skipping that part of discussion?
+[15:13:52] <amoloney> sorry I am already speaking in 2027 terms in my head here :D
+[15:13:53] <jspaleta> Considering that right now...  we have no criteria at all.... and someone without even a FAS account could self nominate... I think the answer is an easy yes.
+[15:14:31] <bookwar> Aoife Moloney: I agree with your plan, just wanted to do a check on the mood in the room :)
+[15:14:44] <nimbinatus> I was just typing to point that out 😂 I will go on record noting that I think criteria is important
+[15:14:47] <jspaleta> Sense of Council vote!
+[15:15:22] <amoloney> What I propose is: 1. Propose a change to the current election seat policy from 2 to 3 seats. 2. open a new discussion about candidate critera. 3. Evaluate if/what is needed. 4. If we need something, figure it out an propose another policy chnage when we have that part figured out
+[15:16:29] <decathorpe> assuming we can get 4. done before the next election that should be fine
+[15:17:01] <amoloney> !agreed The council will increase the community elected seats from two to three, following the formal proposal and approval of this via the policy change policy process.
+[15:17:13] <amoloney> !action @amoloney to file proposal in this process
+[15:17:29] <amoloney> that;d be cool to get that wrapped up before christmas :D
+[15:17:58] <nimbinatus> ah, the end of year flurry of ticket closing... it's like digital snow
+[15:18:13] <amoloney> !topic Council Internal Process Change Proposal: Make the Council matrix channel a publicly logged room
+[15:18:28] <amoloney> !link https://forge.fedoraproject.org/council/tickets/issues/585
+[15:19:25] <amoloney> We spoke about this last meeting, and Kevin had some suggestions on how to go about this. I wanted to check in with you all that you had time to read them, and if anyone has any specific ways to do this or has had a change of mind on the topic
+[15:19:32] <amoloney> I still am +1
+[15:19:43] <amoloney> I still am +1, provided no summaries
+[15:20:23] <jspaleta> im abstaining from this vote, because its my idea. This needs to pass with 3 votes without me.
+[15:20:42] <bookwar> I think i don't care much about implementation details as long as there is a message in teh channel topic which reminds everyone about the logging and where to find the logs
+[15:20:52] <bookwar> I think i don't care much about implementation details as long as there is a message in the channel topic which reminds everyone about the logging and where to find the logs
+[15:21:08] <jspaleta> that's a precondition before we do any logging.. setting the expectation that it will be logged.
+[15:21:34] <bookwar> I can put this in the ticket comment
+[15:23:47] <amoloney> It would be great Jef Spaleta  if you could update the ticket on an implementation plan please. I know you had some steps at the top, but something simple like 'We will use zodbots couzin yodbot to log the room. The URL can be found here. There will also be a pinned msg at the room notifying people its being logged. The purpose of this logging is for context building and referencing. It wont be used to provide summaries of discussions or for AI/LLM things' etc. We can take a vote on that then when we have a fuller picture., but consider it greenlit from council to pursue it more
+[15:24:25] <jspaleta> I'll add a new comment with updated plan post meeting
+[15:25:50] <amoloney> !agreed Council have greenlit the public matrix room they use to be logged, provided there are no summaries generated from conversations. Council will take a formal vote on this when an implementation plan is submitted from Jef Spaleta (plan owner).
+[15:26:03] <jflory7> Good ol' yodbot 😂
+[15:26:04] <amoloney> !action Jef Spaleta to update the ticket with an implementation plan
+[15:26:41] <amoloney> !topic Adopt Fedora Innovation Lifecycle as Council Policy
+[15:26:53] <amoloney> !link https://forge.fedoraproject.org/council/tickets/issues/564
+[15:27:03] <amoloney> Sooooo, this ole chestnut :)
+[15:28:36] <amoloney> I owe a doc on the process by which someone submits a request, and I need Miro to review it as its basedc off the Python PEP https://peps.python.org/pep-0001/
+[15:29:21] <amoloney> What else do we feel like we need to do with this request to resurface it?
+[15:29:54] <amoloney> the full plan lives here https://fedoraproject.org/wiki/User:Jspaleta/Drafts/FedoraInnovationLifecycle - Jef are you still editing this page?
+[15:30:04] <jspaleta> I'm very happy with the feedback that resulted in the requirements gathering framework.
+[15:30:48] <jspaleta> I need to review that page and edit it in line with the workshopping we did.  Is the wiki the best place for a draft at this point? Or should I move this into forge as a project that can take PR edits?
+[15:31:53] <jflory7> The Wiki is where useful information goes to die 🙂
+[15:31:54] <amoloney> Probably forge sounds good
+[15:32:08] <bookwar> PR to the council docs would probably be easier to handle
+[15:32:40] <jspaleta> okay so as we move torwards putting this into a formal proposal process. ill move the content to forge and make sure it matches well with the workshopping feedback
+[15:33:10] <amoloney> Is this ready to be proposed through the policy change policy?
+[15:33:22] <jspaleta> I'll fork or branch the council docs repo
+[15:33:55] <jspaleta> sense of council vote!
+[15:34:04] <amoloney> Aside from the submission to sandbox process, is there any other key pieces of info the lifecycle is missing?
+[15:35:53] <bookwar> It would be nice to have a summary of known feedback so far. But it is rather hard to make it :(
+[15:35:59] <amoloney> If anyone needs a refresher on the working sessions, you can find all the write ups (and action items) here https://discussion.fedoraproject.org/c/workflows/council-workspace/81
+[15:36:19] <amoloney> Theyre across three sessions though, so I can make one up to date one if that helps?
+[15:36:57] <amoloney> Ill add it as a comment to the ticket
+[15:38:22] <amoloney> Can I suggest then that we make some inroads on this proposal this side of Christmas please? Id love to have this ready to go through the formal policy change policy process at our next council meeting on Dec 16th. This will give us longer in the feedback period (probably into early Jan) but I reckon this will be fine
+[15:39:18] <amoloney> Its largely on Jef and I to pull it together, but the ask to council is to please engage in the ticket if you have opinions, suggestions, etc
+[15:39:44] <bookwar> I will shut off all my Fedora communications on Christmas break, but having something to look at during the week before would be indeed helpful.
+[15:40:13] <jspaleta> what is the deadline specifically? Dec 19>
+[15:40:37] <amoloney> Oh I mean if you can keep an eye on the ticket between now and the next council meeting so we can review quickly if its ready to go 'live' in the policy change process
+[15:41:02] <amoloney> if it is, Ill process it. And if its not, we can pick it back up in January
+[15:41:36] <jspaleta> I want to make sure everyone has a full updated whatever before the communication blackout..
+[15:41:59] <bookwar> for me that would be Dec 23, but it might be earlier for other council members
+[15:42:11] <amoloney> Im done on Dec 22, so lets assume Friday 18 dec - Jan 2 is blkackout for eveyrone
+[15:43:59] <amoloney> Jef Spaleta: is having an updated version doable by Council meeting on 16th Dec?
+[15:44:23] <jspaleta> I will commit to it
+[15:44:53] <monkeybean12> Hi it's Mackenzie and I'm one of the leads of Fedora Java group on Fedora Forge also I got added to quick docs fork.
+[15:44:53] <monkeybean12> I made contributions.
+[15:44:53] <monkeybean12> 
+[15:44:53] <monkeybean12> I enjoyed the interviews for the committees I ran for too.
+[15:44:53] <monkeybean12> How are you?
+[15:45:01] <jspaleta> but also you know if something big catches on fire... between now and then....
+[15:45:29] <amoloney> Ok thank you. Lets see where this is at the next council meeting then
+[15:46:11] <t0xic0der> Sorry folks, gotta hop off for the dinner - See ya
+[15:47:00] <amoloney> !agreed Council will continue to review the Fedora Innovation Lifecycle Policy, and expect an updated version of the proposal by Dec 16, 2026. The policy will either be in a good enough state to be formally submitted to the Policy Change Policy process, or will need further revisions and be picked back up in early January 2027.
+[15:48:11] <amoloney> Bonus agreement: Council members will be largely unavailable from Friday 18th Dec 2026 to Friday 1st Jan 2027 inclusive and communication will be low to zero
+[15:48:16] <amoloney> ^^ That about right?
+[15:49:07] <amoloney> !info Council members will be largely unavailable from Friday 18th Dec 2026 to Friday 1st Jan 2027 inclusive and communication will be low to zero.
+[15:49:27] <amoloney> !topic Council Internal Process Change Proposal: Add optional Sense of Council non-binding votes
+[15:49:38] <amoloney> !link https://forge.fedoraproject.org/council/tickets/issues/586
+[15:49:50] <amoloney> Jef Spaleta: do you have a Tl;Dr on this?
+[15:49:53] <monkeybean12> Can I help when you guys are taking a break on Dec 18th
+[15:50:30] <amoloney> Theres not much to do, or anything really 😅 so dont worry about it but thank you for the offer :)
+[15:51:23] <jspaleta> its just a process where we can hold informal nonbinding opinions. It should help us figure out things like do we need more discussion or calories spent on topics.
+[15:52:03] <bookwar> I like the term, and i think we should add it to our docs. I don't think we need much process around it. It is more the glossary term which we should be able to reference
+[15:53:03] <decathorpe> Is this more than just asking "yay or nay?" into the crowd?
+[15:53:11] <amoloney> +1 to the idea, and +1 to not having process for it :D
+[15:53:13] <bookwar> So during a meeting or in chat I would say "i need a current Sense of Council on this topic". Aiofe can then put it as `info` in the meeting notes
+[15:53:56] <amoloney> ^^ I really like this idea
+[15:54:17] <decathorpe> so really more like a "crowd sentiment"?
+[15:54:58] <jspaleta> exactly! and with a logged channel.. its easy for community to find them.. It gives everyone a heads up on where opinion is at...without it being inside a formal process
+[15:55:21] <jspaleta> sentiment.
+[15:55:22] <jflory7> The inspiration for this likely circles back to the AI Developer Desktop discussion earlier this year
+[15:55:52] <bookwar> I think it is more targeting current council members. Other folks can chime in to, but the council members should ideally wake up and say something :)
+[15:55:54] <jspaleta> that was my first attempt at doing a sentiment check yes.
+[15:56:22] <decathorpe> I meant "crowd" as "present council members"  but yeah
+[15:56:50] <jspaleta> yes!
+[15:58:30] <nimbinatus> I think we need a sense of council on the sense of council vote :p
+[15:58:40] <jspaleta> this is also important when we are workshopping drafts... we need to know when its reasonably sufficient and ready for formal process
+[15:59:09] <amoloney> !proposal: Council sentiment is yes to the sense of council vote :p This seems to be something that the council adopts as a way of working and can be added directly to the council docs. Final wording to be ack'd in the ticket
+[15:59:29] <amoloney> Im not sure this needs a formal vote at all
+[15:59:39] <nimbinatus> +1 on a sense of council vote, fwiw
+[16:00:11] <jflory7> It needs a sense of Council? 😛
+[16:00:39] <amoloney> As bookwar pointed out, its just an adoption of a way of working that we probably would do, do do (lol), but we are just documenting it instead
+[16:00:58] <jspaleta> it also gives it something we can highlight in the logged communications
+[16:01:30] <bookwar> Indeed, we do need a good definition. So it will save us time on explaining it.
+[16:01:44] <jspaleta> so when we do a sense of council.. and people have concerns it gives us a chance to get feedback before the formal process on anything
+[16:01:46] <amoloney> Jef you are getting another action item, btw
+[16:02:08] <bookwar> Maybe just also do a PR to the Council Docs and we will review it?
+[16:02:10] <decathorpe> the clock is giving us an action item too
+[16:02:12] <jspaleta> if i didnt want the action.. i wouldnt have proposed the thing
+[16:02:35] <jspaleta> will do
+[16:03:39] <amoloney> !proposal The Council agrees to document a 'sense of council' style vote. Jef Spaleta will add a comment to the ticket on what the wording will say, and then open a PR with that once ack'd by council members.
+[16:03:47] <monkeybean12> Do you guys need me the lead of Java group to show up more often and tell what our group has done for this release and upcoming 46 of Fedora?
+[16:04:01] <jflory7> This fits better in #devel:fedoraproject.org TBH!
+[16:04:08] <amoloney> !agreed The Council agrees to document a 'sense of council' style vote. Jef Spaleta will open a PR with final wording.
+[16:04:34] <amoloney> !action Jef Spaleta to open a PR with Sense of Council wording in council docs
+[16:04:38] <amoloney> !endmeeting

@@ -1,0 +1,118 @@
+{
+  "meeting": {
+    "id": "tampa-budget-2007-09-04",
+    "title": "Tampa City Council, first public hearing on the FY2008 budget",
+    "date": "2007-09-04",
+    "source_url": "https://apps.tampagov.net/cttv_cc_webapp/Agenda.aspx?pkey=1324",
+    "license": "Public record; unedited real-time captions; no copyright notice on the transcript",
+    "labeler": "drafted by Claude; independently audited by a separate Claude session 2026-12-05 (see audit/)",
+    "guide_version": "1.0"
+  },
+  "decisions": [
+    {
+      "id": "D1",
+      "summary": "Ordinance adopting the FY2008 budget (Oct 1 2007 to Sep 30 2008) and fixing the millage (5.7326 mills proposed) passes at the first hearing",
+      "made_by": "John Dingfelder moved; seconder not named",
+      "result": "Motion carried (no tally recorded)",
+      "source": {
+        "time": "17:28:18",
+        "quote": "move an ordinance adopting the budget for the fiscal year beginning October 1, 2007"
+      }
+    }
+  ],
+  "action_items": [
+    {
+      "id": "A1",
+      "task": "Look into adding the city-funded nonprofits to the charity check boxes on city employees' paychecks",
+      "owner": "Bonnie Wise",
+      "deadline": null,
+      "deadline_text": null,
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "17:22:58",
+        "quote": "Can you look into that?"
+      }
+    },
+    {
+      "id": "A2",
+      "task": "Call the departments whose travel budgets rose slightly, find out why, and look for further cuts",
+      "owner": "Charlie Miranda",
+      "deadline": null,
+      "deadline_text": null,
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "17:26:02",
+        "quote": "I am going to call them personally and find out why"
+      }
+    },
+    {
+      "id": "A3",
+      "task": "Advise whether $25,000 of CRA money can legally fund a cultural programming staff person",
+      "owner": "Margaret (legal)",
+      "deadline": null,
+      "deadline_text": "a meeting coming up on the 15th",
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "17:27:37",
+        "quote": "So I guess, Margaret, you can look at that"
+      }
+    },
+    {
+      "id": "A4",
+      "task": "Certify the FY2008 millage to the Hillsborough County property appraiser",
+      "owner": "Mayor and City Clerk",
+      "deadline": null,
+      "deadline_text": null,
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "17:28:18",
+        "quote": "authorizing and directing the mayor and city clerk"
+      }
+    }
+  ],
+  "borderline": [
+    {
+      "task": "Find money for a staff person to oversee cultural programming",
+      "owner": "Linda Saul-Sena",
+      "deadline": "2007-09-19",
+      "time": "17:24:02",
+      "reason": "Stated as an interest ('I'm very interested in seeing where we can get the money'), not a clear commitment"
+    },
+    {
+      "id_hint": "decision",
+      "task": "Receive and file the documents handed in today",
+      "owner": "Charlie Miranda moved",
+      "time": "17:28:58",
+      "reason": "Formal vote, but purely procedural"
+    },
+    {
+      "task": "Hold the second public hearing on September 19",
+      "reason": "Audit: a scheduled final hearing a PM might track; listing it is not clearly wrong"
+    }
+  ],
+  "excluded": [
+    {
+      "task": "Open and close the public hearings (budget and CIT)",
+      "reason": "Routine procedure"
+    },
+    {
+      "task": "Examine the city's 7-year vehicle replacement plan; read the handout",
+      "owner": "Al Steenson (public speaker)",
+      "reason": "Request from the public; nobody on council took it on"
+    },
+    {
+      "task": "Sponsor a show at the Florida Museum of Photographic Arts",
+      "owner": "Joanne Milani (public speaker)",
+      "reason": "Request from the public; no commitment"
+    }
+  ],
+  "notes": "Hard case: the deadline for A3 ('the 15th') is a Saturday in 2007 and may be a caption error; after the audit the date is left null (deadline_text keeps the words). The next-hearing date is a trap: the closing lines say '14th' before correcting to '19th'."
+}

@@ -1,0 +1,80 @@
+{
+  "pair": "04",
+  "meeting_n": "ubuntu-tb-2025-03-11",
+  "meeting_n1": "ubuntu-tb-2025-03-25",
+  "extracted_from": "/mnt/project-files/meeting-pipeline/runs/v4-r3/ubuntu-tb-2025-03-11.json",
+  "items": [
+    {
+      "id": "E1",
+      "task": "Study the 'look into scripting for packages in flavor-specific overlays' action and suggest to the TB what needs doing",
+      "owner": "tsimonq2",
+      "deadline_text": "report back to the TB next meeting",
+      "source_quote": "#action tsimonq2 to study \"look into scripting for packages in flavor-specific overlays\"",
+      "source_time": "20:24"
+    },
+    {
+      "id": "E2",
+      "task": "Continue working with AA and Release teams to document their membership process and link to it from the TechnicalBoard wiki Team_Delegations section",
+      "owner": "seb128",
+      "deadline_text": null,
+      "source_quote": "#action seb128 to continue working with AA and Release teams to document their membership process",
+      "source_time": "20:25"
+    },
+    {
+      "id": "E3",
+      "task": "Follow up with the release team on the flavor qualification delegation thread (move the thread to ubuntu-release@ and ask the release team)",
+      "owner": "rbasak",
+      "deadline_text": null,
+      "source_quote": "#action rbasak to follow up on https://lists.ubuntu.com/archives/ubuntu-release/2023-December/005859.html with the release team.",
+      "source_time": "20:32"
+    },
+    {
+      "id": "E4",
+      "task": "Continue the discussion with IS and propose the script from rbasak or its output be integrated in their process",
+      "owner": "seb128",
+      "deadline_text": null,
+      "source_quote": "#action seb128 to continue the discussion with IS and propose the script from rbasak or its output to be integrated in their process",
+      "source_time": "20:34"
+    },
+    {
+      "id": "E5",
+      "task": "Follow up with the CC on 'who can vote' and the documentation at the Technical Board governance page",
+      "owner": "teward",
+      "deadline_text": null,
+      "source_quote": "#action teward to follow up with \"who can vote\" and documentation at https://ubuntu.com/community/governance/technical-board with the CC",
+      "source_time": "20:38"
+    },
+    {
+      "id": "E6",
+      "task": "Report to the CC that the TB does not desire an election now and will reconsider in six months",
+      "owner": "teward",
+      "deadline_text": null,
+      "source_quote": "#action teward to report to the CC what we don't desire an election right now, and will reconsider in six months",
+      "source_time": "20:52"
+    },
+    {
+      "id": "E7",
+      "task": "Raise with the CC the concern about having no 'no further candidates' option in TB elections",
+      "owner": "teward",
+      "deadline_text": null,
+      "source_quote": "and RE: rbasak's concern about no \"no other candidate\" option, i'll bring that up to the CC",
+      "source_time": "20:45"
+    },
+    {
+      "id": "E8",
+      "task": "Bring the Q/R cycle Debian Import Freeze proposal up in the Release team meeting and get a release team opinion",
+      "owner": "utkarsh2102",
+      "deadline_text": null,
+      "source_quote": "Give us a bit of time, I'll bring it up in the Release team meeting.",
+      "source_time": "20:59"
+    },
+    {
+      "id": "E9",
+      "task": "Write up a proposal for how the move of the agenda and documents away from the wiki will work",
+      "owner": "teward",
+      "deadline_text": null,
+      "source_quote": "#action teward to write up a proposal for how the move away from the wiki will work",
+      "source_time": "21:21"
+    }
+  ]
+}

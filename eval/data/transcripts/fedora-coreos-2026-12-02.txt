@@ -1,0 +1,133 @@
+[15:29:45] <ydesouza> !startmeeting fedora_coreos_meeting
+[15:29:46] <meetbot> Meeting started at 2026-12-02 15:29:45 UTC
+[15:29:46] <meetbot> The Meeting name is 'fedora_coreos_meeting'
+[15:30:28] <ydesouza> !topic roll call
+[15:30:48] <spresti> !hi
+[15:31:07] <cadejacobson> !hi
+[15:31:09] <zodbot> Cade: Cade Jacobson (cadejacobson)
+[15:31:43] <hricky> !hi
+[15:31:44] <zodbot> Hristo Marinov: Hristo Marinov (hricky) - he / him / his
+[15:31:44] <spresti> !hi
+[15:31:50] <marmijo> !hi
+[15:32:25] <dustymabe> !hi
+[15:32:56] <jflory7> Zodbot is choosy today about who it likes and responds to 🙂 It might need more coffee ☕️
+[15:33:14] <spresti> Yeahhh interesting
+[15:33:18] <ydesouza> !topic Action items from last meeting
+[15:33:44] <ydesouza> * update fcos-meeting-action to announce that meeting is starting in 'Bootable Image Unification' as well as 'CoreOS' channels
+[15:34:22] <ydesouza> I think we did not changed the checklist yet, but I will post it in Bootc channel right now.
+[15:34:23] <aaradhak> !hi aaradhak
+[15:34:27] <zodbot> aaradhak: Aashish Radhakrishnan (aaradhak)
+[15:34:27] <marmijo> I saw this yesterday while looking over the meeting notes. I opened https://github.com/coreos/fcos-meeting-action/pull/280
+[15:34:38] <ydesouza> Thank you!
+[15:34:51] <ydesouza> I saw that you left a message in there marmijo
+[15:34:51] <ydesouza> Thanks!
+[15:35:15] <ydesouza> Approved :)
+[15:35:27] <ydesouza> So let's go to our topics for today!
+[15:35:40] <ydesouza> !topic Review Fedora 46 Release Schedule
+[15:35:51] <angelcr> !hi
+[15:36:04] <ydesouza> !link https://fedorapeople.org/groups/schedule/f-46/f-46-key-tasks.html
+[15:36:55] <ydesouza> Taking a look on our schedule I saw that we will enter on "Change Checkpoint" phase soon..
+[15:37:56] <ydesouza> We have  until the end of the month for proposal requiring infra changes, mass rebuild and system wide changes.
+[15:38:14] <ydesouza> Any other information about that?
+[15:39:15] <marmijo> Nothing from me, other than a reminder to submit change requests by the deadlines (if we are working on any)
+[15:39:42] <marmijo> I will generate the list of F46 changes so we can start reviewing them in the weekly meetings. I meant to have it available before today, but time got away from me
+[15:40:05] <ydesouza> No problem, marmijo . Let me know if you need help with that.
+[15:40:50] <ydesouza> Now we can go to our tracker repository topics. 🌟
+[15:41:00] <ydesouza> !topic FCOS 45's ~304 layers exceed GitLab.com's container registry limit of 200 manifest references
+[15:41:08] <ydesouza> !link https://github.com/coreos/fedora-coreos-tracker/issues/2263
+[15:41:34] <dustymabe> I added the meeting label here
+[15:42:26] <ydesouza> Will give a few minutes so people can take a look on the issue.
+[15:42:49] <angelcr> As of an hour ago there was an update in the gitlab issue saying it may be fine to increase the limit to 400
+[15:42:49] <angelcr> 
+[15:42:49] <angelcr> https://gitlab.com/gitlab-org/container-registry/-/work_items/3010#note_4377125809
+[15:43:18] <dustymabe> oh nice.
+[15:43:45] <ydesouza> Cool! I think this solve the issue, right?
+[15:44:08] <angelcr> I guess it depends on how long it takes for it to apply / how important it is that people can push there now
+[15:44:12] <dustymabe> it would, but I don't know how long it would take to roll out
+[15:45:48] <ydesouza> Nice, do we have any other actions that could be done for this issue?
+[15:47:48] <dustymabe> I guess the only other thing is to try to figure out if we should revert to 200 for now and then re-roll out 400 later
+[15:48:40] <dustymabe> So far at least this is the only registry we've seen issues on
+[15:48:58] <rapneset> !hi
+[15:49:16] <jbtrystram> how much of an improvement in downloads did we measure by switching from 200 to 400 ?
+[15:49:23] <jbtrystram> Just curious to learn
+[15:49:43] <angelcr> I think we went from 64 to 400
+[15:50:05] <jbtrystram> ah ok, quite the jump
+[15:50:12] <angelcr> from https://github.com/coreos/fedora-coreos-tracker/issues/2145#issue-4439264385
+[15:50:12] <angelcr> 
+[15:50:12] <angelcr> > I also propose that we significantly increase the maximum number of layers (currently 64). This should give us a layer per SRPM, which will maximize the layer re-use among builds.
+[15:50:19] <dustymabe> right. we went to the upper limit to try to shake out any potential issues
+[15:50:53] <dustymabe> and tbh I think 512 was the real upper limit.. but 400 seemed like a reasonable place to land
+[15:51:53] <dustymabe> the idea there was that basically every package can be in its own layer. I haven't done any recent analysis to see the actual shared layers between successive releases of FCOS, but would be interested in the results
+[15:52:50] <angelcr> Would there be any issues with temporarily using 200 layers as the limit ?
+[15:53:31] <dustymabe> Angel Cervera Roldan: not really, other than it can be confusing if we change it back and then change it back again
+[15:53:59] <dustymabe> and also layer invalidation from the 400 layer one to the next 200 layer one
+[15:54:08] <angelcr> That makes sense. Maybe its good to not change anything for now given that Gitlab seems active on this. If we see that they will take long, then it is worth discussing
+[15:54:33] <dustymabe> yeah. I'll ask them in the issue what the lead time is on it and we can pivot if it's going to be a long time
+[15:54:54] <zodbot> acervera gave a cookie to dustymabe. They now have 212 cookies, 1 of which were obtained in the Fedora 45 release cycle
+[15:54:55] <zodbot> jbtrystram gave a cookie to dustymabe. They now have 213 cookies, 2 of which were obtained in the Fedora 45 release cycle
+[15:54:58] <jbtrystram> SGTM
+[15:55:00] <zodbot> spresti gave a cookie to dustymabe. They now have 214 cookies, 3 of which were obtained in the Fedora 45 release cycle
+[15:55:19] <dustymabe> Added https://gitlab.com/gitlab-org/container-registry/-/work_items/3010#note_4377921431
+[15:55:22] <zodbot> ydesouza gave a cookie to dustymabe. They now have 215 cookies, 4 of which were obtained in the Fedora 45 release cycle
+[15:56:29] <ydesouza> Thank you dustymabe . I will add this new information in the issue after the meeting.
+[15:56:40] <ydesouza> I think we can go to our next topic.
+[15:56:54] <ydesouza> !topic Upcoming FCOS release schedule conflicts with 2026 EOY holidays
+[15:57:03] <ydesouza> !link https://github.com/coreos/fedora-coreos-tracker/issues/2253
+[15:58:31] <marmijo> I added this one mostly as an FYI that we'll be adjusting the FCOS release schedule to accommodate the End-Of-Year (EOY) Holiday/recharge break.
+[15:59:49] <marmijo> At the current rate, we should perform a release on 2026-12-29, but we'll postpone that for 1 week and release on 2026-01-05 instead. Then we'll return the release to be every 2 weeks after 2026-01-05
+[15:59:51] <ydesouza> If we follow the issue proposal, I will be on the deck for the last release of the year: 2026-12-15.
+[15:59:51] <ydesouza> 
+[15:59:51] <ydesouza> I think it is a good idea to have this break during the holidays. Thank you for proposing this schedule.
+[16:00:16] <marmijo> At the current rate, we should perform a release on 2026-12-29, but we'll postpone that for 1 week and release on 2027-01-05 instead. Then we'll return the release to be every 2 weeks after 2027-01-05
+[16:00:20] <dustymabe> Sounds good to me
+[16:00:41] <dustymabe> I think this is in alignment with what we've done in past years
+[16:00:53] <dustymabe> Thank you for being on top of that marmijo
+[16:01:16] <marmijo> You're welcome :)
+[16:02:20] <ydesouza> So, we finished our topics for today. Let's go to open floor.
+[16:02:30] <ydesouza> !topic Open floor
+[16:02:55] <ydesouza> Is there anyone who has a topic for today?
+[16:03:04] <zodbot> acervera has already given cookies to marmijo during the F45 timeframe
+[16:03:18] <spresti> I have a quick one
+[16:03:22] <cadejacobson> A small win: the `go fix` output is now complete:
+[16:03:39] <cadejacobson> thanks to everyone who reviewed PRs! 3000 lines of output was eliminated from the pipeline
+[16:03:59] <spresti> Thank you for all your work on that Cade !!
+[16:04:02] <cadejacobson> A small win: the `go fix` output is now complete for Ignition!
+[16:04:31] <angelcr> Thanks Cade , that was a lot of work and a lot of PRs!
+[16:05:01] <ydesouza> Cade: thanks for all your work and contribution!
+[16:05:10] <spresti> With the butane to ignition merge documentation changes are coming, and I think it makes sense to de-dup our docs while we are working on it.
+[16:05:31] <zodbot> Sorry, could not get info from FASJSON (code 502)
+[16:05:33] <spresti> I have a PR with examples of our new docs pages, I wanted to share to get any input on it. Feel free to add comments on the PR https://github.com/coreos/ignition/pull/2376
+[16:07:41] <ydesouza> Thanks spresti, I will review this one ASAP.
+[16:09:12] <ydesouza> Any other topics for today, folks?
+[16:10:11] <zodbot> rapneset gave a cookie to cadejacobson. They now have 10 cookies, 1 of which were obtained in the Fedora 45 release cycle
+[16:10:56] <ydesouza> If not, I just want to propose that we cancel the community meeting during holidays since we are doing that for releases as well.
+[16:11:34] <angelcr> Sounds good to me
+[16:12:07] <ydesouza> So, I think the last meeting could be 12-19-2026, cancel the one from 26 and we can go back 01-03-2027.
+[16:12:37] <ydesouza> I think I invented a new date format, but I guess you understood the dates.
+[16:14:00] <ydesouza> 2026-12-19 - Last meeting of the year
+[16:14:00] <ydesouza> 2026-12-26 - Holiday
+[16:14:00] <ydesouza> 2027-01-03 - We are back
+[16:14:12] <ydesouza> Looks good?
+[16:15:02] <marmijo> SGTM
+[16:16:36] <rapneset> I think the dates are a little off but sgtm
+[16:16:47] <hricky> I think two of these dates fall on a Saturday, and one on a Sunday. Or am I missing something?
+[16:17:06] <angelcr> I think that the 30th is when we will be skipping the meeting for end of year
+[16:17:14] <ydesouza> Sorry, I getting the wrong calendar.
+[16:17:15] <ydesouza> hahaha
+[16:17:40] <angelcr> Do we also also want to skip the 23rd? Or just the 30th and come back the 6th of january.
+[16:18:03] <angelcr> I assume the latter
+[16:18:30] <ydesouza> 2026-12-23 - Last meeting of the year
+[16:18:30] <ydesouza> 2026-12-30- Holiday
+[16:18:30] <ydesouza> 2027-01-06 - We are back
+[16:18:39] <angelcr> Do we also also want to skip the 23rd? Or just skip the 30th and come back the 6th of January.
+[16:18:48] <ydesouza> Sorry about the mess, I updated here:
+[16:18:48] <ydesouza> 
+[16:18:48] <ydesouza> 
+[16:18:48] <ydesouza> 2026-12-23 - Last meeting of the year
+[16:18:48] <ydesouza> 2026-12-30- Holiday
+[16:18:48] <ydesouza> 2027-01-06 - We are back
+[16:19:08] <angelcr> Sounds good!
+[16:20:50] <ydesouza> I think we are right now
+[16:21:15] <ydesouza> We are almost finishing our time, any other topics for today or are we good to end our meeting?
+[16:24:46] <ydesouza> Well, I guess we can end or meeting! Thanks everyone for participating and remember that if you want to bring any topics feel free to reach out coreOS matrix room. See you next week!
+[16:24:55] <ydesouza> !endmeeting

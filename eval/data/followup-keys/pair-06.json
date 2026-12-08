@@ -1,0 +1,68 @@
+{
+  "pair": "06",
+  "meeting_n": "fedora-coreos-2026-11-25",
+  "meeting_n1": "fedora-coreos-2026-12-02",
+  "labeler": "drafted by Claude 2026-12-07 before any model output was seen; AI-drafted, independently audited by a separate Claude session 2026-12-07 (audit/audit-v1.json), 3 fixes applied",
+  "guide_version": "1.0",
+  "items": [
+    {
+      "id": "F1",
+      "task": "Add the bootc tracker link to the meeting action checklist",
+      "owner": "hricky",
+      "deadline_text": null,
+      "source_quote": "I'll try to do this.",
+      "gold": {
+        "status": "not_mentioned",
+        "acceptable": [
+          "slipped"
+        ],
+        "evidence": null,
+        "note": "'did not changed the checklist yet' (15:34:22) answers F2 but could cover F1; slipped added after AI audit."
+      }
+    },
+    {
+      "id": "F2",
+      "task": "Update fcos-meeting-action to announce that the meeting is starting in the 'Bootable Image Unification' channel as well as 'CoreOS'",
+      "owner": null,
+      "deadline_text": null,
+      "source_quote": "!action update fcos-meeting-action to announce that meeting is starting in 'Bootable Image Unification' as well as 'CoreOS' channels",
+      "gold": {
+        "status": "in_progress",
+        "acceptable": [
+          "done"
+        ],
+        "evidence": {
+          "time": "15:34:27",
+          "quote": "I opened https://github.com/coreos/fcos-meeting-action/pull/280"
+        },
+        "note": "PR opened and approved at 15:35:15; not stated as merged. Chair says the checklist was not changed yet."
+      }
+    },
+    {
+      "id": "F3",
+      "task": "Update forge.fedoraproject.org/atomic, which still says bootc meetings are on Tuesdays at 15:00",
+      "owner": "hricky",
+      "deadline_text": null,
+      "source_quote": "I'll try to also do this.",
+      "gold": {
+        "status": "not_mentioned",
+        "acceptable": [],
+        "evidence": null,
+        "note": ""
+      }
+    },
+    {
+      "id": "F4",
+      "task": "Ask in #bootc how to become a member of the Fedora Forge org",
+      "owner": "angelcr",
+      "deadline_text": null,
+      "source_quote": "Will do!",
+      "gold": {
+        "status": "not_mentioned",
+        "acceptable": [],
+        "evidence": null,
+        "note": ""
+      }
+    }
+  ]
+}

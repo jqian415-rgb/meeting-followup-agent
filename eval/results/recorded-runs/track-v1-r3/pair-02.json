@@ -1,0 +1,79 @@
+{
+ "items": [
+  {
+   "id": "A1",
+   "status": "done",
+   "evidence": {
+    "time": "17:15:27",
+    "quote": "we can follow up on this thread, and make any recommendations and follow up.. i'll bump this topic to next week"
+   },
+   "reason": "The election thread on openstack-discuss exists."
+  },
+  {
+   "id": "A2",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Charset/collation list not discussed."
+  },
+  {
+   "id": "A3",
+   "status": "in_progress",
+   "evidence": {
+    "time": "17:17:26",
+    "quote": "freyes_ responded on the last thread here.. we need an appointment patch to be raised on openstack/governance"
+   },
+   "reason": "Threads were bumped and getting responses; Venus and Vitrage next steps pending."
+  },
+  {
+   "id": "A4",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed."
+  },
+  {
+   "id": "A5",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed."
+  },
+  {
+   "id": "A6",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed."
+  },
+  {
+   "id": "A7",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed."
+  },
+  {
+   "id": "A8",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed."
+  },
+  {
+   "id": "A9",
+   "status": "done",
+   "evidence": {
+    "time": "17:34:02",
+    "quote": "i think the next AI can be marked complete too:"
+   },
+   "reason": "Ply vendoring into yaql was declared complete."
+  },
+  {
+   "id": "A10",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not clearly discussed."
+  },
+  {
+   "id": "A11",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed."
+  }
+ ]
+}

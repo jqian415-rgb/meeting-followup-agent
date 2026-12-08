@@ -1,0 +1,31 @@
+{
+ "items": [
+  {
+   "id": "F1",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed."
+  },
+  {
+   "id": "F2",
+   "status": "in_progress",
+   "evidence": {
+    "time": "15:34:27",
+    "quote": "I opened https://github.com/coreos/fcos-meeting-action/pull/280"
+   },
+   "reason": "PR opened and approved but merge not stated."
+  },
+  {
+   "id": "F3",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed."
+  },
+  {
+   "id": "F4",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed."
+  }
+ ]
+}

@@ -1,0 +1,351 @@
+{
+  "meeting": {
+    "id": "ubuntu-tb-2025-03-11",
+    "title": "Ubuntu Technical Board meeting",
+    "date": "2025-03-11",
+    "source_url": "https://irclogs.ubuntu.com/2025/03/11/%23ubuntu-meeting.txt",
+    "labeler": "drafted by Claude (labeling session); independently audited by a separate Claude session 2026-12-05 (see audit/)",
+    "guide_version": "1.0"
+  },
+  "decisions": [
+    {
+      "id": "D1",
+      "summary": "Keep the meeting schedule as it is for now: Europe/London 20:00, every other week",
+      "made_by": "rbasak (chair); mwhudson, seb128, teward agreed",
+      "result": "agreed (+1 from mwhudson, seb128; teward 'yep'); #agreed",
+      "source": {
+        "time": "20:12",
+        "quote": "#agreed We're keeping the schedule the same for now: Europe/London 2000"
+      }
+    },
+    {
+      "id": "D2",
+      "summary": "Drop (do not carry over) amurray's action to draft an updated TB nominations description; wait for the CC to define the election process first",
+      "made_by": "rbasak (chair), no objection",
+      "result": "agreed (chair ruling, unopposed)",
+      "source": {
+        "time": "20:37",
+        "quote": "I suggest that we don't carry this action item further for now"
+      }
+    },
+    {
+      "id": "D3",
+      "summary": "Do not hold an election for the vacant fifth TB seat now; report this to the CC and reconsider in six months",
+      "made_by": "rbasak (chair); mwhudson, seb128 agreed",
+      "result": "agreed (mwhudson 'yes', seb128 +1)",
+      "source": {
+        "time": "20:51",
+        "quote": "Report to the CC what we don't desire an election right now, and will reconsider in six months"
+      }
+    },
+    {
+      "id": "D4",
+      "summary": "The TB intends to move its meetings to Matrix soon, but will wait for the DMB to move first",
+      "made_by": "rbasak (chair); mwhudson, teward, seb128 no objection",
+      "result": "agreed; no objections; #agreed",
+      "source": {
+        "time": "20:54",
+        "quote": "#agreed We intend to move soon, but will wait for the better-placed DMB to move first."
+      }
+    },
+    {
+      "id": "D5",
+      "summary": "The Q/R cycle Debian import freeze proposal is not a TB topic for now; the release team / ubuntu-devel should consider it first",
+      "made_by": "rbasak, mwhudson, seb128, teward",
+      "result": "agreed (consensus)",
+      "source": {
+        "time": "20:56",
+        "quote": "agree it's not a tech board topic"
+      }
+    },
+    {
+      "id": "D6",
+      "summary": "No TB action now on endorsing the Open Source AI Definition; put it on the next meeting's agenda instead of making it an action item",
+      "made_by": "rbasak (chair), teward, mwhudson",
+      "result": "agreed",
+      "source": {
+        "time": "21:03",
+        "quote": "+1 on making it an agenda item for next meeting"
+      }
+    },
+    {
+      "id": "D7",
+      "summary": "Defer the 'Inactive DMB members can stall DMB progress' techboard bug pending the related CC item",
+      "made_by": "rbasak (chair), mwhudson agreed",
+      "result": "agreed (chair ruling, 'fair enough')",
+      "source": {
+        "time": "21:05",
+        "quote": "deferred for the related CC item"
+      }
+    },
+    {
+      "id": "D8",
+      "summary": "mwhudson will chair the next meeting, with teward as backup (swapped with seb128)",
+      "made_by": "rbasak (chair); seb128 and mwhudson agreed to swap",
+      "result": "agreed",
+      "source": {
+        "time": "21:07",
+        "quote": "#info mwhudson will be chair, with teward as backup"
+      }
+    },
+    {
+      "id": "D9",
+      "summary": "Direction for TB documentation: agenda on Discourse, documentation in git; details to be worked out later",
+      "made_by": "mwhudson proposed; seb128, rbasak agreed",
+      "result": "agreed",
+      "source": {
+        "time": "21:18",
+        "quote": "OK so we're agreed on direction"
+      }
+    }
+  ],
+  "action_items": [
+    {
+      "id": "A1",
+      "task": "Study the old action 'look into scripting for packages in flavor-specific overlays' and suggest to the TB what needs doing (report back next meeting)",
+      "owner": "tsimonq2",
+      "deadline": "2025-03-25",
+      "deadline_text": "report back to the TB next meeting",
+      "flags": [],
+      "source": {
+        "time": "20:22",
+        "quote": "I would accept such a delegation and report back to the TB next meeting"
+      }
+    },
+    {
+      "id": "A2",
+      "task": "Continue working with the AA and Release teams to document their membership process and link it from the TB wiki Team Delegations section (carried over)",
+      "owner": "seb128",
+      "deadline": null,
+      "deadline_text": null,
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "20:25",
+        "quote": "#action seb128 to continue working with AA and Release teams to document their membership process"
+      }
+    },
+    {
+      "id": "A3",
+      "task": "Follow up the December 2023 ubuntu-release thread with the release team (move it to ubuntu-release@) to ask whether the release team will take on flavour qualification decisions",
+      "owner": "rbasak",
+      "deadline": null,
+      "deadline_text": null,
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "20:32",
+        "quote": "I certainly should be able to write something up, and I can take that action"
+      }
+    },
+    {
+      "id": "A4",
+      "task": "Continue the discussion with IS and propose that rbasak's script or its output be integrated into their process (carried over)",
+      "owner": "seb128",
+      "deadline": null,
+      "deadline_text": null,
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "20:34",
+        "quote": "#action seb128 to continue the discussion with IS and propose the script from rbasak"
+      }
+    },
+    {
+      "id": "A5",
+      "task": "Follow up with the CC on 'who can vote' and the documentation on the ubuntu.com Technical Board governance page",
+      "owner": "teward",
+      "deadline": null,
+      "deadline_text": null,
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "20:38",
+        "quote": "#action teward to follow up with \"who can vote\" and documentation"
+      }
+    },
+    {
+      "id": "A6",
+      "task": "Report to the CC that the TB does not want an election for the vacant seat now and will reconsider in six months",
+      "owner": "teward",
+      "deadline": null,
+      "deadline_text": null,
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "20:52",
+        "quote": "#action teward to report to the CC what we don't desire an election right now"
+      }
+    },
+    {
+      "id": "A7",
+      "task": "Bring the Debian import freeze proposal up in the Release team meeting and get the release team's opinion",
+      "owner": "utkarsh2102",
+      "deadline": null,
+      "deadline_text": "at the Release team meeting",
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "20:59",
+        "quote": "I'll bring it up in the Release team meeting"
+      }
+    },
+    {
+      "id": "A8",
+      "task": "Write up a proposal for how the move away from the wiki (agenda to Discourse) will work",
+      "owner": "teward",
+      "deadline": null,
+      "deadline_text": null,
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "21:21",
+        "quote": "#action teward to write up a proposal for how the move away from the wiki will work"
+      }
+    }
+  ],
+  "borderline": [
+    {
+      "task": "Delegate the initial look at flavor-overlay scripting to tsimonq2 (non-TB member)",
+      "id_hint": "decision",
+      "time": "20:24",
+      "reason": "Voted (+1 x3) but it is essentially the assignment of A1; listing it as a decision is defensible either way"
+    },
+    {
+      "task": "Ask the release team for its view before considering delegating flavour qualification decisions to it",
+      "id_hint": "decision",
+      "time": "20:32",
+      "reason": "+1s are for making it an action item (A3); could be read as a decision on approach or just the action"
+    },
+    {
+      "task": "Do not shorten the terms of currently elected TB members (tsimonq2's 1-year term idea rejected)",
+      "id_hint": "decision",
+      "time": "20:48",
+      "reason": "rbasak and seb128 opposed and tsimonq2 said 'No objections'; settled informally, never put as a group question"
+    },
+    {
+      "task": "Do not appoint a temporary TB member (Eickmeyer's idea)",
+      "id_hint": "decision",
+      "time": "20:50",
+      "reason": "Idea dismissed by several and withdrawn by Eickmeyer; arguably not a decision, just a suggestion dropped"
+    },
+    {
+      "task": "Do not move the agenda to Discourse right now; first produce a proposal",
+      "id_hint": "decision",
+      "time": "21:21",
+      "reason": "Agreed with +1s but largely the same as A8; separate decision or just the action is a judgment call"
+    },
+    {
+      "task": "Raise the lack of a 'no other candidate' option with the CC",
+      "owner": "teward",
+      "time": "20:45",
+      "reason": "Explicit 'i'll bring that up to the CC', but teward then folds it into the existing CC guidance task (A5)"
+    },
+    {
+      "task": "TB to reconsider the election for the vacant seat in six months",
+      "owner": "TB (group)",
+      "time": "20:51",
+      "reason": "Part of D3; a future revisit with no named owner. Date would be about 2025-09-11"
+    },
+    {
+      "task": "TB members read the Open Source AI Definition thread and opine before next meeting",
+      "owner": "TB members",
+      "time": "21:04",
+      "reason": "'Please read ahead though' is a request to all members; group chose agenda item over action"
+    },
+    {
+      "task": "TB members respond to tsimonq2's Debian import freeze proposal in the coming weeks",
+      "owner": "TB members",
+      "time": "20:57",
+      "reason": "Call to action from a non-member; not taken up formally"
+    },
+    {
+      "task": "Reply to the Debian import freeze thread on ubuntu-devel",
+      "owner": "mwhudson",
+      "time": "20:56",
+      "reason": "Stated intent ('i want to reply to there but haven't yet'), not a commitment"
+    },
+    {
+      "task": "Give +1 to the Debian import freeze proposal at the next meeting",
+      "owner": "rbasak",
+      "time": "20:59",
+      "reason": "Statement of a future vote position rather than a task"
+    },
+    {
+      "task": "Move the TB agenda to Discourse (working with Discourse admins on a topic tag) when the TB is ready",
+      "owner": "teward",
+      "time": "21:21",
+      "reason": "Standing offer, explicitly deferred ('when we're ready'); the agreed action is the proposal (A8)"
+    },
+    {
+      "task": "Send the flavor-overlay context/details to whoever claims the item",
+      "owner": "tsimonq2",
+      "time": "20:15",
+      "reason": "Offer made before tsimonq2 took the item himself; largely superseded by A1"
+    }
+  ],
+  "excluded": [
+    {
+      "task": "amurray to look into scripting for packages in flavor-specific overlays",
+      "owner": "amurray",
+      "time": "20:14",
+      "reason": "Previous meeting's action read out for review; amurray has left the TB and it was reassigned to tsimonq2 (A1)"
+    },
+    {
+      "task": "sil2100 to follow up on the Cinnamon 24.04 LTS Qualification",
+      "owner": "sil2100",
+      "time": "20:26",
+      "reason": "Previous action read out for review; replaced by rbasak's release-team follow-up (A3)"
+    },
+    {
+      "task": "amurray to draft an updated description for the TB nominations process",
+      "owner": "amurray",
+      "time": "20:35",
+      "reason": "Previous action explicitly dropped (D2)"
+    },
+    {
+      "task": "Ask around to find out what the flavor-overlay action means",
+      "owner": "mwhudson",
+      "time": "20:17",
+      "reason": "Tentative offer superseded by the delegation to tsimonq2"
+    },
+    {
+      "task": "Add the Open Source AI Definition to the next meeting's agenda",
+      "owner": "rbasak",
+      "time": "21:03",
+      "reason": "Done during the meeting ('OK added to the agenda')"
+    },
+    {
+      "task": "seb128 will chair the next meeting, with teward as backup",
+      "id_hint": "decision",
+      "time": "21:06",
+      "reason": "Undone with #undo and replaced by D8"
+    },
+    {
+      "task": "Act as point of contact with IS to fight mailing-list spam",
+      "owner": "teward",
+      "time": "21:08",
+      "reason": "Ongoing work given as information only ('that one's just an informational')"
+    },
+    {
+      "task": "Connect people without a Governance Sync invite to the right people",
+      "owner": "tsimonq2",
+      "time": "21:11",
+      "reason": "Conditional offer for a same-day session, no concrete task"
+    },
+    {
+      "task": "Talk about OEM archives",
+      "owner": "mwhudson",
+      "time": "21:19",
+      "reason": "Vague wish ('at some point')"
+    }
+  ],
+  "notes": "Meeting date Tuesday 2025-03-11. rbasak states at 20:12 that meetings are every other week, so 'next meeting' = 2025-03-25 (used for A1). The #action for A3 links message 005859 while the #link at 20:29 is 005858; same thread, quote the commitment rather than the URL. Carried-over actions (A2, A4) are kept as action items because they are re-issued with #action and remain open. Old ACTION lines read out during action review are not new items. D5 and D6 are consensus rulings without a formal vote; D2 and D7 are unopposed chair rulings. Delegation/approach agreements that only restate an action (tsimonq2 delegation, ask release team first, proposal before moving agenda) are in borderline as decisions. utkarsh2102 (release team, not a TB member) is given a real action (A7) because he committed explicitly."
+}

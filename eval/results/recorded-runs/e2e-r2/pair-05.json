@@ -1,0 +1,37 @@
+{
+ "items": [
+  {
+   "id": "E1",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed in the transcript."
+  },
+  {
+   "id": "E2",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed in the transcript."
+  },
+  {
+   "id": "E3",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed in the transcript."
+  },
+  {
+   "id": "E4",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed in the transcript."
+  },
+  {
+   "id": "E5",
+   "status": "done",
+   "evidence": {
+    "time": "15:11:54",
+    "quote": "this is being met with yes's on the discussion thread"
+   },
+   "reason": "Public discussion has been running."
+  }
+ ]
+}

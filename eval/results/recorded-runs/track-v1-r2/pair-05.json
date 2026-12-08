@@ -1,0 +1,7 @@
+{"items": [
+{"id": "C1", "status": "not_mentioned", "evidence": null, "reason": "The Flock CfP draft is not mentioned."},
+{"id": "C2", "status": "not_mentioned", "evidence": null, "reason": "The CfP themes ticket is not mentioned."},
+{"id": "C3", "status": "not_mentioned", "evidence": null, "reason": "The CfP wiki page is not mentioned."},
+{"id": "C4", "status": "not_mentioned", "evidence": null, "reason": "Passing themes to Mindshare and FESCo is not mentioned."},
+{"id": "C5", "status": "done", "evidence": {"time": "15:11:54", "quote": "Tl;Dr this is being met with yes's on the discussion thread."}, "reason": "The public discussion on 2 to 3 seats was started and is receiving responses."}
+]}

@@ -1,0 +1,37 @@
+{
+ "items": [
+  {
+   "id": "C1",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed."
+  },
+  {
+   "id": "C2",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed."
+  },
+  {
+   "id": "C3",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed."
+  },
+  {
+   "id": "C4",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed."
+  },
+  {
+   "id": "C5",
+   "status": "done",
+   "evidence": {
+    "time": "15:11:54",
+    "quote": "Tl;Dr this is being met with yes's on the discussion thread."
+   },
+   "reason": "Discussion thread is started and getting responses."
+  }
+ ]
+}

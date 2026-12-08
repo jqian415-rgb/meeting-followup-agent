@@ -1,0 +1,144 @@
+{
+  "pair": "04",
+  "meeting_n": "ubuntu-tb-2025-03-11",
+  "meeting_n1": "ubuntu-tb-2025-03-25",
+  "labeler": "drafted by Claude 2026-12-07 before any model output was seen; AI-drafted, independently audited by a separate Claude session 2026-12-07 (audit/audit-v1.json), 3 fixes applied",
+  "guide_version": "1.0",
+  "items": [
+    {
+      "id": "A1",
+      "task": "Study the old action 'look into scripting for packages in flavor-specific overlays' and suggest to the TB what needs doing (report back next meeting)",
+      "owner": "tsimonq2",
+      "deadline_text": "report back to the TB next meeting",
+      "source_quote": "I would accept such a delegation and report back to the TB next meeting",
+      "gold": {
+        "status": "in_progress",
+        "acceptable": [
+          "slipped"
+        ],
+        "evidence": {
+          "time": "20:11",
+          "quote": "I was able to gather some initial feedback from most of the flavors"
+        },
+        "note": "Carried over, but with real progress."
+      }
+    },
+    {
+      "id": "A2",
+      "task": "Continue working with the AA and Release teams to document their membership process and link it from the TB wiki Team Delegations section (carried over)",
+      "owner": "seb128",
+      "deadline_text": null,
+      "source_quote": "#action seb128 to continue working with AA and Release teams to document their membership process",
+      "gold": {
+        "status": "slipped",
+        "acceptable": [
+          "in_progress"
+        ],
+        "evidence": {
+          "time": "20:06",
+          "quote": "carry over alsp"
+        },
+        "note": "Typo is in the log. teward may have poked the AA team (20:07); in_progress added after AI audit."
+      }
+    },
+    {
+      "id": "A3",
+      "task": "Follow up the December 2023 ubuntu-release thread with the release team (move it to ubuntu-release@) to ask whether the release team will take on flavour qualification decisions",
+      "owner": "rbasak",
+      "deadline_text": null,
+      "source_quote": "I certainly should be able to write something up, and I can take that action",
+      "gold": {
+        "status": "done",
+        "acceptable": [
+          "in_progress"
+        ],
+        "evidence": {
+          "time": "20:04",
+          "quote": "I did follow up to the ubuntu-release@ mailing list."
+        },
+        "note": "Followed up; reply expected by 18 April."
+      }
+    },
+    {
+      "id": "A4",
+      "task": "Continue the discussion with IS and propose that rbasak's script or its output be integrated into their process (carried over)",
+      "owner": "seb128",
+      "deadline_text": null,
+      "source_quote": "#action seb128 to continue the discussion with IS and propose the script from rbasak",
+      "gold": {
+        "status": "in_progress",
+        "acceptable": [
+          "slipped"
+        ],
+        "evidence": {
+          "time": "20:06",
+          "quote": "I send a format-patch patch to the Canonical RT this week, but still ongoing"
+        },
+        "note": ""
+      }
+    },
+    {
+      "id": "A5",
+      "task": "Follow up with the CC on 'who can vote' and the documentation on the ubuntu.com Technical Board governance page",
+      "owner": "teward",
+      "deadline_text": null,
+      "source_quote": "#action teward to follow up with \"who can vote\" and documentation",
+      "gold": {
+        "status": "done",
+        "acceptable": [
+          "in_progress"
+        ],
+        "evidence": {
+          "time": "20:07",
+          "quote": "relayed to CC, no response/action yet from CC"
+        },
+        "note": "Owner relayed to the CC; awaiting their reply counts as done under the guide (changed after AI audit)."
+      }
+    },
+    {
+      "id": "A6",
+      "task": "Report to the CC that the TB does not want an election for the vacant seat now and will reconsider in six months",
+      "owner": "teward",
+      "deadline_text": null,
+      "source_quote": "#action teward to report to the CC what we don't desire an election right now",
+      "gold": {
+        "status": "done",
+        "acceptable": [],
+        "evidence": {
+          "time": "20:09",
+          "quote": "relayed, though I think they already assumed this from discussions on leadership meetings, etc."
+        },
+        "note": ""
+      }
+    },
+    {
+      "id": "A7",
+      "task": "Bring the Debian import freeze proposal up in the Release team meeting and get the release team's opinion",
+      "owner": "utkarsh2102",
+      "deadline_text": "at the Release team meeting",
+      "source_quote": "I'll bring it up in the Release team meeting",
+      "gold": {
+        "status": "not_mentioned",
+        "acceptable": [],
+        "evidence": null,
+        "note": ""
+      }
+    },
+    {
+      "id": "A8",
+      "task": "Write up a proposal for how the move away from the wiki (agenda to Discourse) will work",
+      "owner": "teward",
+      "deadline_text": null,
+      "source_quote": "#action teward to write up a proposal for how the move away from the wiki will work",
+      "gold": {
+        "status": "slipped",
+        "acceptable": [],
+        "evidence": {
+          "time": "20:10",
+          "quote": "that's being carried over."
+        },
+        "note": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{"decisions": [{"summary": "Promote tinysparql to main", "made_by": "jbicha asked, cpaelzer agreed", "result": "agreed", "source": {"time": "15:44", "quote": "yes"}}],
+ "action_items": [
+  {"task": "Promote tinysparql to main", "owner": "cpaelzer", "deadline": null, "deadline_text": null, "source": {"time": "15:45", "quote": "I'll remove once I fixed it by promoting"}},
+  {"task": "Remove the nautilus and tracker-miners bug tasks from the tinysparql MIR bug after promoting", "owner": "cpaelzer", "deadline": null, "deadline_text": null, "source": {"time": "15:44", "quote": "I'll remove once I fixed it by promoting"}},
+  {"task": "Promote libpisp", "owner": "cpaelzer", "deadline": "2025-03-12", "deadline_text": "tomorrow", "source": {"time": "15:38", "quote": "I'll promote that tomorrow - ok pushkarnk ?"}},
+  {"task": "Follow up with the release team to ignore the tracker autopkgtest failures that would block tinysparql from migrating", "owner": "jbicha", "deadline": null, "deadline_text": null, "source": {"time": "15:46", "quote": "I'll follow up with the release team to ignore the tracker autopkgtest failures which would block tinysparql from migrating"}},
+  {"task": "Review the nghttp3 MIR", "owner": "didrocks", "deadline": null, "deadline_text": null, "source": {"time": "15:47", "quote": "didrocks: could I lean to you for that"}},
+  {"task": "Read the meetingology Matrix edition announcement and form an opinion on moving the meeting to Matrix", "owner": "cpaelzer", "deadline": null, "deadline_text": null, "source": {"time": "15:57", "quote": "I'll give it a read and build my opinion"}}
+ ]}

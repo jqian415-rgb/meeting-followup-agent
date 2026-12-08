@@ -1,0 +1,28 @@
+{
+ "items": [
+  {
+   "id": "A1",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed."
+  },
+  {
+   "id": "A2",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed."
+  },
+  {
+   "id": "A3",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed."
+  },
+  {
+   "id": "A4",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed."
+  }
+ ]
+}

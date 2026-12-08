@@ -1,0 +1,244 @@
+{
+  "meeting": {
+    "id": "openstack-tc-2025-09-16",
+    "title": "OpenStack Technical Committee weekly meeting (held-out test)",
+    "date": "2025-09-16",
+    "source_url": "https://meetings.opendev.org/meetings/tc/2025/tc.2025-09-16-17.00.log.html",
+    "labeler": "drafted by Claude before any model output was seen; independently audited by a separate Claude session 2026-12-05 (see audit/)",
+    "guide_version": "1.0"
+  },
+  "decisions": [
+    {
+      "id": "D1",
+      "summary": "Testing with the latest MariaDB LTS and EL10 distros in devstack jobs becomes a separate topic, probably for the PTG",
+      "made_by": "gouthamr (chair), mnasiadka agreed",
+      "result": "deferred",
+      "source": {
+        "time": "17:29:31",
+        "quote": "good recommendation - a separate topic, and one probably for the PTG"
+      }
+    },
+    {
+      "id": "D2",
+      "summary": "The TC recommends that project teams prioritize cross-project discussions on Oct 27-28, the first two days of the PTG; the recommendation goes in the sign-up kickoff email",
+      "made_by": "gouthamr proposed, diablo_rojo agreed",
+      "result": "agreed",
+      "source": {
+        "time": "17:53:35",
+        "quote": "I can definitely make that recommendation."
+      }
+    },
+    {
+      "id": "D3",
+      "summary": "Vendoring the BSD-3 licensed ply code into yaql as a private module is acceptable",
+      "made_by": "fungi, gtema, gouthamr, tkajinam",
+      "result": "agreed",
+      "source": {
+        "time": "18:08:14",
+        "quote": "that sounds like a good plan"
+      }
+    }
+  ],
+  "action_items": [
+    {
+      "id": "A1",
+      "task": "Compile the discussion about issues that affected the election and start a thread on openstack-discuss",
+      "owner": "gouthamr",
+      "deadline": null,
+      "deadline_text": null,
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "17:08:06",
+        "quote": "i'll take an AI to compile that information and start a mail thread on openstack-discuss"
+      }
+    },
+    {
+      "id": "A2",
+      "task": "Finish the list of projects and whether they define charset/collation in migrations",
+      "owner": "noonedeadpunk",
+      "deadline": "2025-09-16",
+      "deadline_text": "by EOD",
+      "flags": [],
+      "source": {
+        "time": "17:20:38",
+        "quote": "I'll totally finish with the project list by EOD"
+      }
+    },
+    {
+      "id": "A3",
+      "task": "Bump the mailing-list threads on leaderless teams with next steps (propose Venus retirement; ask Vitrage and OpenStack Charms about DPL or moving to a SIG)",
+      "owner": "gouthamr",
+      "deadline": null,
+      "deadline_text": null,
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "17:33:39",
+        "quote": "i could bump the threads again and suggest the next steps"
+      }
+    },
+    {
+      "id": "A4",
+      "task": "Raise the need for a volunteer to lead AlmaLinux testing (pop-up team) on the mailing list again",
+      "owner": "gouthamr",
+      "deadline": null,
+      "deadline_text": null,
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "17:49:20",
+        "quote": "i'll mention this to the ML again"
+      }
+    },
+    {
+      "id": "A5",
+      "task": "Send the list of confirmed PTG teams",
+      "owner": "diablo_rojo",
+      "deadline": "2025-09-19",
+      "deadline_text": "this week",
+      "flags": [],
+      "source": {
+        "time": "17:51:48",
+        "quote": "I was going to send the list of confirmed teams out this week"
+      }
+    },
+    {
+      "id": "A6",
+      "task": "Send the PTG sign-up (scheduling) email",
+      "owner": "diablo_rojo",
+      "deadline": null,
+      "deadline_text": "early next week",
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "17:51:48",
+        "quote": "I will likely get the sign up out early next week."
+      }
+    },
+    {
+      "id": "A7",
+      "task": "Include the TC's cross-project discussion recommendation in the sign-up kickoff email",
+      "owner": "diablo_rojo",
+      "deadline": null,
+      "deadline_text": null,
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "17:53:35",
+        "quote": "I can definitely make that recommendation."
+      }
+    },
+    {
+      "id": "A8",
+      "task": "Share the etherpad for planning the TC's PTG topics",
+      "owner": "gouthamr",
+      "deadline": null,
+      "deadline_text": null,
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "17:57:10",
+        "quote": "i'll share the etherpad here so we can plan topics for the TC discussions"
+      }
+    },
+    {
+      "id": "A9",
+      "task": "Import the ply code into yaql as a private module",
+      "owner": "tkajinam",
+      "deadline": null,
+      "deadline_text": null,
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "18:07:55",
+        "quote": "my plan was to import the ply code into yaql as its private module"
+      }
+    },
+    {
+      "id": "A10",
+      "task": "Respond on the mailing-list thread about vendoring ply",
+      "owner": "gouthamr",
+      "deadline": null,
+      "deadline_text": null,
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "18:09:27",
+        "quote": "i can respond on the ML thread"
+      }
+    },
+    {
+      "id": "A11",
+      "task": "Add a TC plus project maintainers session to the PTG schedule for governance topics",
+      "owner": "gouthamr",
+      "deadline": null,
+      "deadline_text": null,
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "17:56:00",
+        "quote": "i'll throw in the TC+project maintainers discussion too"
+      }
+    }
+  ],
+  "borderline": [
+    {
+      "task": "Prefer consistent charset/collation shipped with projects plus a guideline (possibly a community goal)",
+      "id_hint": "decision",
+      "time": "17:17:34",
+      "reason": "Direction voiced by a few people, not clearly settled"
+    },
+    {
+      "task": "Schedule the TC plus project maintainers session before project teams book slots",
+      "owner": "gouthamr",
+      "time": "17:58:51",
+      "reason": "'will try that'"
+    },
+    {
+      "task": "Take on Vitrage",
+      "owner": "noonedeadpunk",
+      "time": "17:34:04",
+      "reason": "Conditional offer ('potentially')"
+    },
+    {
+      "task": "Keep the phone-home guidelines resolution action item open",
+      "owner": "gouthamr",
+      "time": "17:05:24",
+      "reason": "Carry-over, not a new task"
+    },
+    {
+      "task": "Catch up on charsets again next week",
+      "time": "17:19:45",
+      "reason": "Agenda carry-over"
+    },
+    {
+      "task": "Tell project teams not to book all five western-hemisphere slots every PTG day",
+      "owner": "gouthamr",
+      "time": "17:54:35",
+      "reason": "Audit: stated as a wish ('i want to let')"
+    }
+  ],
+  "excluded": [
+    {
+      "task": "Move Venus, OpenStack Charms and Vitrage to inactive",
+      "time": "17:32:55",
+      "reason": "A question that was not decided"
+    },
+    {
+      "task": "Contact the Sunbeam channel",
+      "owner": "frickler",
+      "time": "17:35:11",
+      "reason": "Already done"
+    }
+  ]
+}

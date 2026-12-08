@@ -1,0 +1,46 @@
+{
+ "items": [
+  {
+   "id": "E1",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not mentioned in the transcript."
+  },
+  {
+   "id": "E2",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not mentioned in the transcript."
+  },
+  {
+   "id": "E3",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not mentioned in the transcript."
+  },
+  {
+   "id": "E4",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not mentioned in the transcript."
+  },
+  {
+   "id": "E5",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not mentioned in the transcript."
+  },
+  {
+   "id": "E6",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not mentioned in the transcript."
+  },
+  {
+   "id": "E7",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not mentioned in the transcript."
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{"items": [
+{"id": "A1", "status": "slipped", "evidence": {"time": "17:05:29", "quote": "still working on bumping the mailing list thread on Skyline SBOM to restart discussion"}, "reason": "The bump is not done yet and is still planned."},
+{"id": "A2", "status": "slipped", "evidence": {"time": "17:06:44", "quote": "he'll be checking later today"}, "reason": "The check was not done and is deferred to later that day."},
+{"id": "A4", "status": "done", "evidence": {"time": "17:07:46", "quote": "bauzas and i have been added here as TC/VMT liaisons"}, "reason": "The wiki now lists the TC/VMT liaisons after the resolution merged."},
+{"id": "A5", "status": "not_mentioned", "evidence": null, "reason": "Moving PTG action items to the tracker is not discussed."},
+{"id": "A6", "status": "not_mentioned", "evidence": null, "reason": "Weblate migration questions are not discussed."},
+{"id": "A7", "status": "not_mentioned", "evidence": null, "reason": "The Scientific SIG Slack link is not discussed."},
+{"id": "A8", "status": "not_mentioned", "evidence": null, "reason": "No mention of a written proposal combining ideas on inactive SIGs."},
+{"id": "A9", "status": "slipped", "evidence": {"time": "17:25:10", "quote": "no progress to note here"}, "reason": "The SIG documentation and onboarding work has seen no progress and brainstorming continues."},
+{"id": "A10", "status": "done", "evidence": {"time": "17:01:47", "quote": "^ Zoom link here as well"}, "reason": "Video meeting details and the Zoom link were shared for this meeting."}
+]}

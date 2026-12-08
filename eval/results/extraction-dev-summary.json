@@ -1,0 +1,132 @@
+{
+  "v1": [
+    {
+      "action_recall": 86,
+      "action_precision": 90,
+      "owner_accuracy": 100,
+      "deadline_accuracy": 83,
+      "decision_recall": 75,
+      "decision_precision": 46
+    },
+    {
+      "action_recall": 95,
+      "action_precision": 83,
+      "owner_accuracy": 95,
+      "deadline_accuracy": 90,
+      "decision_recall": 75,
+      "decision_precision": 43
+    },
+    {
+      "action_recall": 86,
+      "action_precision": 86,
+      "owner_accuracy": 100,
+      "deadline_accuracy": 89,
+      "decision_recall": 75,
+      "decision_precision": 46
+    }
+  ],
+  "v2a": [
+    {
+      "action_recall": 86,
+      "action_precision": 90,
+      "owner_accuracy": 100,
+      "deadline_accuracy": 89,
+      "decision_recall": 75,
+      "decision_precision": 100
+    },
+    {
+      "action_recall": 86,
+      "action_precision": 100,
+      "owner_accuracy": 100,
+      "deadline_accuracy": 89,
+      "decision_recall": 88,
+      "decision_precision": 100
+    },
+    {
+      "action_recall": 90,
+      "action_precision": 95,
+      "owner_accuracy": 95,
+      "deadline_accuracy": 89,
+      "decision_recall": 75,
+      "decision_precision": 100
+    }
+  ],
+  "v2b": [
+    {
+      "action_recall": 90,
+      "action_precision": 90,
+      "owner_accuracy": 100,
+      "deadline_accuracy": 95,
+      "decision_recall": 88,
+      "decision_precision": 100
+    },
+    {
+      "action_recall": 86,
+      "action_precision": 95,
+      "owner_accuracy": 100,
+      "deadline_accuracy": 94,
+      "decision_recall": 75,
+      "decision_precision": 100
+    },
+    {
+      "action_recall": 95,
+      "action_precision": 91,
+      "owner_accuracy": 100,
+      "deadline_accuracy": 95,
+      "decision_recall": 75,
+      "decision_precision": 100
+    }
+  ],
+  "v2c": [
+    {
+      "action_recall": 90,
+      "action_precision": 95,
+      "owner_accuracy": 95,
+      "deadline_accuracy": 95,
+      "decision_recall": 88,
+      "decision_precision": 100
+    },
+    {
+      "action_recall": 90,
+      "action_precision": 90,
+      "owner_accuracy": 100,
+      "deadline_accuracy": 95,
+      "decision_recall": 88,
+      "decision_precision": 100
+    },
+    {
+      "action_recall": 90,
+      "action_precision": 95,
+      "owner_accuracy": 100,
+      "deadline_accuracy": 95,
+      "decision_recall": 88,
+      "decision_precision": 100
+    }
+  ],
+  "v3": [
+    {
+      "action_recall": 100,
+      "action_precision": 88,
+      "owner_accuracy": 95,
+      "deadline_accuracy": 95,
+      "decision_recall": 100,
+      "decision_precision": 100
+    },
+    {
+      "action_recall": 90,
+      "action_precision": 86,
+      "owner_accuracy": 100,
+      "deadline_accuracy": 95,
+      "decision_recall": 100,
+      "decision_precision": 89
+    },
+    {
+      "action_recall": 95,
+      "action_precision": 91,
+      "owner_accuracy": 100,
+      "deadline_accuracy": 95,
+      "decision_recall": 100,
+      "decision_precision": 80
+    }
+  ]
+}

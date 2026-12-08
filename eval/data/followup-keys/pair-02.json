@@ -1,0 +1,168 @@
+{
+  "pair": "02",
+  "meeting_n": "openstack-tc-2025-09-16",
+  "meeting_n1": "openstack-tc-2025-09-23",
+  "labeler": "drafted by Claude 2026-12-07 before any model output was seen; AI-drafted, independently audited by a separate Claude session 2026-12-07 (audit/audit-v1.json), 3 fixes applied",
+  "guide_version": "1.0",
+  "items": [
+    {
+      "id": "A1",
+      "task": "Compile the discussion about issues that affected the election and start a thread on openstack-discuss",
+      "owner": "gouthamr",
+      "deadline_text": null,
+      "source_quote": "i'll take an AI to compile that information and start a mail thread on openstack-discuss",
+      "gold": {
+        "status": "done",
+        "acceptable": [],
+        "evidence": {
+          "time": "17:14:30",
+          "quote": "we took a note to check on the electorate, crunching numbers and share feedback on openstack-discuss:"
+        },
+        "note": "Thread link follows at 17:14:33."
+      }
+    },
+    {
+      "id": "A2",
+      "task": "Finish the list of projects and whether they define charset/collation in migrations",
+      "owner": "noonedeadpunk",
+      "deadline_text": "by EOD",
+      "source_quote": "I'll totally finish with the project list by EOD",
+      "gold": {
+        "status": "not_mentioned",
+        "acceptable": [],
+        "evidence": null,
+        "note": ""
+      }
+    },
+    {
+      "id": "A3",
+      "task": "Bump the mailing-list threads on leaderless teams with next steps (propose Venus retirement; ask Vitrage and OpenStack Charms about DPL or moving to a SIG)",
+      "owner": "gouthamr",
+      "deadline_text": null,
+      "source_quote": "i could bump the threads again and suggest the next steps",
+      "gold": {
+        "status": "done",
+        "acceptable": [
+          "in_progress"
+        ],
+        "evidence": {
+          "time": "17:17:26",
+          "quote": "freyes_ responded on the last thread here.. we need an appointment patch to be raised on openstack/governance"
+        },
+        "note": "Threads were bumped and got responses; Venus status pushed to next week."
+      }
+    },
+    {
+      "id": "A4",
+      "task": "Raise the need for a volunteer to lead AlmaLinux testing (pop-up team) on the mailing list again",
+      "owner": "gouthamr",
+      "deadline_text": null,
+      "source_quote": "i'll mention this to the ML again",
+      "gold": {
+        "status": "not_mentioned",
+        "acceptable": [],
+        "evidence": null,
+        "note": ""
+      }
+    },
+    {
+      "id": "A5",
+      "task": "Send the list of confirmed PTG teams",
+      "owner": "diablo_rojo",
+      "deadline_text": "this week",
+      "source_quote": "I was going to send the list of confirmed teams out this week",
+      "gold": {
+        "status": "not_mentioned",
+        "acceptable": [],
+        "evidence": null,
+        "note": ""
+      }
+    },
+    {
+      "id": "A6",
+      "task": "Send the PTG sign-up (scheduling) email",
+      "owner": "diablo_rojo",
+      "deadline_text": "early next week",
+      "source_quote": "I will likely get the sign up out early next week.",
+      "gold": {
+        "status": "not_mentioned",
+        "acceptable": [],
+        "evidence": null,
+        "note": ""
+      }
+    },
+    {
+      "id": "A7",
+      "task": "Include the TC's cross-project discussion recommendation in the sign-up kickoff email",
+      "owner": "diablo_rojo",
+      "deadline_text": null,
+      "source_quote": "I can definitely make that recommendation.",
+      "gold": {
+        "status": "not_mentioned",
+        "acceptable": [],
+        "evidence": null,
+        "note": ""
+      }
+    },
+    {
+      "id": "A8",
+      "task": "Share the etherpad for planning the TC's PTG topics",
+      "owner": "gouthamr",
+      "deadline_text": null,
+      "source_quote": "i'll share the etherpad here so we can plan topics for the TC discussions",
+      "gold": {
+        "status": "not_mentioned",
+        "acceptable": [],
+        "evidence": null,
+        "note": ""
+      }
+    },
+    {
+      "id": "A9",
+      "task": "Import the ply code into yaql as a private module",
+      "owner": "tkajinam",
+      "deadline_text": null,
+      "source_quote": "my plan was to import the ply code into yaql as its private module",
+      "gold": {
+        "status": "done",
+        "acceptable": [],
+        "evidence": {
+          "time": "17:34:02",
+          "quote": "i think the next AI can be marked complete too:"
+        },
+        "note": "yaql change 961398 merged (frickler 17:55:10)."
+      }
+    },
+    {
+      "id": "A10",
+      "task": "Respond on the mailing-list thread about vendoring ply",
+      "owner": "gouthamr",
+      "deadline_text": null,
+      "source_quote": "i can respond on the ML thread",
+      "gold": {
+        "status": "done",
+        "acceptable": [
+          "not_mentioned"
+        ],
+        "evidence": {
+          "time": "17:34:02",
+          "quote": "i think the next AI can be marked complete too:"
+        },
+        "note": "Chair marks the vendoring AI complete and links the ML thread; whether gouthamr's own reply was sent is implied, not stated."
+      }
+    },
+    {
+      "id": "A11",
+      "task": "Add a TC plus project maintainers session to the PTG schedule for governance topics",
+      "owner": "gouthamr",
+      "deadline_text": null,
+      "source_quote": "i'll throw in the TC+project maintainers discussion too",
+      "gold": {
+        "status": "not_mentioned",
+        "acceptable": [],
+        "evidence": null,
+        "note": ""
+      }
+    }
+  ]
+}

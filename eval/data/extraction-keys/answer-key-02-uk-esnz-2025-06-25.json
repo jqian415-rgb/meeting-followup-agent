@@ -1,0 +1,160 @@
+{
+  "meeting": {
+    "id": "uk-esnz-2025-06-25",
+    "title": "UK House of Commons Energy Security and Net Zero Committee, oral evidence: The cost of energy (HC 736)",
+    "date": "2025-06-25",
+    "source_url": "https://committees.parliament.uk/oralevidence/16203/html",
+    "license": "Open Parliament Licence v3.0",
+    "labeler": "drafted by Claude; independently audited by a separate Claude session 2026-12-05 (see audit/)",
+    "guide_version": "1.0"
+  },
+  "decisions": [],
+  "action_items": [
+    {
+      "id": "A1",
+      "task": "Share Centrica's mark-up of the energy bill showing which licence conditions prescribe each part",
+      "owner": "Dr Raj Roy (Centrica)",
+      "deadline": null,
+      "deadline_text": null,
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "Q74",
+        "quote": "I am very happy to share with you and members of the Committee the mark-up of the bill"
+      }
+    },
+    {
+      "id": "A2",
+      "task": "Follow up in writing on the trend in Centrica complaints referred to the Energy Ombudsman",
+      "owner": "Dr Raj Roy (Centrica)",
+      "deadline": null,
+      "deadline_text": null,
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "Q90",
+        "quote": "I am happy to follow up separately with you in writing"
+      }
+    },
+    {
+      "id": "A3",
+      "task": "Send the Committee more detail from MoneySavingExpert's survey on supplier non-compliance with ombudsman remedies (scale of non-compliance and survey breakdown)",
+      "owner": "Katie Watts (MoneySavingExpert)",
+      "deadline": null,
+      "deadline_text": "afterwards",
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "Q98",
+        "quote": "I will come back to the Committee on this afterwards"
+      }
+    },
+    {
+      "id": "A4",
+      "task": "Provide the number of Centrica customer service agents working offshore versus in the UK",
+      "owner": "Dr Raj Roy (Centrica)",
+      "deadline": null,
+      "deadline_text": null,
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "Q113",
+        "quote": "I would need to come back to you with specific numbers."
+      }
+    },
+    {
+      "id": "A5",
+      "task": "Tell the Committee how much Centrica charges to disconnect a customer from gas",
+      "owner": "Dr Raj Roy (Centrica)",
+      "deadline": null,
+      "deadline_text": null,
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "Q125",
+        "quote": "I would have to come back to you on the specifics of that one"
+      }
+    },
+    {
+      "id": "A6",
+      "task": "Come back to the Committee on whether there should be a charge for disconnecting from gas",
+      "owner": "Dr Raj Roy (Centrica)",
+      "deadline": null,
+      "deadline_text": null,
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "Q126",
+        "quote": "we would be very happy to come back to you on that"
+      }
+    },
+    {
+      "id": "A7",
+      "task": "Send a note on how much the ombudsman and dispute resolution process adds to energy bills",
+      "owner": "Jonathan Brearley (Ofgem)",
+      "deadline": null,
+      "deadline_text": null,
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "Q179",
+        "quote": "We are happy to follow up with a note on exactly what the cost on bills is."
+      }
+    }
+  ],
+  "borderline": [
+    {
+      "task": "Launch Ofgem's 'consumer confidence' programme and consult on outcomes",
+      "owner": "Ofgem (Beth Martin)",
+      "time": "Q153",
+      "deadline_text": "September; consultation this summer",
+      "reason": "Existing organisational plan described to the Committee, not a task created by this meeting"
+    },
+    {
+      "task": "Launch a call for input on how to distribute fixed energy system costs, possibly by income",
+      "owner": "Ofgem (Jonathan Brearley)",
+      "time": "Q174, Q178",
+      "deadline_text": "this summer",
+      "reason": "Existing organisational plan"
+    },
+    {
+      "task": "Come back with a designed energy debt relief scheme",
+      "owner": "Ofgem (Jonathan Brearley)",
+      "time": "Q171",
+      "reason": "Commitment to the public, not owed to this Committee"
+    },
+    {
+      "task": "Review the small business remit extension, including credit-rating concerns",
+      "owner": "Energy Ombudsman (Ed Dodman)",
+      "time": "Q157",
+      "deadline_text": "in due course",
+      "reason": "Vague timing; partly an existing plan"
+    },
+    {
+      "task": "Add training so Centrica staff signpost the ombudsman",
+      "owner": "Centrica (Dr Raj Roy)",
+      "time": "Q103-Q106",
+      "reason": "Ongoing internal work described, not a new commitment"
+    },
+    {
+      "task": "Consider publishing supplier data on remedy implementation",
+      "owner": "Energy Ombudsman (Ed Dodman)",
+      "time": "Q147",
+      "reason": "Audit: hedged 'we will consider'"
+    }
+  ],
+  "excluded": [
+    {
+      "task": "Witnesses' policy recommendations (statutory ombudsman, consumer duty, six-month back-billing)",
+      "reason": "Opinions and proposals, not tasks"
+    }
+  ],
+  "notes": "A hearing produces no decisions: the Committee gathers evidence. The test is precision: an agent should not turn recommendations into decisions."
+}

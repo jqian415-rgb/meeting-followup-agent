@@ -1,0 +1,220 @@
+{
+  "meeting": {
+    "id": "openstack-tc-2025-04-29",
+    "title": "OpenStack Technical Committee weekly meeting",
+    "date": "2025-04-29",
+    "source_url": "https://meetings.opendev.org/meetings/tc/2025/tc.2025-04-29-17.00.log.html",
+    "labeler": "drafted by Claude; independently audited by a separate Claude session 2026-12-05 (see audit/)",
+    "guide_version": "1.0"
+  },
+  "decisions": [
+    {
+      "id": "D1",
+      "summary": "bauzas becomes the TC liaison to the Vulnerability Management Team (VMT)",
+      "made_by": "gouthamr (chair), bauzas volunteered",
+      "result": "agreed",
+      "source": {
+        "time": "17:20:09",
+        "quote": "okay, ty bauzas++ you're it"
+      }
+    },
+    {
+      "id": "D2",
+      "summary": "The VMT liaison is recorded informally on the liaisons wiki page",
+      "made_by": "fungi proposed, gouthamr agreed",
+      "result": "agreed",
+      "source": {
+        "time": "17:18:02",
+        "quote": "yeah, that's where i was thinking"
+      }
+    },
+    {
+      "id": "D4",
+      "summary": "First step on inactive SIGs is to fix stale chair and contact information",
+      "made_by": "gouthamr (chair), gmaan, noonedeadpunk, bauzas agreed",
+      "result": "agreed",
+      "source": {
+        "time": "17:58:56",
+        "quote": "lets work on that part first"
+      }
+    },
+    {
+      "id": "D5",
+      "summary": "SIG chairs will not be chosen by election",
+      "made_by": "gouthamr, gmaan",
+      "result": "agreed",
+      "source": {
+        "time": "18:00:53",
+        "quote": "election are not needed as such"
+      }
+    }
+  ],
+  "action_items": [
+    {
+      "id": "A1",
+      "task": "Bump the SBOM discussion on the original mailing-list post for Skyline build reproducibility",
+      "owner": "gouthamr",
+      "deadline": "2025-05-02",
+      "deadline_text": "this week",
+      "flags": [],
+      "source": {
+        "time": "17:07:06",
+        "quote": "i'll bump it up this week"
+      }
+    },
+    {
+      "id": "A2",
+      "task": "Check the heat, ironic and manila Grenade upgrade jobs",
+      "owner": "gmaan",
+      "deadline": "2025-04-29",
+      "deadline_text": "today",
+      "flags": [],
+      "source": {
+        "time": "17:09:58",
+        "quote": "I will check heat/ironic/manila one today"
+      }
+    },
+    {
+      "id": "A4",
+      "task": "Update the liaisons wiki with the VMT liaison",
+      "owner": "gouthamr",
+      "deadline": null,
+      "deadline_text": "once the resolution merges",
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "17:20:09",
+        "quote": "i'll update the wiki once the resolution merges"
+      }
+    },
+    {
+      "id": "A5",
+      "task": "Move the PTG action items to the tracker and follow up with their owners",
+      "owner": "gouthamr",
+      "deadline": null,
+      "deadline_text": null,
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "17:21:16",
+        "quote": "will move them and bug folks appropriately"
+      }
+    },
+    {
+      "id": "A6",
+      "task": "Press for the Weblate migration cost and limit questions raised for the i18n team to be resolved sooner",
+      "owner": "gouthamr",
+      "deadline": null,
+      "deadline_text": null,
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "17:27:41",
+        "quote": "i can press on this need"
+      }
+    },
+    {
+      "id": "A7",
+      "task": "Pass the Scientific SIG's Slack link to the people who asked about it",
+      "owner": "fungi",
+      "deadline": null,
+      "deadline_text": null,
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "17:45:15",
+        "quote": "i'll pass that along"
+      }
+    },
+    {
+      "id": "A8",
+      "task": "Write a proposal that combines the ideas on tracking and reviving inactive SIGs",
+      "owner": "noonedeadpunk",
+      "deadline": null,
+      "deadline_text": null,
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "17:55:45",
+        "quote": "I can do a writing part and combine thoughts together"
+      }
+    },
+    {
+      "id": "A9",
+      "task": "Make an initial push to update stale SIG chair information and add 'how to join' links",
+      "owner": "TC (group)",
+      "deadline": null,
+      "deadline_text": "now",
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "17:58:03",
+        "quote": "probably an initial push now to fix stale info"
+      }
+    },
+    {
+      "id": "A10",
+      "task": "Share the details of next week's video and IRC meeting",
+      "owner": "gouthamr",
+      "deadline": "2025-05-06",
+      "deadline_text": "before next week's meeting",
+      "flags": [],
+      "source": {
+        "time": "18:02:18",
+        "quote": "i'll share details as usual"
+      }
+    }
+  ],
+  "borderline": [
+    {
+      "task": "Check which RDO packages Kolla depends on",
+      "owner": "mnasiadka",
+      "time": "17:54:03",
+      "reason": "Conditional offer, and the chair closed the topic a minute later"
+    },
+    {
+      "task": "Keep affiliation data on OpenInfra Foundation profiles up to date",
+      "owner": "all TC members",
+      "time": "17:38:19",
+      "reason": "Standing reminder, not a one-time task"
+    },
+    {
+      "task": "Review the latest patchset of the VMT resolution",
+      "owner": "JayF",
+      "time": "17:14:17",
+      "reason": "Audit: fungi notes JayF hasn't +1'd yet; JayF never commits. Either way is reasonable."
+    },
+    {
+      "task": "RDO packaging concerns are moved to a separate topic next week",
+      "id_hint": "decision",
+      "time": "17:55:08",
+      "reason": "Audit: chair invites a separate topic 'if you'd like'; nothing is settled."
+    }
+  ],
+  "excluded": [
+    {
+      "task": "Find the docs translation-tags change",
+      "owner": "spotz[m]",
+      "time": "17:28:39",
+      "reason": "Resolved during the meeting at 17:33:13"
+    },
+    {
+      "task": "Check the TC diversity requirement after gmaan's affiliation change",
+      "owner": "gouthamr",
+      "time": "17:32:43",
+      "reason": "Answered during the meeting at 17:33:44"
+    },
+    {
+      "task": "Talk about SBOM async later",
+      "owner": "fungi",
+      "time": "17:08:58",
+      "reason": "Offer with no concrete task"
+    }
+  ]
+}

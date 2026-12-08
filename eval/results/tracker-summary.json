@@ -1,0 +1,38 @@
+{
+  "v1-r1": {
+    "items": 41,
+    "strict_acc": 88,
+    "lenient_acc": 95,
+    "false_done_rate": 0,
+    "false_done": 0,
+    "not_mentioned_precision": 92,
+    "not_mentioned_recall": 100,
+    "quote_valid": 100,
+    "errors": [
+      "pair-02 A1: gold done, got slipped",
+      "pair-02 A3: gold done/in_progress, got slipped"
+    ]
+  },
+  "v1-r2": {
+    "items": 41,
+    "strict_acc": 90,
+    "lenient_acc": 100,
+    "false_done_rate": 0,
+    "false_done": 0,
+    "not_mentioned_precision": 92,
+    "not_mentioned_recall": 96,
+    "quote_valid": 100,
+    "errors": []
+  },
+  "v1-r3": {
+    "items": 41,
+    "strict_acc": 90,
+    "lenient_acc": 100,
+    "false_done_rate": 0,
+    "false_done": 0,
+    "not_mentioned_precision": 96,
+    "not_mentioned_recall": 96,
+    "quote_valid": 100,
+    "errors": []
+  }
+}

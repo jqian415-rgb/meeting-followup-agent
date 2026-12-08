@@ -1,0 +1,77 @@
+{
+  "pair": "05",
+  "meeting_n": "fedora-council-2026-11-18",
+  "meeting_n1": "fedora-council-2026-12-02",
+  "labeler": "drafted by Claude 2026-12-07 before any model output was seen; AI-drafted, independently audited by a separate Claude session 2026-12-07 (audit/audit-v1.json), 3 fixes applied",
+  "guide_version": "1.0",
+  "items": [
+    {
+      "id": "C1",
+      "task": "Work on the edits to the Flock 2027 CfP draft on the wiki once feedback is collected; finalize on Nov 30",
+      "owner": "t0xic0der",
+      "deadline_text": "finalize it only on 30th (i.e. Monday)",
+      "source_quote": "!action Akashdeep Dhar / আকাশদীপ ধর to work on the edits to the draft",
+      "gold": {
+        "status": "not_mentioned",
+        "acceptable": [],
+        "evidence": null,
+        "note": ""
+      }
+    },
+    {
+      "id": "C2",
+      "task": "Reply on the Flock 2027 CfP themes ticket (#578) with feedback",
+      "owner": "bookwar",
+      "deadline_text": "before the EOD tomorrow",
+      "source_quote": "I will reply on the ticket before the EOD tomorrow",
+      "gold": {
+        "status": "not_mentioned",
+        "acceptable": [],
+        "evidence": null,
+        "note": ""
+      }
+    },
+    {
+      "id": "C3",
+      "task": "Update the Flock 2027 CfP wiki page to the text in the ticket",
+      "owner": "amoloney",
+      "deadline_text": null,
+      "source_quote": "it should be the wiki, so I will update it to the text in the ticket",
+      "gold": {
+        "status": "not_mentioned",
+        "acceptable": [],
+        "evidence": null,
+        "note": ""
+      }
+    },
+    {
+      "id": "C4",
+      "task": "After 26 November, pass the Flock 2027 CfP themes to Mindshare and FESCo for edits and feedback",
+      "owner": "Council (amoloney as chair)",
+      "deadline_text": "After 26 November",
+      "source_quote": "After 26 November, it will then transition to Mindshare and FESCo for edits and feedback",
+      "gold": {
+        "status": "not_mentioned",
+        "acceptable": [],
+        "evidence": null,
+        "note": ""
+      }
+    },
+    {
+      "id": "C5",
+      "task": "Start the public Discourse discussion on increasing community-elected Council seats from 2 to 3",
+      "owner": "amoloney",
+      "deadline_text": "now",
+      "source_quote": "Council are fine to start the public discussion on increasing elected seats from 2 -> 3 now on discourse",
+      "gold": {
+        "status": "done",
+        "acceptable": [],
+        "evidence": {
+          "time": "15:11:54",
+          "quote": "Tl;Dr this is being met with yes's on the discussion thread."
+        },
+        "note": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{"items": [
+{"id": "F1", "status": "not_mentioned", "evidence": null, "reason": "The bootc tracker link is not mentioned."},
+{"id": "F2", "status": "in_progress", "evidence": {"time": "15:34:27", "quote": "I saw this yesterday while looking over the meeting notes. I opened https://github.com/coreos/fcos-meeting-action/pull/280"}, "reason": "A PR was opened and approved but a merge is not stated."},
+{"id": "F3", "status": "not_mentioned", "evidence": null, "reason": "The forge atomic page update is not mentioned."},
+{"id": "F4", "status": "not_mentioned", "evidence": null, "reason": "Asking about Forge org membership is not mentioned."}
+]}

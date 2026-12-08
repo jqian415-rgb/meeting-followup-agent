@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "id": "E1",
+   "status": "in_progress",
+   "evidence": {
+    "time": "17:05:29",
+    "quote": "still working on bumping the mailing list thread on Skyline SBOM to restart discussion"
+   },
+   "reason": "Work started on the bump but not finished."
+  },
+  {
+   "id": "E2",
+   "status": "slipped",
+   "evidence": {
+    "time": "17:06:44",
+    "quote": "he'll be checking later today"
+   },
+   "reason": "Not done yet; gmaan will check later today."
+  },
+  {
+   "id": "E3",
+   "status": "done",
+   "evidence": {
+    "time": "17:07:46",
+    "quote": "bauzas and i have been added here as TC/VMT liaisons"
+   },
+   "reason": "Wiki updated after the resolution merged."
+  },
+  {
+   "id": "E4",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "No mention of moving PTG action items to the tracker."
+  },
+  {
+   "id": "E5",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "No mention of i18n/Weblate."
+  },
+  {
+   "id": "E6",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "No mention of the Scientific SIG Slack link."
+  },
+  {
+   "id": "E7",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "No statement about sharing meeting details."
+  }
+ ]
+}

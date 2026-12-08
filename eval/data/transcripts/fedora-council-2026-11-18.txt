@@ -1,0 +1,252 @@
+Source: https://meetbot.fedoraproject.org/meeting_matrix_fedoraproject-org/2026-11-18/fedora-council-bi-weekly-meeting.2026-11-18-15.03.log.html
+Fedora Council bi-weekly meeting, Matrix, Wednesday 2026-11-18, times in UTC.
+
+[15:03:46] <amoloney> !startmeeting Fedora Council Bi-Weekly Meeting
+[15:03:47] <meetbot> Meeting started at 2026-11-18 15:03:46 UTC
+[15:03:47] <meetbot> The Meeting name is 'Fedora Council Bi-Weekly Meeting'
+[15:04:18] <churchyard> !hi
+[15:04:18] <zodbot> mhroncok: Miro Hrončok (churchyard) - he / him / his or they / them / theirs
+[15:04:27] <t0xic0der> !hi
+[15:04:27] <pboy> !hi
+[15:04:28] <zodbot> Peter Boy (ServerWG, Docs): Peter Boy (pboy)
+[15:04:28] <zodbot> Akashdeep Dhar / আকাশদীপ ধর: Akashdeep Dhar (t0xic0der) - he / him / his
+[15:04:30] <amoloney> !hi
+[15:04:31] <zodbot> Aoife Moloney: Aoife Moloney (amoloney)
+[15:04:55] <nimbinatus> !hi
+[15:04:58] <zodbot> nimbinatus: Laura Santamaria (nimbinatus) - she / her / hers
+[15:05:20] <bookwar> !hi
+[15:05:21] <zodbot> bookwar: Aleksandra Fedorova (bookwar) - she / her / hers
+[15:06:18] <decathorpe> !hi
+[15:06:19] <zodbot> Fabio Valentini 🌈: Fabio Valentini (decathorpe) - he / him / his
+[15:06:59] <amoloney> I think Jef Spaleta is at a conference so not sure if hes joining and Im also not sure about shaunm wherabouts :d
+[15:07:04] <amoloney> I think Jef Spaleta is at a conference so not sure if hes joining and Im also not sure about shaunm wherabouts :D
+[15:07:24] <amoloney> Anyway, we will proceed. I think itll be largely a discussion-based meeting
+[15:08:42] <amoloney> !info Agenda
+[15:08:42] <amoloney> * Reminders and Announcements
+[15:08:42] <amoloney> * Ticket Discussions:
+[15:08:42] <amoloney> ** #578 - Flock to Fedora 2027 CfP Themes Brainstorming
+[15:08:42] <amoloney> ** #584 - Request to extend Docs initiative by 6 months
+[15:08:42] <amoloney> ** #587 - Increase Community Elected Council Seat number from 2 to 3
+[15:08:42] <amoloney> ** #574 - Council Internal Process Change Proposal: Make the Council matrix channel a publicly logged channel 
+[15:08:42] <amoloney> * Next Meeting Topics
+[15:08:42] <amoloney> * Open Floor
+[15:08:52] <amoloney> !topic Reminders and Announcements
+[15:09:50] <amoloney> !info FESCo Election Nominations are now open until 02 Dec. Nominate you, or someone who says you can nominate them for FESCo here https://fedoraproject.org/wiki/Development/SteeringCommittee/Nominations
+[15:10:19] <amoloney> Thats all I have. If anyone has anything they want highlighted, please go ahead and info it 
+[15:10:26] <amoloney> Thats all I have. If anyone has anything they want highlighted, please go ahead and !info it 
+[15:12:07] <jonatoni> !hi 
+[15:12:07] <zodbot> Jona Azizaj (she/her): Jona Azizaj (jonatoni) - she / her / hers
+[15:12:27] <jonatoni> Sorry I'm late 
+[15:12:46] <t0xic0der> All good -- We're just getting started.
+[15:13:45] <amoloney> !topic Flock to Fedora 2027 CfP Themes Brainstorming
+[15:13:54] <amoloney> !link https://forge.fedoraproject.org/council/tickets/issues/578
+[15:14:34] <amoloney> I assume from the slow/no activity everyone feels like I do: This is fine as it is for now, send it on to the next groups (Mindshare and FESCo) :)
+[15:14:49] <t0xic0der> Yep yep.
+[15:15:14] <t0xic0der> Mindshare has a meeting tomorrow where we can bring it up.
+[15:15:26] <churchyard> I am in the no-theme camp, but I won't fight it
+[15:15:30] <pboy> I still believe we need more discussion and fewer lectures. One example of this is a strategy for our offerings—multiple desktop and server editions, editions and versions, etc.
+[15:15:37] <t0xic0der> But since we have participation of at least two members already,
+[15:15:37] <t0xic0der> This should be a relatively easier stamp-on to do.
+[15:16:46] <t0xic0der> Peter Boy (ServerWG, Docs): agreed, that would be the preferable medium for the conference.
+[15:16:46] <t0xic0der> This is specifically about the themes though.
+[15:17:24] <pboy> It refers to themes, too.
+[15:18:01] <amoloney> This is important, I feel the same but this is relevant for when proposals are being selected for the event, not the call for papers itself. And it also would tie into the event organization, something you could talk to shaunm about as it would impact how the event is structured for days
+[15:18:40] <t0xic0der> Having more slots for BoFs/Discussions, than those for longer talks could help.
+[15:18:40] <t0xic0der> Plus these themes could help decide the different rooms, we could have.
+[15:19:11] <amoloney> In any event, we've had this maybe 2 months, so if were good with whats there: 
+[15:19:12] <amoloney> !proposal: Council are satisfied with the initial draft for Flock 2027 CfP and would like to request edits and feedback from FESCo and Mindshare now
+[15:20:02] <bookwar> I am actually -1
+[15:20:08] <t0xic0der> Aoife Moloney: quick question -- is the draft the wiki page or the contents of the issue ticket?
+[15:20:15] <t0xic0der> !link https://fedoraproject.org/wiki/Flock_2027/CFP
+[15:20:35] <bookwar> And I am sorry, i am late with the feedback, i should have participated in that ticket earlier
+[15:20:39] <pboy> Regarding "theme": One topic could be how we implement “Freedom” in our offerings—the editions, packages, packaging rules, etc.—rather than just saying, “We’ve added a super-duper new parameter to Package xX.”
+[15:20:41] <amoloney> oh, good spot Akashdeep Dhar / আকাশদীপ ধর - it should be the wiki, so I will update it to the text in the ticket
+[15:21:12] <amoloney> So do we want to keep the ticket for another week?
+[15:21:14] <bookwar> I feel like that Freedom, Friends.. looks nice, but doesn't serve the purpose.
+[15:21:33] <bookwar> I would want something simpler and less symbolic
+[15:21:34] <t0xic0der> Roger that.
+[15:21:34] <t0xic0der> All that I have to suggest is to include some examples per theme as per my comment under #578 but I am generally +1 to it, as I have been following the process closely. 
+[15:22:08] <bookwar> Something like "show us what _you_ do with Fedora"
+[15:22:09] <t0xic0der> If it doesn't hurt the schedule, sure?
+[15:22:09] <t0xic0der> I mean, we are getting feedback so better late than never.
+[15:22:49] <amoloney> I like both bookwar and Peter Boy (ServerWG, Docs) suggestions, and agree it doesnt hurt schedule _too_ much
+[15:22:58] <amoloney> Can we get these suggestions in the ticket though?
+[15:23:00] <pboy> I think at least oputside US "Freedom" is less symbolic than stratiegic
+[15:23:38] <t0xic0der> bookwar: Me likey -- That adds some personal touch to the four foundations 
+[15:23:38] <t0xic0der> Like we can't expect everyone to do something with Fedora Linux but they sure as heck do some thing with Fedora Project (as in the community)
+[15:23:46] <pboy> I think at least oputside US "Freedom" is less symbolic than stratiegic (as are the other items)
+[15:24:05] <t0xic0der> Fits the bill for all four foundations when you think of it.
+[15:24:05] <t0xic0der> Everyone has some kind of Fedora story that they would like to share.
+[15:24:29] <bookwar> I will reply on the ticket before the EOD tomorrow
+[15:24:38] <t0xic0der> bookwar++ :D
+[15:24:40] <shaunm> hi, sorry I'm late
+[15:24:40] <zodbot> t0xic0der gave a cookie to bookwar. They now have 46 cookies, 1 of which were obtained in the Fedora 45 release cycle
+[15:24:58] <amoloney> No worries Shaun
+[15:25:49] <t0xic0der> Aoife Moloney: if you're looking for hands, I can help finish the draft on the wiki page once we are done collecting the feedback comments on the issue tracker.
+[15:25:50] <amoloney> !proposal Council will keep the Flock 2027 CfP Themes ticket for one more week for additional feedback. After 26 November, it will then transition to Mindshare and FESCo for edits and feedback
+[15:25:59] <amoloney> yes please!
+[15:26:01] <churchyard> I like the spirit of "show us what you do with/on/to Fedora" but also "show us what you WANT to do"
+[15:26:20] <t0xic0der> We need to attach a hard deadline to it though.
+[15:26:20] <t0xic0der> Like beyond which we cannot and will not take anything -- sorry!
+[15:26:31] <amoloney> In the interest of time ^^
+[15:26:40] <t0xic0der> mhroncok: +1. 
+[15:26:40] <t0xic0der> Please add them under the issue ticket as feedback comment.
+[15:26:53] <nimbinatus> +1 to the proposal to keep the ticket open for Council feedback for one more week
+[15:27:20] <churchyard> When bookwar post hers, I can reply to it I guess
+[15:27:25] <pboy> +1 to the proposal
+[15:27:35] <t0xic0der> Cool, consider me assigned to it.
+[15:27:35] <t0xic0der> I will continually work on the draft but finalize it only on 30th (i.e. Monday).
+[15:27:43] <t0xic0der> +1
+[15:27:47] <churchyard> +1 to the proposal
+[15:27:50] <bookwar> +1 to proposed
+[15:27:53] <jonatoni> +1
+[15:27:59] <amoloney> !agreed Council will keep the Flock 2027 CfP Themes ticket for one more week for additional feedback. After 26 November, it will then transition to Mindshare and FESCo for edits and feedback
+[15:28:18] <amoloney> !action Akashdeep Dhar / আকাশদীপ ধর to work on the edits to the draft
+[15:28:23] <amoloney> thanks folks :)
+[15:28:35] <amoloney> !topic Docs Initiative Extension
+[15:28:52] <amoloney> !link https://forge.fedoraproject.org/council/tickets/issues/584
+[15:30:06] <amoloney> A proposal, off the bat: Docs rep will remain on the council as a non-voting seat until F46 election (so May?) to keep council focused and updated on the work being done, and so council can help unblock and/or support when needed quickly
+[15:30:15] <amoloney> A proposal, off the bat: Docs rep will remain on the council as a non-voting seat until F46 election (so May 2027?) to keep council focused and updated on the work being done, and so council can help unblock and/or support when needed quickly
+[15:31:00] <pboy> I believe the decision not to extend the term is strategically wrong. But it is what it is. The proposal for a non-voting seat is acceptable as a temporary measure. In the long term, a more robust solution must be found.
+[15:31:00] <pboy> 
+[15:31:00] <pboy> Otherwise, in two years we'll find ourselves in the same situation we were in before the initiative and we had have 2 years after the previous revitalization by Ben Cogtton..
+[15:31:01] <amoloney> feel free to reword
+[15:31:37] <bookwar> I am not sure if we were really been helpful as a council in supporting the initiative. But if that bit of visibility which we added helps, then we probably should keep it.
+[15:32:36] <pboy> bookwar: I'm sure, it did. We had (and still have) a lot more momentum then previously
+[15:33:42] <bookwar> Maybe the good target would be - extend for 6 months now, but then also come up with the long term plan how to keep the Docs represented permanently?
+[15:34:13] <pboy> bookwar: 👍️
+[15:34:23] <amoloney> Is there anyone on council who can act as council rep for this then?
+[15:34:41] <t0xic0der> bookwar: +1.
+[15:34:41] <t0xic0der> As long as we have an understanding of just how Fedora Council can be of help during this extension.
+[15:34:58] <amoloney> sorry, an executive sposnor
+[15:35:04] <shaunm> Would representation on Mindshare help with visibility at all?
+[15:35:04] <t0xic0der> Aoife Moloney: It was Justin Wheeler (away until 2026-11-19) before right?
+[15:35:04] <t0xic0der> Or was it someone else?
+[15:35:28] <decathorpe> ... or on FESCo?
+[15:35:41] <decathorpe> (sadly most Change proposals have anemic docs aspects...)
+[15:35:49] <t0xic0der> Aoife Moloney: Also, a refresher of what the roles of the executive sponsor would look like should help getting newer hands.
+[15:35:49] <t0xic0der> Or else, it might cycle through the old hands -- which is fine, if people are okay with it.
+[15:35:51] <amoloney> yes and now Justin is not on Council so if we continue to have this fall under the 'initiative' scope, its required to have an exec sponsor
+[15:36:08] <bookwar> I think it is a bit unclear with the scope right now. Docs can be considered closer to engineering rather than outreach.
+[15:36:09] <t0xic0der> !link https://forge.fedoraproject.org/mindshare/tickets/issues/154
+[15:36:20] <amoloney> Akashdeep Dhar / আকাশদীপ ধর: https://docs.stg.fedoraproject.org/en-US/project/initiatives/#proposing-sponsors
+[15:36:20] <nimbinatus> I'm still of the opinion that since initiatives are supposed to be a temporary spike to address a need, it doesn't make sense to me to keep extending, especially since initiatives are being discontinued. But that's my opinon
+[15:36:30] <t0xic0der> shaunm: +1.
+[15:36:30] <t0xic0der> This can ensure that the initiative does not fizzle out once it reaches the end of the term.
+[15:36:59] <amoloney> Im -1 to extending it as an initiative, but +1 to giving council support to Docs work thats happening 
+[15:37:01] <pboy> shaunm: With the recent efocussierung of Mindsharfe there is no longer room for Docs.
+[15:37:14] <nimbinatus> A non-voting seat that maintains the visibility requested while finding a permanent home makes more sense to me. But I'm also rolling off myself here shortly :)
+[15:37:58] <shaunm> Mindshare has discussed changing how its rep seats work, actually
+[15:38:03] <t0xic0der> Peter Boy (ServerWG, Docs): I wouldn't be too sure of it.
+[15:38:03] <t0xic0der> Within the three pillars of Mindshare, there is plenty that can be done, if willing to be done.
+[15:38:41] <t0xic0der> We have recently opened up to having newer representatives.
+[15:38:41] <t0xic0der> From moderation, from AI, from documentation etc.
+[15:38:55] <amoloney> So should we reword this: 'Docs rep will remain on the council as a non-voting seat until F46 election (so May 2027?) to keep council focused and updated on the work being done, and so council can help unblock and/or support when needed quickly' to include 'maintain the visibility requested while finding a permanent home for docs' and see does that sound better?
+[15:39:32] <t0xic0der> Peter Boy (ServerWG, Docs): Also please sync with Petr Bokoc as he expressed consideration for the same.
+[15:39:34] <t0xic0der> !link https://forge.fedoraproject.org/mindshare/tickets/issues/154#issuecomment-1366729
+[15:39:51] <pboy> Akashdeep Dhar / আকাশদীপ ধর: The empirical side says: Docs was never a relevant issue in Mindshare for the last 4 years or so.
+[15:40:09] <t0xic0der> +1.
+[15:40:16] <pboy> Akashdeep Dhar / আকাশদীপ ধর: The empirical side says: Docs was never a relevant issue in Mindshare for the last 4 years or so. (Unfortunately)
+[15:40:19] <amoloney> Parking lot for the Mindshare representatives conversation please, and thanks :)
+[15:40:30] <nimbinatus> +1
+[15:40:31] <amoloney> we have 2 more agenda topics
+[15:41:13] <pboy> +1 for the last wording
+[15:41:29] <jonatoni> +1
+[15:41:56] <churchyard> +1
+[15:42:09] <bookwar> +1
+[15:42:14] <amoloney> !proposal Docs rep will remain on the council as a non-voting seat to maintain the visibility requested while finding a permanent home for this important work
+[15:42:37] <pboy> ack
+[15:43:07] <pboy> And thanks
+[15:43:11] <amoloney> !agreed Docs rep will remain on the council as a non-voting seat to maintain the visibility requested while finding a permanent home for this important work
+[15:43:20] <bookwar> Peter Boy (ServerWG, Docs): personally i would explore the idea of representing docs at FESCo level, but it would need some creatinve out of the box thinking
+[15:43:27] <amoloney> No, thank you Peter Boy (ServerWG, Docs) and Petr Bokoc for all you do for Fedora docs
+[15:43:30] <churchyard> before we are dragged trough some tickets, I believe Peter Boy (ServerWG, Docs) might want to abstain
+[15:43:51] <churchyard> (it wouldn't change the outcome)
+[15:43:55] <t0xic0der> Peter Boy (ServerWG, Docs)++ 
+[15:43:56] <zodbot> t0xic0der gave a cookie to pboy. They now have 55 cookies, 1 of which were obtained in the Fedora 45 release cycle
+[15:43:58] <t0xic0der> Petr Bokoc++
+[15:43:59] <zodbot> t0xic0der gave a cookie to pbokoc. They now have 92 cookies, 3 of which were obtained in the Fedora 45 release cycle
+[15:44:29] <pboy> I always creaticve and out of the box 😀
+[15:44:43] <amoloney> Yes, feel free to abstain from the ticket vote on the agreed proposal here for the extension Peter Boy (ServerWG, Docs) :)
+[15:45:01] <amoloney> !topic Increase Community Elected Council Seat number from 2 to 3
+[15:45:16] <amoloney> !link https://forge.fedoraproject.org/council/tickets/issues/587
+[15:45:26] <churchyard> !proposal Bring the proposal to the masses
+[15:45:35] <amoloney> +1!
+[15:46:15] <churchyard> Persoanlly, I find the council ticket -> public discussion -> council ticket round a tad hard to understand
+[15:46:23] <pboy> As I put it somewhat dramatically in the ticket, we should pay strategic attention to the representation of non-Red Hat members in our committees.
+[15:46:35] <nimbinatus> +1, and I say do the vote for these next elections if possible to finish discussions in time ;) 
+[15:46:37] <decathorpe> I like the idea and agree with the reasoning behind the proposal, but yes, wider discussion is always nice
+[15:46:46] <amoloney> The ticket was just a notice to you all that Id like to start this conversation
+[15:46:59] <amoloney> I dont know how else to do that 🤷
+[15:47:03] <t0xic0der> Yep, more public discussions please! 🙏
+[15:47:07] <churchyard> I agree we should but at the same time, we should not exclude candidates just because they are employed at Red Hat.
+[15:47:30] <bookwar> Some times it makes sense where we need to work on the question before actually asking it. BUt sometimes it is not, indeed
+[15:47:41] <pboy> Agreed!
+[15:47:57] <decathorpe> I think community elected positions do self-correct for this at least to some small degree, but yes. :)
+[15:48:37] <churchyard> extending the bookwar's comment from the ticket I would not want a "rando" to get to Council just because they are the only non-RH candidate
+[15:48:54] <pboy> At FESCo, we've made sure that even newcomers have a chance. We should take a similar approach with non-Rewdhaters.
+[15:48:59] <amoloney> So both bookwar and mhroncok are community elected members, and RH employees, but Im pretty certain they were elected because of their community member status in the project. And I would hope that is  the true pattern we will continue to see
+[15:49:47] <churchyard> Yes, and we know it. But I agree that on the outside, it might look like Council is a Red Hat body
+[15:50:14] <pboy> mhroncok: Yes, that is the point!
+[15:50:25] <amoloney> FESCo introduced term limits, not non-rh vs rh-empoyed community members. We could look into something like that
+[15:51:02] <gotmax23> fesco has introduced *consecutive* term limits, which is somewhat of a middle ground
+[15:51:20] <bookwar> Also singling out red hat and then what about Microsoft or Meta? :) This goes quite far in terms of perceived conflict of interest and I think it is not worth making it a policy.
+[15:51:25] <churchyard> introducing term limits for elected Council members without introducing them to the appointed members might be a tad wird
+[15:51:32] <churchyard> introducing term limits for elected Council members without introducing them to the appointed members might be a tad weird
+[15:51:40] <gotmax23> and yeah, the majority of fesco members are now non-RHers fwiw
+[15:51:47] <decathorpe> (is this not somewhat off-topic now? there's still one more topic on the agenda and it's already :51) 
+[15:51:47] <pboy> They gave new members a better chance. Same way we could give at least one Non-Red-Hatter a simnillarybetter chance
+[15:51:54] <bookwar> The main problem we have in the Council is honestly not the gate, but the lack of people willing to participate.
+[15:52:23] <amoloney> I agree the optics are crap, and like the spirit of what youre suggesting Peter Boy (ServerWG, Docs) but theres no way to do that fairly that I can see
+[15:52:37] <gotmax23> yeah, should go to a forum thread for further discussion
+[15:52:52] <bookwar> If we saw more than five people participating in Council election regularly, the consecutive terms limits would be much easier to agree on.
+[15:52:54] <amoloney> however, you all seem fine with the proposal to have this conversation, so lets see what community members suggest :)
+[15:52:56] <churchyard> https://fedoraproject.org/wiki/Council/Nominations#Candidate_Nominations looks like we don't have that problem :)
+[15:53:15] <nimbinatus> So sounds like we're good to send this to Discussions and we can move to the next ticket? I'm +1 to that
+[15:53:50] <amoloney> !proposal Council are fine to start the public discussion on increasing elected seats from 2 -> 3 now on discourse in the hopes this is implemented for F46 election
+[15:53:54] <bookwar> That was the first time since years, and i honestly consider to step down in the next cycle indeed :)
+[15:53:58] <decathorpe> ack
+[15:54:05] <nimbinatus> +1
+[15:54:10] <bookwar> +1
+[15:54:13] <churchyard> ack
+[15:54:19] <pboy> ack
+[15:54:25] <jonatoni> +1
+[15:54:28] <amoloney> !agreed Council are fine to start the public discussion on increasing elected seats from 2 -> 3 now on discourse in the hopes this is implemented for F46 election
+[15:54:38] <amoloney> !topic Council Internal Process Change Proposal: Make the Council matrix channel a publicly logged channel 
+[15:54:51] <amoloney> !link https://forge.fedoraproject.org/council/tickets/issues/585
+[15:54:59] <amoloney> Sorry, its room not channel, but same thing
+[15:55:16] <amoloney> Im +1 to this on the condition its not AI-scraped for newsletters, summaries, etc
+[15:55:57] <amoloney> I dont mind things being referenced in decision-making conversations, that would be handy to  have. But no summaries :D
+[15:56:26] <decathorpe> public logs like what meetbot.fedoraproject.org publishes would be fine with me. LLMized summaries are an orthoginal topic to me
+[15:56:36] <gotmax23> I explained my reasoning in the ticket in more detail, but I don't quite see what this is trying to accomplish
+[15:57:10] <gotmax23> I agree with the points about not using AI-generated summaries of Matrix rooms outside of meetings, regardless
+[15:57:13] <nimbinatus> Personally, one of the issues I often have is finding context on something being written (e.g., I know it happened, but I'm scrolling forever to find it). I like a searchable data source. Meetbot is only on at certain times in certain places, when called.
+[15:57:21] <churchyard> I consider everything we say in a public Matrix room public anyway
+[15:57:38] <nimbinatus> Same. I expect to be quoted... if you can find it :P
+[15:57:55] <gotmax23> https://matrix.to/#/!fuKBGUqMYBnORYzzSA:fedoraproject.org/$NisDMuqzQjlYv57BW5XMJ99B9Kxml6L9hlFEjZolg1c?via=fedoraproject.org&via=fedora.im&via=matrix.org
+[15:58:06] <gotmax23> We already have permalinks and logging in Element
+[15:58:23] <nimbinatus> Not everyone uses Element, by the way
+[15:58:26] <decathorpe> sure ... in a horrible horrible broken Matrix way :)
+[15:58:35] <bookwar> Yes, but i also think that we should explicitly inform the room members that we will enable the long-term recording them.
+[15:58:40] <bookwar> Yes, but i also think that we should explicitly inform the room members that we will enable the long-term recording
+[15:58:45] <amoloney> Im +1 to the meetbot like thing in the Fedora Council room
+[15:59:00] <gotmax23> Is this more about creating a different logging mechanism or about trying to change policy/social convention?
+[15:59:15] <gotmax23> fair :)
+[15:59:49] <amoloney> No its about having a reference point in big conversations so you dont thing youre going mad imagining something was said if it wasnt, or was in a different way gotmax23 :D
+[16:00:01] <amoloney> No its about having a reference point in big conversations so you dont think youre going mad imagining something was said if it wasnt, or was in a different way gotmax23 :D
+[16:00:13] <nimbinatus> ^^^ this. I'm in this picture and I don't like it 😂
+[16:00:19] <t0xic0der> Wasn't there this archive thing that Justin Wheeler (away until 2026-11-19) shared?
+[16:00:19] <t0xic0der> Lets you read things from public rooms without having to join them etc.
+[16:01:19] <churchyard> (time's up)
+[16:01:23] <decathorpe> I think we (mostly) all agree that "public room discussion is already public"? so the question here would just be if we want that public discussion to be made available in a more "permanent" / "searchable" / "quotable" way 
+[16:02:50] <amoloney> !proposal Council are largely in favour of making the room logged, but have some criteria that needs to be agreed on first, such as no ai-scraping for summaries, etc. The discussion will continue in the ticket for now.
+[16:03:05] <nimbinatus> +1
+[16:03:12] <amoloney> !proposal Council are largely in favour of making the room logged, but have some criteria that needs to be agreed on first, such as no ai-scraping for summaries, etc and what kind of logging will be used. The discussion will continue in the ticket for now.
+[16:03:12] <pboy> +1
+[16:03:15] <jonatoni> +1
+[16:03:17] <t0xic0der> +1
+[16:03:26] <bookwar> +1
+[16:03:29] <churchyard> ack
+[16:03:38] <amoloney> !agreed Council are largely in favour of making the room logged, but have some criteria that needs to be agreed on first, such as no ai-scraping for summaries, etc and what kind of logging will be used. The discussion will continue in the ticket for now.
+[16:03:55] <amoloney> k thanks everyone, your time and energy is appreciated!
+[16:03:59] <amoloney> !endmeeting

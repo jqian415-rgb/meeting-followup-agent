@@ -1,0 +1,31 @@
+{
+ "items": [
+  {
+   "id": "E1",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Bootc tracker link not mentioned."
+  },
+  {
+   "id": "E2",
+   "status": "in_progress",
+   "evidence": {
+    "time": "15:34:27",
+    "quote": "I saw this yesterday while looking over the meeting notes. I opened https://github.com/coreos/fcos-meeting-action/pull/280"
+   },
+   "reason": "A PR was opened and approved by marmijo; merge not stated."
+  },
+  {
+   "id": "E3",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not mentioned."
+  },
+  {
+   "id": "E4",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not mentioned."
+  }
+ ]
+}

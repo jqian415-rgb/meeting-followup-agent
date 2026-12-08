@@ -1,0 +1,40 @@
+{
+  "pair": "06",
+  "meeting_n": "fedora-coreos-2026-11-25",
+  "meeting_n1": "fedora-coreos-2026-12-02",
+  "extracted_from": "/mnt/project-files/followup-tracker/runs/v4x-r3/fedora-coreos-2026-11-25.json",
+  "items": [
+    {
+      "id": "E1",
+      "task": "Add the bootc tracker link to the meeting action checklist",
+      "owner": "hricky",
+      "deadline_text": null,
+      "source_quote": "I'll try to do this.",
+      "source_time": "15:40:09"
+    },
+    {
+      "id": "E2",
+      "task": "Update fcos-meeting-action to announce that the meeting is starting in the 'Bootable Image Unification' as well as 'CoreOS' channels",
+      "owner": null,
+      "deadline_text": null,
+      "source_quote": "update fcos-meeting-action to announce that meeting is starting in 'Bootable Image Unification' as well as 'CoreOS' channels",
+      "source_time": "15:46:28"
+    },
+    {
+      "id": "E3",
+      "task": "Update the Fedora forge atomic page that still says bootc meetings are on Tuesdays at 15:00",
+      "owner": "hricky",
+      "deadline_text": null,
+      "source_quote": "I'll try to also do this.",
+      "source_time": "15:53:38"
+    },
+    {
+      "id": "E4",
+      "task": "Ask in #bootc:fedoraproject.org how to become a member of the forge org",
+      "owner": "angelcr",
+      "deadline_text": null,
+      "source_quote": "Will do!",
+      "source_time": "15:56:34"
+    }
+  ]
+}

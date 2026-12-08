@@ -1,0 +1,92 @@
+{
+  "e2e-r1": {
+    "scores": {
+      "extraction_recall": 95,
+      "e2e_strict_acc": 88,
+      "e2e_lenient_acc": 95,
+      "status_acc_on_extracted": 100,
+      "false_done": 0,
+      "extra_items": 7,
+      "extra_marked_done": 0,
+      "n_key": 41,
+      "n_extracted": 46,
+      "n_matched": 39,
+      "n_e2e_strict": 36,
+      "n_e2e_lenient": 39,
+      "n_matched_lenient": 39,
+      "n_extra": 7,
+      "n_extra_done": 0,
+      "n_false_done": 0
+    },
+    "notes": [
+      "pair-01 A8 not extracted (gold slipped): Write a proposal that combines the ideas on tracking and reviving inac",
+      "pair-01 A9 not extracted (gold slipped): Make an initial push to update stale SIG chair information and add 'ho",
+      "pair-02 extra E8 [not_mentioned]: Tell project teams it is not okay to book all five western hemisphere ",
+      "pair-02 extra E11 [not_mentioned]: Try to schedule the TC+project maintainers session before the call to ",
+      "pair-03 extra E5 [not_mentioned]: Handle fonts-inter (xdg-desktop-portal dependency)",
+      "pair-03 extra E6 [not_mentioned]: Review the nghttp3 MIR",
+      "pair-03 extra E7 [not_mentioned]: Read the Meetingology Matrix edition announcement and form an opinion ",
+      "pair-04 extra E7 [not_mentioned]: Raise the 'no other candidate' election option concern with the CC",
+      "pair-04 extra E9 [not_mentioned]: Reply on ubuntu-devel@ to the Debian import freeze proposal"
+    ]
+  },
+  "e2e-r2": {
+    "scores": {
+      "extraction_recall": 95,
+      "e2e_strict_acc": 88,
+      "e2e_lenient_acc": 95,
+      "status_acc_on_extracted": 100,
+      "false_done": 0,
+      "extra_items": 4,
+      "extra_marked_done": 0,
+      "n_key": 41,
+      "n_extracted": 43,
+      "n_matched": 39,
+      "n_e2e_strict": 36,
+      "n_e2e_lenient": 39,
+      "n_matched_lenient": 39,
+      "n_extra": 4,
+      "n_extra_done": 0,
+      "n_false_done": 0
+    },
+    "notes": [
+      "pair-01 A7 not extracted (gold not_mentioned): Pass the Scientific SIG's Slack link to the people who asked about it",
+      "pair-01 A9 not extracted (gold slipped): Make an initial push to update stale SIG chair information and add 'ho",
+      "pair-02 extra E10 [not_mentioned]: Try to schedule the TC+project maintainers session before the call to ",
+      "pair-03 extra E5 [not_mentioned]: Review the nghttp3 MIR",
+      "pair-03 extra E6 [not_mentioned]: Read the meetingology Matrix edition announcement and form an opinion ",
+      "pair-04 extra E7 [not_mentioned]: Raise the concern about having no 'no further candidates' option in TB"
+    ]
+  },
+  "e2e-r3": {
+    "scores": {
+      "extraction_recall": 88,
+      "e2e_strict_acc": 80,
+      "e2e_lenient_acc": 88,
+      "status_acc_on_extracted": 100,
+      "false_done": 0,
+      "extra_items": 4,
+      "extra_marked_done": 0,
+      "n_key": 41,
+      "n_extracted": 40,
+      "n_matched": 36,
+      "n_e2e_strict": 33,
+      "n_e2e_lenient": 36,
+      "n_matched_lenient": 36,
+      "n_extra": 4,
+      "n_extra_done": 0,
+      "n_false_done": 0
+    },
+    "notes": [
+      "pair-01 A9 not extracted (gold slipped): Make an initial push to update stale SIG chair information and add 'ho",
+      "pair-02 A7 not extracted (gold not_mentioned): Include the TC's cross-project discussion recommendation in the sign-u",
+      "pair-02 A9 not extracted (gold done): Import the ply code into yaql as a private module",
+      "pair-02 A11 not extracted (gold not_mentioned): Add a TC plus project maintainers session to the PTG schedule for gove",
+      "pair-03 extra E4 [not_mentioned]: Handle fonts-inter (xdg-desktop-portal dependency)",
+      "pair-03 extra E6 [not_mentioned]: Review the nghttp3 MIR",
+      "pair-03 extra E7 [not_mentioned]: Read the meetingology Matrix edition announcement and form an opinion",
+      "pair-04 extra E7 [not_mentioned]: Raise with the CC the concern about having no 'no further candidates' ",
+      "pair-05 C4 not extracted (gold not_mentioned): After 26 November, pass the Flock 2027 CfP themes to Mindshare and FES"
+    ]
+  }
+}

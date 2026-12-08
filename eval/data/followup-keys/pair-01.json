@@ -1,0 +1,151 @@
+{
+  "pair": "01",
+  "meeting_n": "openstack-tc-2025-04-29",
+  "meeting_n1": "openstack-tc-2025-05-06",
+  "labeler": "drafted by Claude 2026-12-07 before any model output was seen; AI-drafted, independently audited by a separate Claude session 2026-12-07 (audit/audit-v1.json), 3 fixes applied",
+  "guide_version": "1.0",
+  "items": [
+    {
+      "id": "A1",
+      "task": "Bump the SBOM discussion on the original mailing-list post for Skyline build reproducibility",
+      "owner": "gouthamr",
+      "deadline_text": "this week",
+      "source_quote": "i'll bump it up this week",
+      "gold": {
+        "status": "slipped",
+        "acceptable": [
+          "in_progress"
+        ],
+        "evidence": {
+          "time": "17:05:29",
+          "quote": "still working on bumping the mailing list thread on Skyline SBOM"
+        },
+        "note": "Promised 'this week'; not yet bumped."
+      }
+    },
+    {
+      "id": "A2",
+      "task": "Check the heat, ironic and manila Grenade upgrade jobs",
+      "owner": "gmaan",
+      "deadline_text": "today",
+      "source_quote": "I will check heat/ironic/manila one today",
+      "gold": {
+        "status": "slipped",
+        "acceptable": [
+          "in_progress"
+        ],
+        "evidence": {
+          "time": "17:06:44",
+          "quote": "he'll be checking later today"
+        },
+        "note": "No update; check deferred."
+      }
+    },
+    {
+      "id": "A4",
+      "task": "Update the liaisons wiki with the VMT liaison",
+      "owner": "gouthamr",
+      "deadline_text": "once the resolution merges",
+      "source_quote": "i'll update the wiki once the resolution merges",
+      "gold": {
+        "status": "done",
+        "acceptable": [],
+        "evidence": {
+          "time": "17:07:46",
+          "quote": "bauzas and i have been added here as TC/VMT liaisons"
+        },
+        "note": ""
+      }
+    },
+    {
+      "id": "A5",
+      "task": "Move the PTG action items to the tracker and follow up with their owners",
+      "owner": "gouthamr",
+      "deadline_text": null,
+      "source_quote": "will move them and bug folks appropriately",
+      "gold": {
+        "status": "not_mentioned",
+        "acceptable": [],
+        "evidence": null,
+        "note": ""
+      }
+    },
+    {
+      "id": "A6",
+      "task": "Press for the Weblate migration cost and limit questions raised for the i18n team to be resolved sooner",
+      "owner": "gouthamr",
+      "deadline_text": null,
+      "source_quote": "i can press on this need",
+      "gold": {
+        "status": "not_mentioned",
+        "acceptable": [],
+        "evidence": null,
+        "note": ""
+      }
+    },
+    {
+      "id": "A7",
+      "task": "Pass the Scientific SIG's Slack link to the people who asked about it",
+      "owner": "fungi",
+      "deadline_text": null,
+      "source_quote": "i'll pass that along",
+      "gold": {
+        "status": "not_mentioned",
+        "acceptable": [],
+        "evidence": null,
+        "note": ""
+      }
+    },
+    {
+      "id": "A8",
+      "task": "Write a proposal that combines the ideas on tracking and reviving inactive SIGs",
+      "owner": "noonedeadpunk",
+      "deadline_text": null,
+      "source_quote": "I can do a writing part and combine thoughts together",
+      "gold": {
+        "status": "slipped",
+        "acceptable": [
+          "not_mentioned"
+        ],
+        "evidence": {
+          "time": "17:25:10",
+          "quote": "no progress to note here"
+        },
+        "note": "Chair reviews 'improving SIG documentation and onboarding' AI with no progress; maps loosely to both SIG items."
+      }
+    },
+    {
+      "id": "A9",
+      "task": "Make an initial push to update stale SIG chair information and add 'how to join' links",
+      "owner": "TC (group)",
+      "deadline_text": "now",
+      "source_quote": "probably an initial push now to fix stale info",
+      "gold": {
+        "status": "slipped",
+        "acceptable": [
+          "not_mentioned"
+        ],
+        "evidence": {
+          "time": "17:25:10",
+          "quote": "no progress to note here"
+        },
+        "note": ""
+      }
+    },
+    {
+      "id": "A10",
+      "task": "Share the details of next week's video and IRC meeting",
+      "owner": "gouthamr",
+      "deadline_text": "before next week's meeting",
+      "source_quote": "i'll share details as usual",
+      "gold": {
+        "status": "not_mentioned",
+        "acceptable": [
+          "done"
+        ],
+        "evidence": null,
+        "note": "Meeting opens on video call with Zoom link in agenda; no statement that details were shared beforehand."
+      }
+    }
+  ]
+}

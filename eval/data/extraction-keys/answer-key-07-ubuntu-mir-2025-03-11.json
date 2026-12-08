@@ -1,0 +1,171 @@
+{
+  "meeting": {
+    "id": "ubuntu-mir-2025-03-11",
+    "title": "Ubuntu MIR team weekly meeting",
+    "date": "2025-03-11",
+    "source_url": "https://irclogs.ubuntu.com/2025/03/11/%23ubuntu-meeting.txt",
+    "labeler": "drafted by Claude (labeling session); independently audited by a separate Claude session 2026-12-05 (see audit/)",
+    "guide_version": "1.0"
+  },
+  "decisions": [
+    {
+      "id": "D1",
+      "summary": "tinysparql is approved for promotion to main now",
+      "made_by": "cpaelzer (chair), answering jbicha's request",
+      "result": "agreed",
+      "source": {
+        "time": "15:44",
+        "quote": "yes"
+      }
+    },
+    {
+      "id": "D2",
+      "summary": "The nghttp3 MIR review is assigned to didrocks (not urgent, more for next cycle)",
+      "made_by": "cpaelzer (chair); didrocks did not respond",
+      "result": "agreed (chair ruling, no objection)",
+      "source": {
+        "time": "15:49",
+        "quote": "for now I'm assuming I can and do so"
+      }
+    }
+  ],
+  "action_items": [
+    {
+      "id": "A1",
+      "task": "Promote libpisp (MIR not yet picked up by anyone)",
+      "owner": "cpaelzer",
+      "deadline": "2025-03-12",
+      "deadline_text": "tomorrow",
+      "flags": [],
+      "source": {
+        "time": "15:38",
+        "quote": "I'll promote that tomorrow - ok pushkarnk ?"
+      }
+    },
+    {
+      "id": "A2",
+      "task": "Promote tinysparql to main",
+      "owner": "cpaelzer",
+      "deadline": null,
+      "deadline_text": null,
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "15:45",
+        "quote": "I'll remove once I fixed it by promoting"
+      }
+    },
+    {
+      "id": "A3",
+      "task": "Remove the nautilus and tracker-miners bug tasks from the tinysparql MIR bug after promoting",
+      "owner": "cpaelzer",
+      "deadline": null,
+      "deadline_text": "once I fixed it by promoting",
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "15:45",
+        "quote": "I'll remove once I fixed it by promoting"
+      }
+    },
+    {
+      "id": "A4",
+      "task": "Follow up with the release team to ignore the tracker autopkgtest failures blocking tinysparql migration",
+      "owner": "jbicha",
+      "deadline": null,
+      "deadline_text": null,
+      "flags": [
+        "missing_deadline"
+      ],
+      "source": {
+        "time": "15:46",
+        "quote": "I'll follow up with the release team to ignore the tracker autopkgtest failures"
+      }
+    }
+  ],
+  "borderline": [
+    {
+      "task": "Review the nghttp3 MIR",
+      "owner": "didrocks",
+      "time": "15:47",
+      "reason": "Chair assigned it (D2) but didrocks was absent and never accepted; case is explicitly not urgent, for next cycle. Owner is implied, so listing it is reasonable either way."
+    },
+    {
+      "task": "fonts-inter stays assigned to jbicha until he has time",
+      "id_hint": "decision",
+      "time": "15:41",
+      "reason": "Chair ruling, but jbicha immediately says he already updated the seed today, so the underlying work is largely done; minor bookkeeping."
+    },
+    {
+      "task": "Security team finishes the glycin security review",
+      "owner": "ebarretto / security team",
+      "time": "15:52",
+      "reason": "Status report with a hedged estimate ('probably to be done this week still', i.e. 2025-03-14), not a firm commitment."
+    },
+    {
+      "task": "Get security reviewers to pick up backlog items (rust-hwlib, libva, nlohmann-json3)",
+      "owner": "ebarretto / security team",
+      "time": "15:52",
+      "reason": "Ongoing effort described as status ('we are trying'), not a concrete new task."
+    },
+    {
+      "task": "Read the Meetingology Matrix edition announcement and form an opinion on moving the meeting to Matrix",
+      "owner": "cpaelzer",
+      "time": "15:57",
+      "reason": "Explicit 'I'll' but a personal reading task with no tracked outcome."
+    },
+    {
+      "task": "Discuss whether to drop openscap, possibly in Frankfurt",
+      "owner": "ebarretto / security team",
+      "time": "15:54",
+      "reason": "Hedged ('probably', 'might discuss'); chair notes a yes/no call is needed but no one is tasked to make it."
+    },
+    {
+      "task": "Move away from ubuntu-archive_ to archive-help_",
+      "owner": "utkarsh2102",
+      "time": "15:32",
+      "reason": "A note-to-self aside, unclear what it refers to and unrelated to the MIR agenda."
+    },
+    {
+      "task": "provd security review is not loaded/prioritized now (only needed next cycle)",
+      "id_hint": "decision",
+      "time": "15:54",
+      "reason": "Chair accepts the status ('no need for me to load it'); minor and arguably just status."
+    },
+    {
+      "task": "Handle fonts-inter this week",
+      "owner": "jbicha",
+      "time": "15:41",
+      "reason": "Audit: chair keeps it assigned to jbicha; unclear whether the work is done"
+    }
+  ],
+  "excluded": [
+    {
+      "task": "Send a mail to Billy about python-passlib -> legacycrypt",
+      "owner": "cpaelzer",
+      "time": "15:36",
+      "reason": "Done during the meeting ('done' at 15:37)"
+    },
+    {
+      "task": "Act on libsass",
+      "owner": null,
+      "time": "15:33",
+      "reason": "Waiting on security review; chair says 'nothing to act on now'"
+    },
+    {
+      "task": "openscap will be dropped",
+      "id_hint": "decision",
+      "time": "15:54",
+      "reason": "Not settled: 'we probably will drop it'; chair says it still needs a yes/no call"
+    },
+    {
+      "task": "Everyone read the Matrix meetingology announcement / someone drive the move to Matrix",
+      "owner": "all",
+      "time": "15:57",
+      "reason": "Vague suggestions ('you all might want to', 'If anyone is more in a hurry please need to drive it')"
+    }
+  ],
+  "notes": "Short IRC triage meeting with no #action/#agreed tags. Hard calls: (1) tinysparql promotion is split into a decision (D1, chair's 'yes') and two cpaelzer tasks (promote, then remove extra bug tasks), since 'I'll remove once I fixed it by promoting' implies both. (2) nghttp3 assignment to didrocks kept as a decision (chair ruling, no objection) but didrocks's review task is borderline because he never accepted. (3) jbicha's fonts-inter commitment is excluded as already done (seed updated today). (4) Security queue updates (glycin this week, backlog, openscap) are status reports with hedged language, so borderline, except 'openscap will be dropped' as a decision, which is excluded because the chair says it still needs a call. (5) cpaelzer's mail to Billy happened during the meeting and is excluded. Times are [HH:MM] stamps; many lines share a minute."
+}

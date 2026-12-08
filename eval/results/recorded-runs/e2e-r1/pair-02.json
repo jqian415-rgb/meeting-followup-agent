@@ -1,0 +1,91 @@
+{
+ "items": [
+  {
+   "id": "E1",
+   "status": "done",
+   "evidence": {
+    "time": "17:15:27",
+    "quote": "we can follow up on this thread, and make any recommendations and follow up.. i'll bump this topic to next week"
+   },
+   "reason": "A mail thread on the electorate exists and is being followed up."
+  },
+  {
+   "id": "E2",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Charset definitions in migrations not discussed."
+  },
+  {
+   "id": "E3",
+   "status": "in_progress",
+   "evidence": {
+    "time": "17:24:54",
+    "quote": "regarding venus, we can discuss the status thoroughly next week once we have the project-stats o/p.."
+   },
+   "reason": "Threads reviewed but next-step suggestions deferred to next week."
+  },
+  {
+   "id": "E4",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed."
+  },
+  {
+   "id": "E5",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed."
+  },
+  {
+   "id": "E6",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed."
+  },
+  {
+   "id": "E7",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed."
+  },
+  {
+   "id": "E8",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed."
+  },
+  {
+   "id": "E9",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed."
+  },
+  {
+   "id": "E10",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed."
+  },
+  {
+   "id": "E11",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "Not discussed."
+  },
+  {
+   "id": "E12",
+   "status": "done",
+   "evidence": {
+    "time": "17:34:02",
+    "quote": "i think the next AI can be marked complete too:"
+   },
+   "reason": "Vendoring ply into yaql marked complete."
+  },
+  {
+   "id": "E13",
+   "status": "not_mentioned",
+   "evidence": null,
+   "reason": "No mention of responding on the ply ML thread."
+  }
+ ]
+}
